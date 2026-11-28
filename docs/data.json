@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T15:04:52.280926+00:00",
+  "generated_at": "2026-11-28T23:23:06.946164+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Stanford Online",
+        "Matthew Berman",
         15
       ],
       [
-        "Matthew Berman",
+        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "OvaETEQqxDA",
+      "title": "Gemini Neon Is a Great Model",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=OvaETEQqxDA",
+      "published": "2026-11-28T22:25:59+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "hpkd9OYyrXU",
+      "title": "µP, Momentum & Weight Decay Predictions | Stanford CS312 Quiz Review with Tatsunori Hashimoto",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
+      "published": "2026-11-28T20:00:31+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow much loss do you lose by mistuning learning rate times weight decay, and when does momentum stop mattering? In this Stanford CS312: Deep Learning Alchemy quiz review, Assistant Professor Tatsunori Hashimoto walks through held-out optimization experiments and shows how many answers can be reasoned out. He covers depth µP vs. CompleteP, cosine decay and a rule of thumb for the learning rate and weight decay tradeoff, momentum at small and large batch sizes, Hyperball learning rate scaling with width, and why scaling weight decay beats scaling learning rate for large batches.\n\nKey questions answered in this lecture:\nQ: Depth µP vs CompleteP: which works better with shared parameter blocks?\nA: CompleteP gave the lowest loss after five steps. Shared blocks are perfectly aligned, so contributions add up linearly and need 1/L scaling, which CompleteP provides, while depth µP corrects for the square root scaling of random weights.\n\nQ: How much loss do you lose by mistuning learning rate times weight decay?\nA: Loss is lowest along the diagonal where LR times WD is constant, and off the diagonal the penalty is roughly quadratic: take the log of how far off the product is, square it, and multiply by about 0.01. Hashimoto was surprised how close this rule of thumb landed.\n\nQ: Does momentum matter at small batch sizes?\nA: At batch size 8, loss is fairly insensitive to momentum, and removing it costs about 0.02, while at batch size 256 there is a sharp cup and removing momentum costs about 0.25, which Hashimoto calls catastrophic.\n\nQ: How does Hyperball's optimal learning rate scale with model width?\nA: Hyperball normalizes updates to the weight's Frobenius norm, which acts like a 1 over square root width step size, between Adam's 1/width scaling and µP's flat scaling. Seeded runs gave exponents around -0.38 to -0.55.\n\nQ: When increasing batch size, should you scale learning rate or weight decay?\nA: Scale weight decay. The optimal peak learning rate bends and stops growing with batch size, as the noisy quadratic model predicts, while the optimal weight decay keeps increasing.\n\nChapters:\n0:00 Optimization quiz review: reasoning it out\n0:28 Q1: Shared blocks, depth µP vs CompleteP\n3:31 Q1b: Alignment and which loss is lowest\n5:04 Q2: Cosine decay and LR times weight decay\n6:08 Q2b: Quadratic penalty rule of thumb\n7:53 Q3: Extrapolating Hyperball scaling trends\n9:00 Q4: Momentum sweep at batch 8 vs 256\n11:15 Q5: Almost µP and learning rate transfer\n14:26 Q6: Hyperball learning rate scaling in width\n17:12 Q7: Large batch: scale weight decay, not LR\n20:01 Tutorials and bonus question logistics\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 8, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "J61-q-mk9y0",
+      "title": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
+      "published": "2026-11-28T16:00:24+00:00",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nCan you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases, pairwise vs. pointwise evaluation, measuring non-determinism with pass@k vs. pass^k, evaluation harness design, and Anthropic's 8-step roadmap for agent evals.\n\nQuestions this lecture covers:\n- What is LLM-as-a-judge?\n- What biases do LLM judges have?\n- Should you use pairwise or pointwise evaluation?\n- What is the difference between pass@k and pass^k?\n\nChapters:\n\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Grace et al., “Demystifying Evals for AI Agents,” Anthropic (2026)\n- Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” NeurIPS (2023)\n- Ryan et al., “AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators,” ICLR (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/11/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #LLMasJudge #AIEvals",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "2tprCux3XqY",
       "title": "Swipe Right, Swipe Left: Type I vs. Type II Errors Explained by Kristin Sainani & Regina Nuzzo",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=JLcCYvUawsM",
       "published": "2026-11-24T00:00:07+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nCan you predict the result of a deep learning experiment before you run it? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto and PhD student Suhas Kotha introduce the idea at the heart of the class: prediction as understanding. Hashimoto explains why classical intuitions like the bias-variance tradeoff mislead deep learning practitioners and why the class embraces the alchemy through experiments and prediction quizzes. Kotha then lays out the pre-training setting and the d8 model organism, a 30M-parameter, 8-layer transformer that trains in about ten minutes on one GPU, with a live learning rate sweep and architecture ablations.\n\nKey questions answered in this lecture:\nQ: Why is the bias-variance tradeoff the wrong mental model for deep learning?\nA: Hashimoto says networks with more parameters than data generalize anyway, and even double descent is brittle: with well-tuned hyperparameters and regularization, the curve often looks like a single descent. Classical models lead to nonsensical design choices.\n\nQ: How does Stanford CS312 teach deep learning with prediction quizzes?\nA: In the class, Stanford students run experiments in assignments and then take quizzes asking them to predict the outcome of a held-out experiment, given as a runnable code diff. The goal is to build an internal world model of deep learning, the way science used prediction before it had theory.\n\nQ: Why are CS312 assignments worth 0% of the grade?\nA: Grading heavy assignments penalized students who did not lean on Claude Code, so assignments are ungraded and AI use is permitted. Students are motivated because assignments are quiz prep and are the only way to earn partial credit, up to 75%, by citing their own experiments.\n\nQ: Why study pre-training instead of fine-tuning or RL to learn deep learning?\nA: Suhas Kotha says pre-training has a low-noise validation loss that predicts downstream ability, scaling laws let small runs reflect large ones, and every run starts from random weights, so experiments are reproducible and easy to reason about.\n\nQ: What is the d8 model used in CS312?\nA: A Llama-style 8-layer transformer with about 30 million parameters, trained on about 600 million tokens of web text with a 4096-token vocabulary and 1024-token sequences. One run takes about ten minutes on a single GPU and reaches about 2.93 loss at the default learning rate of 3e-3.\n\nQ: What happens if you remove residual connections or prenorm from a transformer?\nA: In the d8 ablations, removing residuals made essentially nothing train, while attention mattered much more than the MLP. Removing prenorm only looked fatal at the default learning rate; with a 3x lower learning rate, it trained close to the other variants.\n\nChapters:\n0:00 Welcome and course staff introductions\n2:11 Deep learning breaks classical ML intuitions\n7:02 Embracing the alchemy: Rahimi and Shazeer\n8:48 Teaching deep learning with prediction quizzes\n11:57 Why prediction is understanding\n15:07 Assignments: topics, 0% grade, AI use\n20:23 Quizzes, partial credit, and fairness\n26:10 Tutorials, Modal compute, and the waitlist\n30:12 Who this class is for: pros and cons\n34:16 Scoping deep learning down to pre-training\n41:39 The d8 model organism and default run\n48:37 Demo: learning rate sweep and 2.93 loss\n52:31 Sample assignment: ablations and residuals\n1:02:17 In-class sample quiz and answers\n\nAbout the speakers:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\n\nRecorded September 22, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\nWatch the full playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\n#DeepLearning #MachineLearning #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=JNnUGln7C58",
       "published": "2026-11-23T20:00:07+00:00",
       "summary": "View computational and mathematical engineering courses: \nhttps://stanford.io/grad-cme\n\nStanford Adjunct Professors Afshine & Shervine Amidi explain why every LLM is AI, but not every AI is an LLM.\n\nDo \"AI\" and \"LLM\" mean the same thing? People often use the two terms interchangeably, but they describe different things, and understanding the difference makes every conversation about AI easier to follow.\n\nKeep watching to learn:\n- How AI refers broadly to systems that reason or mimic human intelligence\n- What makes a large language model different: a model that is big in size and in the amount of data it saw during training, and that is great at understanding and generating text and code\n- Why using \"AI\" and \"LLM\" interchangeably is often accurate today, since LLMs are technically a subset of AI and power so many products\n- An example of AI that is not an LLM: a recommendation system\n\nWinter quarter enrollment closes December 6th: \nhttps://stanford.io/Winter-2026\n\n#AI #LLMs",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=e1VYwgm9-_s",
       "published": "2026-11-23T17:00:31+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education\n\nOctober 23, 2026\nThis lecture covers:\n\n•  How CSCW theories about shared artifacts, mutual awareness, and formalizing social requirements can inform the design of systems that coordinate human and AI agent activity\n•  Four novel systems built on these lessons: Cocoa (flexibly delegating agency around a shared notebook-like artifact), Ream (a workspace for mutual awareness between humans and agents), Compass (aligning social media feed algorithms to changing user preferences), and Social-RAG (aligning an agent to a team’s social norms)\n•  A case for drawing on institutional design, including governments, communities, and organizations, to shape future human-AI institutions, with a case study on building precedent-aligned AI systems inspired by case law\n\nAmy X. Zhang is an Associate Professor of Computer Science at the University of Washington's Allen School of Computer Science & Engineering, where she leads the Social Futures Lab.\n\nFollow the seminar schedule here: https://hci.stanford.edu/courses/\n\nAccess the CS547 playlist here: https://www.youtube.com/playlist?list=PLoROMvodv4rMP76_zoOzbTqL69c938yo2\n\n#HumanComputerInteraction #AIAgents #CSCW",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -317,19 +356,6 @@
       "analysis": null
     },
     {
-      "video_id": "uoSynlTDyMs",
-      "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=uoSynlTDyMs",
-      "published": "2026-11-21T00:00:37+00:00",
-      "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:06:11 Human ratings\n00:08:53 Cohen’s kappa\n00:14:41 Rule-based metrics\n00:17:14 Pass@k\n00:28:55 BLEU, METEOR ROUGE\n00:33:48 LLM-as-a-Judge\n00:38:17 Prompt hillclimbing\n00:41:46 Structured outputs\n00:44:27 Position, verbosity, self-enhancement bias\n00:53:34 Agent evaluation\n01:12:32 Benchmarks with Artificial Analysis\n01:24:05 Benchmaxxing\n01:34:05 Pareto frontier\n01:42:40 Best practices\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "BoBe0tepch4",
       "title": "Six Robots Worked a 24-Hour Shift at a Shanghai Convenience Store",
       "channel": "Matthew Berman",
@@ -337,19 +363,6 @@
       "url": "https://www.youtube.com/watch?v=BoBe0tepch4",
       "published": "2026-11-20T22:53:25+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "GPk0nNuc8S0",
-      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | One Developer, Two Decades, and 30 Million Users Later",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=GPk0nNuc8S0",
-      "published": "2026-11-20T19:46:49+00:00",
-      "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education\n\nOctober 16, 2026\nThis lecture covers:\n•  How Python Tutor, a browser-based tool that visualizes code step by step across Python, Java, C, C++, and JavaScript, helps students debug, teachers explain concepts, and programmers prepare for interviews\n•  The design decisions behind turning a one-off prototype into one of the most widely used pieces of academic software, reaching nearly 30 million students and teachers in over 180 countries\n•  The project's three eras: Inception as a grad student side project, Acceleration as a decade of user growth, and Disruption, when generative AI both threatens and may revitalize the project\n\nFollow the seminar schedule here: https://hci.stanford.edu/courses/\n\nAccess the CS547 playlist here: https://www.youtube.com/playlist?list=PLoROMvodv4rMP76_zoOzbTqL69c938yo2\n\n#HumanComputerInteraction #ComputerScienceEducation #Python",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -493,19 +506,6 @@
       "url": "https://www.youtube.com/watch?v=Sjdvu4nHfDk",
       "published": "2026-11-12T22:09:15+00:00",
       "summary": "Check out Jeremy on X: https://x.com/jeremyberman\n\nFrontier Pass members saw this video first! https://forwardfuture.com/frontier-pass\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "G11-Vmw7-PQ",
-      "title": "Cheaper AI can lead to more spending",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=G11-Vmw7-PQ",
-      "published": "2026-11-12T18:01:24+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
