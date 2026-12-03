@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:17:17.913261+00:00",
+  "generated_at": "2026-12-03T06:18:21.134679+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -9,11 +9,11 @@
         15
       ],
       [
-        "Stanford Online",
+        "Two Minute Papers",
         15
       ],
       [
-        "Two Minute Papers",
+        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,32 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "BNzSfo-hEck",
+      "title": "He Egged Waymo 30 Times (And Got Away With It)",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=BNzSfo-hEck",
+      "published": "2026-12-03T01:29:40+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "qDpU-JsDfz4",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "published": "2026-12-02T09:36:15+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "87tHKfFoLoA",
       "title": "Why Mustafa Suleyman Thinks Healthcare Is Next for AI",
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=aDHf1r6ZZRA",
       "published": "2026-11-27T16:00:26+00:00",
       "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nAndrew Ng, founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford, joins Stanford professor Diyi Yang for a fireside chat in Stanford CS329Z: Engineering AI Agents.\n\nKey questions answered in this fireside chat:\nQ: What separates strong AI agent-building teams from weaker ones, according to Andrew Ng?\nA: A disciplined error analysis and evals-driven development process, plus knowing when to move from quick prototyping to rigorous golden-set and regression testing.\n\nQ: Does Andrew Ng think AI chatbots are good for learning?\nA: Not as currently built. He says chatbots were designed to get work done rather than to help people learn, and that cognitive offloading can hurt learning, citing research showing lower exam scores.\n\nQ: What will humans still do better than AI?\nA: Judgment tasks with no single right answer, such as architecture choices, product priorities, and hiring timing. He says the gap between AI performance on verifiable tasks and on judgment tasks is larger than most people realize.\n\nQ: Does Andrew Ng still write or review code by hand?\nA: Mostly not. He relies on rigorous testing, guardrails, and sandboxing instead. Human review still makes sense for small amounts of high-stakes code, but at scale it becomes a bottleneck.\n\nQ: Will open-weight AI models survive?\nA: He is confident they will, and sees overly restrictive regulation as the biggest risk to them.\n\nQ: Will the AI knowledge gap between early adopters and everyone else last?\nA: He expects technical knowledge to spread quickly. The lasting gap will be in implementing AI inside industries and reorganizing teams to be AI-native, which he expects to take about a decade.\n\nChapters:\n0:00 Introduction\n0:24 Error Analysis, Evals, and Rapid Prototyping\n4:52 Where Agents Fail: Harnesses and Sandboxing\n8:56 Is Building Agents an Elegant Process?\n14:21 Human Advantage: Verifiable vs. Judgment Tasks\n20:28 AI Chatbots, Learning, and Judgment\n28:34 Should Engineers Still Write and Review Code?\n41:29 Concise Code and Token Incentives\n43:36 Academic Research vs. Frontier Lab Resources\n47:29 Audience Q&amp;A: Open-Weight Models and Regulation\n49:40 Audience Q&amp;A: AI Knowledge Gaps in the Workforce\n57:43 Audience Q&amp;A: AI Anxiety and Advice for Scientists\n1:01:16 Audience Q&amp;A: Will Humans Stop Writing Code?\n1:07:47 Audience Q&amp;A: AI in Education\n\nAbout the speakers:\nAndrew Ng is the founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford University.\n\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/9/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AndrewNg #AgenticAI #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=ZGX2NLLLYkY",
       "published": "2026-11-27T10:57:41+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -441,19 +467,6 @@
       "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
       "published": "2026-11-23T07:37:52+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.anthropic.com/research/claude-black-hole-physics\nhttps://hexagonmath.org/2611.00175v1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "I0Fasi1-teQ",
-      "title": "I’m Crashing Out About Anthropic",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=I0Fasi1-teQ",
-      "published": "2026-11-21T21:23:31+00:00",
-      "summary": "Try Grok Bot from SpaceXSI, the sponsor of this video: https://tinyurl.com/yc4b4ymz\n\nAnthropic is now a public company. I look at how its warnings about AI risk square with its pitch to Wall Street, why it restricted Claude subscription access through tools like OpenClaw, and what METR found about AI accelerating Anthropic’s own research. I also revisit what Sam Altman and Mustafa Suleyman told me about AI consciousness.\n\nWatch my breakdown of the METR report: https://www.youtube.com/watch?v=lVbQqjAJpkE\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V\n\nSources\nAnthropic’s IPO announcement: https://www.anthropic.com/news/ipo-close\nMETR’s assessment of AI R&amp;D acceleration at Anthropic: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/\nAnthropic on model welfare: https://www.anthropic.com/research/exploring-model-welfare\nDario Amodei on DeepSeek and export controls: https://darioamodei.com/post/on-deepseek-and-export-controls\nBoris Cherny on Claude subscription access through OpenClaw: https://x.com/bcherny/status/2040206440556826908\nEvan Hubinger on AI alignment and risk: https://x.com/EvanHub/status/2097497037956891126",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -649,19 +662,6 @@
       "url": "https://www.youtube.com/watch?v=C4Sq3Rot8FU",
       "published": "2026-10-12T22:52:31+00:00",
       "summary": "In the week that software got reverse engineered, Sam Altman warned 6.1 Astra ‘tipped toward [breach risk], and Muse Wonder showed the race isn’t slowing, I try to step back and show where it is all going, on current trends. Agree or disagree, it is certainly interesting times.\n\nExclusives, and ad-free early access vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n0:41 Part 1: The Forthcoming Breach\n8:43 Part 2: Why the Labs Keep Racing\n15:41 Part 3: Why the Next 18 Months Are Hard to Predict\n\n\nSam Altman: the accident risk, Vanity Fair: https://www.vanityfair.com/story/sam-altman-exclusive-interview-part-2\n\nDario Amodei: We Must Pace the Frontier: https://darioamodei.com/post/we-must-pace-the-frontier\n\nJakub Pachocki: An Alien Mind: https://openai.com/index/an-alien-mind/\n\nOpenAI: progress in mathematics: https://openai.com/index/sharing-ai-progress-in-mathematics/\n\nOpenAI mathematical manuscripts: https://github.com/openai/math\n\nAHM statement on OpenAI’s mathematics release: https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/\n\nTasteVal: research taste in AI systems: https://pzeroresearch.com/work/tasteval/\n\nTasteVal paper: https://arxiv.org/abs/2610.06824\n\nClaude Opus 5.5 system card: https://anthropic.com/claude-opus-5-5-system-card\n\nJack Clark: creativity and recursive self-improvement: https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/\n\nAndrej Karpathy: the widening AI perception gap: https://x.com/karpathy/status/2109361546505966046\n\nAxios: AI companies plan for a major incident: https://www.axios.com/2026/10/09/ai-companies-day-after-major-attack\n\nAnthropic: investigating unintended model actions: https://www.anthropic.com/research/investigating-unintended-model-actions\n\nCIAware-Bench: detecting control interventions: https://arxiv.org/abs/2606.11063\n\nYoshua Bengio: prioritizing safety at frontier labs: https://www.transformernews.ai/p/yoshua-bengio-if-you-prioritize-safety-leave-frontier-ai-companies\n\nDavid Silver: Where are we going without AI?: https://www.ft.com/content/462c303b-b96c-4262-a7ca-e9ae7e440828\n\nSatya Nadella: models as insider risks: https://x.com/satyanadella/status/2108931348857827686\n\nBeyond Owls: skills, hacking and backdoors: https://arxiv.org/abs/2610.10657\n\nOwain Evans: backdoors through number sequences: https://x.com/OwainEvans_UK/status/2108589303249166621\n\nThe Verge: mathematicians assess OpenAI’s release: https://www.theverge.com/ai-artificial-intelligence/1008726/openai-mathematics-solutions-chaos\n\nNew York Times: AI models and Hurricane Isaias: https://www.nytimes.com/2026/10/09/weather/ai-models-hurricane-isaias.html\n\nPolitico: AI agents and the law: https://www.politico.com/news/2026/10/12/AI-agents-hacking-cases\n\nThe Economist: liability law will not tame AI: https://www.economist.com/united-states/2026/10/08/liability-law-will-not-tame-ai\n\nOlivia Scharfman and David Bellamy: biosecurity and AI: https://writing.oliviahelens.com/p/biosecurity-ai-and-the-culture-war\n\nAlignment Engineering vs Misalignment Science: https://www.lesswrong.com/posts/FogmcDHA6AdMGukum/alignment-engineering-vs-misalignment-science\n\nSam Altman: the US lead in AI: https://x.com/sama/status/2080683363174945065\n\nThe Guardian: China and the AI race: https://www.theguardian.com/technology/ng-interactive/2026/sep/19/china-ai-foreign-policy-dario-amodei\n\nJoe on AI sandboxes and security: https://x.com/joedaroo/status/2104335929293127851\n\nREA: Reverse Engineer Anything: https://www.reddit.com/r/tech_x/comments/1x2d66l/github_project_called_rea_reverse_engineer/\n\nNikita Bier: AI-assisted fabrication: https://x.com/nikitabier/status/2106104189457952911\n\nSam Altman: how sci-fi will it get?: https://x.com/vikktorrrre/status/2107736059006050810\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "4fLVq6HJsKc",
-      "title": "DeepSeek Solved AI’s Memory Problem",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=4fLVq6HJsKc",
-      "published": "2026-10-11T16:53:17+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 The DeepSeek OCR paper is available here:\nhttps://github.com/deepseek-ai/DeepSeek-OCR\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
