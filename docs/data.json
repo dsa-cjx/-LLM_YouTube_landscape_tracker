@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:18:21.134679+00:00",
+  "generated_at": "2026-12-04T07:31:19.928394+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -9,11 +9,11 @@
         15
       ],
       [
-        "Two Minute Papers",
+        "Stanford Online",
         15
       ],
       [
-        "Stanford Online",
+        "Two Minute Papers",
         15
       ],
       [
@@ -30,6 +30,71 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "yetJtXkN96M",
+      "title": "Everything You Need to Know About the “Emergency” AI Situation",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
+      "published": "2026-12-04T02:28:38+00:00",
+      "summary": "Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: https://x.ai/bot?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=grok-bot&amp;utm_content=matthew-berman-integration-2\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "2xWJLszSXc0",
+      "title": "Google’s AI might change how EVERY company runs",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=2xWJLszSXc0",
+      "published": "2026-12-03T19:25:42+00:00",
+      "summary": "Gemini is also available for businesses, and it can take on tasks for your team as an AI agent and I had early access. #GoogleCloudPartner\n\nGive it one prompt and it builds its own team of AI agents to get the work done. Decks, spreadsheets, videos, even code.\n\nMy favorite parts:\n• Runs in Google’s cloud, so you can close your laptop and it keeps working.\n• Joins your team as a coworker with its own email, and only sees what you share with it.\n• Picks the best model for each job, including Gemini neon and Claude.\n\nMost personal AI agents are built for one person. This one is built for your whole team.\n\nWhat would you hand it first?\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "kx6314HoVPI",
+      "title": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=kx6314HoVPI",
+      "published": "2026-12-03T17:55:23+00:00",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nHow do AI coding agents work? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-agent, walks through coding agents end to end: the SWE-agent, Claude Code, and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple evaluation framework in practice, and the future of software development with agents.\n\nQuestions this lecture covers:\n- How do AI coding agents work?\n- How do SWE-agent, Claude Code, and OpenHands differ?\n- What is an agent-computer interface?\n- How is SWE-bench used to evaluate coding agents?\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Yang et al., “SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,” NeurIPS (2024)\n- Wang et al., “OpenHands: An Open Platform for AI Software Developers,” ICLR (2025)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/30/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#CodingAgents #AIAgents #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "7M8ugrWxm2A",
+      "title": "Fans Are Trying to Port GTA 6 to PC With AI",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=7M8ugrWxm2A",
+      "published": "2026-12-03T15:37:37+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "rQktQuQajV0",
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "published": "2026-12-03T09:52:34+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "BNzSfo-hEck",
       "title": "He Egged Waymo 30 Times (And Got Away With It)",
@@ -233,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=OvaETEQqxDA",
       "published": "2026-11-28T22:25:59+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -246,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
       "published": "2026-11-28T20:00:31+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow much loss do you lose by mistuning learning rate times weight decay, and when does momentum stop mattering? In this Stanford CS312: Deep Learning Alchemy quiz review, Assistant Professor Tatsunori Hashimoto walks through held-out optimization experiments and shows how many answers can be reasoned out. He covers depth µP vs. CompleteP, cosine decay and a rule of thumb for the learning rate and weight decay tradeoff, momentum at small and large batch sizes, Hyperball learning rate scaling with width, and why scaling weight decay beats scaling learning rate for large batches.\n\nKey questions answered in this lecture:\nQ: Depth µP vs CompleteP: which works better with shared parameter blocks?\nA: CompleteP gave the lowest loss after five steps. Shared blocks are perfectly aligned, so contributions add up linearly and need 1/L scaling, which CompleteP provides, while depth µP corrects for the square root scaling of random weights.\n\nQ: How much loss do you lose by mistuning learning rate times weight decay?\nA: Loss is lowest along the diagonal where LR times WD is constant, and off the diagonal the penalty is roughly quadratic: take the log of how far off the product is, square it, and multiply by about 0.01. Hashimoto was surprised how close this rule of thumb landed.\n\nQ: Does momentum matter at small batch sizes?\nA: At batch size 8, loss is fairly insensitive to momentum, and removing it costs about 0.02, while at batch size 256 there is a sharp cup and removing momentum costs about 0.25, which Hashimoto calls catastrophic.\n\nQ: How does Hyperball's optimal learning rate scale with model width?\nA: Hyperball normalizes updates to the weight's Frobenius norm, which acts like a 1 over square root width step size, between Adam's 1/width scaling and µP's flat scaling. Seeded runs gave exponents around -0.38 to -0.55.\n\nQ: When increasing batch size, should you scale learning rate or weight decay?\nA: Scale weight decay. The optimal peak learning rate bends and stops growing with batch size, as the noisy quadratic model predicts, while the optimal weight decay keeps increasing.\n\nChapters:\n0:00 Optimization quiz review: reasoning it out\n0:28 Q1: Shared blocks, depth µP vs CompleteP\n3:31 Q1b: Alignment and which loss is lowest\n5:04 Q2: Cosine decay and LR times weight decay\n6:08 Q2b: Quadratic penalty rule of thumb\n7:53 Q3: Extrapolating Hyperball scaling trends\n9:00 Q4: Momentum sweep at batch 8 vs 256\n11:15 Q5: Almost µP and learning rate transfer\n14:26 Q6: Hyperball learning rate scaling in width\n17:12 Q7: Large batch: scale weight decay, not LR\n20:01 Tutorials and bonus question logistics\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 8, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -259,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
       "published": "2026-11-28T16:00:24+00:00",
       "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nCan you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases, pairwise vs. pointwise evaluation, and measuring non-determinism with pass@k vs. pass^k.\n\nKey questions answered in this lecture:\nQ: What is LLM-as-a-judge?\nA: A language model stands in for costly human graders, either scoring one solution against a rubric or reference, or comparing two solutions and picking the better one.\n\nQ: What biases do LLM judges have?\nA: John names position bias (favoring the first answer shown), length bias (verbose answers scoring higher until length is controlled), and self-preference (judges favoring their own model's outputs).\n\nQ: Is pairwise or pointwise LLM evaluation better?\nA: John says he hasn't seen clear evidence that one format is better. Both mainly show that preferences can be collected in different forms for downstream training.\n\nQ: What is the difference between pass@k and pass^k?\nA: pass@k counts a task as solved if any of k rollouts succeeds, which suits very hard problems. pass^k requires every rollout to succeed, which suits settings like customer service where reliability matters.\n\nQ: What are the limitations of unit tests for evaluating AI agents?\nA: Unit tests are cheap, fast, and deterministic, but they are static once models pass them, prescriptive about what a solution must look like, and may not cover the whole solution space.\n\nQ: Can an LLM judge whether an agent's trajectory succeeded?\nA: John reports that, out of the box, models are not especially good at telling from a trajectory whether an agent succeeded, so trajectory-based judging needs careful validation.\n\nChapters:\n0:00 Introduction and lecture overview\n4:10 Why verification quality matters\n11:04 Run-to-run variance and choosing a metric\n15:02 Three grader types and unit-test graders\n23:55 Human graders: flexibility vs. cost\n27:49 LLM-as-a-judge: rubric vs. pairwise setups\n30:47 LLM judges replacing BLEU and ROUGE (G-Eval)\n42:06 Learning judges from human preferences\n43:26 Q&amp;A: What counts as \"unnatural\" text?\n45:16 Reward models, RLHF, and InstructGPT\n52:58 MT-Bench, Chatbot Arena, and Prometheus\n1:00:16 Agent-as-a-judge for agent trajectories\n1:10:50 Validating judges: position and length bias\n1:15:39 pass@k vs. pass^k for multiple rollouts\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Grace et al., “Demystifying Evals for AI Agents,” Anthropic (2026)\n- Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” NeurIPS (2023)\n- Ryan et al., “AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators,” ICLR (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/11/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #LLMasJudge #AIEvals",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +337,7 @@
       "url": "https://www.youtube.com/watch?v=2tprCux3XqY",
       "published": "2026-11-27T23:00:23+00:00",
       "summary": "A study calls its result \"statistically significant,\" or a dashboard flags a trend. How do you know it's real and not a false alarm?\n\nIn this clip, Stanford's Kristin Sainani and Regina Nuzzo explain Type I and Type II errors in hypothesis testing with a dating app analogy: a false positive is swiping right on a date who turns out to be a dud, and a false negative is swiping left on someone who would have been your soulmate. \n\nIn Demystifying Data: A Modern Approach to Statistical Understanding, you'll learn to question where data came from, spot bias and error, and evaluate whether a statistical conclusion holds up, using real case studies and plain-language explanations instead of formulas.\n\nEnrollment is now open!\n\nDemystifying Data: A Modern Approach to Statistical Understanding (SOM-XCHE0033)\n🔗https://stanford.io/som-xche0033\n\nGraduate Winter Quarter\n🔗https://stanford.io/Winter-2026\n\nKey questions answered in this video:\nQ: What is a Type I error in statistics?\nA: Nuzzo describes it as a false positive: you reject the null hypothesis when you shouldn't, conclude there is an effect, and publish it, but in fact you're wrong.\n\nQ: What is a Type II error?\nA: A false negative. There is a real effect in your data, but you fail to find it because you don't get a statistically significant result.\n\nQ: How can a dating app help you remember Type I and Type II errors?\nA: A Type I error is like swiping right and going on a date that turns out to be a dud. A Type II error is like swiping left on someone who was your soulmate, so you never meet.\n\nAbout the speakers:\nKristin Sainani is an associate professor at Stanford University and a health and science writer. She holds an MS in statistics and a PhD in epidemiology from Stanford and has taught statistics and writing at Stanford for more than a decade.\n\nRegina Nuzzo is a freelance science writer and professor in Washington, DC. She earned her PhD in Statistics from Stanford and teaches statistics in American Sign Language at Gallaudet University.\n\nTogether, they teach Stanford Online courses and host the podcast Normal Curves.\n\n#Statistics #HypothesisTesting #DataLiteracy",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +350,7 @@
       "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
       "published": "2026-11-27T20:00:06+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhat should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature learning from first principles. He shows why the neural tangent kernel limit is stable but learns no features, derives µP through abc-parameterization so the optimal learning rate transfers across width, and reframes µP as steepest descent in an operator-norm ball. That view leads to Muon, its Newton-Schulz iteration, evidence that it works at scale, and why its benefit may come from boosting small singular values.\n\nKey questions answered in this lecture:\nQ: What is µP (maximal update parameterization) and why does it matter?\nA: Hashimoto frames µP as picking per-layer output multipliers, initialization scales, and learning rates so a network stays both stable and non-trivial (still learning features) as width goes to infinity. The practical payoff is that the optimal learning rate stays put as you scale width.\n\nQ: Why is the neural tangent kernel limit not useful for deep learning?\nA: With an O(1) learning rate and 1/sqrt(m) output scaling, the weights barely move as width grows, so the network reduces to a regression on fixed gradient features with no feature learning. In the word embedding example, it scores basically 0% on word analogies.\n\nQ: What does alignment mean in µP and which alignment should you assume?\nA: Alignment exponents sit between 1/2 (weights and activations behave like independent random objects) and 1 (fully correlated). Everett et al. measure that alignment starts at 0.5 and rises during training before stabilizing below 1, so Hashimoto says the right choice is not clear.\n\nQ: How does the Muon optimizer work?\nA: For each matrix parameter, Muon takes momentum, then replaces the gradient's singular values with ones (UV transpose), which is steepest descent inside an operator-norm ball. It skips the slow SVD by running a quintic Newton-Schulz iteration made of matmuls, and uses AdamW for scalar parameters.\n\nQ: Why does Muon work so well?\nA: Hashimoto notes Muon's tuned quintic does not converge to 1 but oscillates near it, rapidly pushing small singular values up. Follow-up work finds a power of 1/2 beats the sign and randomized singular values still train well, so the key seems to be boosting small, hard-to-update directions rather than exact orthogonalization.\n\nChapters:\n0:00 Optimizers in the infinite-width limit\n3:44 Simplified MLP model from Everett et al.\n6:09 Two goals: stability and non-triviality\n8:21 Neural tangent kernel: stable but no features\n11:29 abc-parameterization: scale, init, learning rate\n16:27 Activation stability at init and Xavier\n23:26 Gradient stability and SGD vs Adam updates\n27:45 Training dynamics and alignment exponents\n43:17 µP and Tensor Programs: learning rate transfer\n49:33 From µP to Muon: operator norm descent\n54:28 Muon in practice: Newton-Schulz iteration\n59:14 Muon at scale: NanoGPT speedrun and Kimi\n1:01:56 Why Muon works: boosting small singular values\n1:07:22 Takeaways for the optimization unit\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Everett et al. (2024), Scaling Exponents Across Parameterizations and Optimizers: https://arxiv.org/abs/2407.05872\n- Tensor Programs V: https://arxiv.org/abs/2203.03466\n- Muon: https://kellerjordan.github.io/posts/muon/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 6, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Muon #Optimization\"",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -369,19 +434,6 @@
       "analysis": null
     },
     {
-      "video_id": "nMPyC3s4Q-0",
-      "title": "They're doing what in the arctic?!",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=nMPyC3s4Q-0",
-      "published": "2026-11-25T21:42:34+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "GaUI0MqNx-Q",
       "title": "Basic Hyperparameter Tuning and Scaling Predictions | Stanford CS312 Quiz Review with Suhas Kotha",
       "channel": "Stanford Online",
@@ -389,19 +441,6 @@
       "url": "https://www.youtube.com/watch?v=GaUI0MqNx-Q",
       "published": "2026-11-25T20:00:08+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow much does validation loss move between random seeds, and how long should learning rate warmup and decay last? In this Stanford CS312: Deep Learning Alchemy quiz review, PhD student Suhas Kotha walks through the answers to held-out experiments on the d8 language model, covering run-to-run variance, training loss jitter and batch size, warmup and WSD decay schedules, parameter and gradient norms under weight decay, and scaling-law extrapolation. Each answer comes with instructor sweeps, related papers, and the mental model updates it supports.\n\nKey questions answered in this lecture:\nQ: How much does validation loss vary between random seeds in LLM pretraining?\nA: In this setup the run-to-run standard deviation is about 0.003 validation loss, and varying only the initialization seed or only the data seed gives nearly all of that variance. Differences near 0.003 are noise; something like 0.02 is likely a real improvement.\n\nQ: How does training loss noise change with batch size?\nA: Train-loss jitter scales roughly as 1 over the square root of batch size, because it is dominated by sampling variance of the batch, not the model; it barely changes with learning rate. Validation loss has far less jitter, so it is the cleaner measurement.\n\nQ: How long should the decay phase of a WSD learning rate schedule be?\nA: To get within 0.02 loss of the best schedule, the cooldown needed to be around 20% of training in this setting. Kotha notes these are not fixed constants and depend on what you train on.\n\nQ: How does learning rate warmup affect the optimal learning rate?\nA: Longer warmup raises the optimal learning rate and tolerance to high learning rates: about 1e-3 to 2e-3 with almost no warmup vs closer to 5e-3 with 30% warmup. The best warmup here was 20-30%, far above the 1% default, and it shrinks at longer token horizons, suggesting warmup should be a fixed number of steps.\n\nQ: Why does parameter norm grow during transformer training and what stops it?\nA: With layer norm the loss does not care about weight scale, so gradient updates are mostly orthogonal to the weights and the norm drifts upward. Lower learning rates slow the drift and weight decay pulls it back; only the combination of weight decay and a linear decay schedule made the norm start decreasing.\n\nQ: Can small-model scaling laws predict which method wins at larger scale?\nA: Fitting on D4 through D9 got the ranking right and predicted that dropout, worse at small sizes, would win at larger parameter counts. Kotha warns that a fit that looks good on all points is no guarantee for further extrapolation.\n\nChapters:\n0:00 How the quiz review works: papers vs experiments\n1:40 Q1: Run-to-run std across seeds (0.003)\n4:48 Training loss jitter: train vs validation\n7:30 Q2: Jitter scales as 1/sqrt(batch size)\n10:01 Q3: Skipping warmup and activation norm spikes\n11:48 Q4: How long the WSD decay phase must be\n15:40 Q5: Warmup raises the optimal learning rate\n19:57 Q6: Parameter and gradient norm trajectories\n22:34 Why norms grow: layer norm and weight decay\n24:50 Q7: Extrapolating scaling laws (dropout, LR)\n26:45 QK norm and learning rate at depth 9\n28:13 Q8: One-token perturbation and run variance\n29:50 Assignment 2 preview: NQM and µP\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded September 29, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #LLM #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "iA0ns69dZGM",
-      "title": "RANKING the BEST AI Models for Coding | TIER LIST",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=iA0ns69dZGM",
-      "published": "2026-11-25T19:28:41+00:00",
-      "summary": "HUGE Eight Sleep Black Friday Deal $700 OFF! https://www.eightsleep.com/matthewberman\nUse Code: MATTHEWBERMAN\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -428,32 +467,6 @@
       "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
       "published": "2026-11-25T09:54:23+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://nasqret.github.io/riemann-rev/guide/proof-guide.pdf\nhttps://alpo.ge/remark.pdf\n\nCompression and building in public:\nhttps://x.com/altryne/status/2124585496013926707\nhttps://x.com/slimer48484/status/2124414071349104804\nhttps://riemann.verifytask.cn/\nhttps://pequalnp.com/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "HbgZFwWj4vY",
-      "title": "What Data Do AI Agents Need? | Stanford CS329Z Lecture 10 with John Yang",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=HbgZFwWj4vY",
-      "published": "2026-11-24T19:13:46+00:00",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhere does the training data for AI agents come from? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-agent, explains what data agents need (traces, demonstrations, and feedback), data for optimization vs. evaluation, data flywheels, and why agents need environments and not just web text. He covers the difference between trajectories and environments, how to verify agent work, and strategies for collecting agent data: human demonstrations, mining the web, synthetic data generation (LLM-synthesized trajectories and tasks like SWE-smith and R2E-Gym), simulated users, and collecting data from human-agent interaction. He also covers pitfalls like reward hacking and overfitting.\n\nKey questions answered in this lecture:\nQ: Why do AI agents need environments if the web already has the knowledge?\nA: The internet is like a textbook and an environment is the lab. Pretraining on code teaches what code looks like, not how to run it, read the output, and iterate.\n\nQ: What is the difference between an agent trajectory and an environment?\nA: A trajectory is a log of thought-action-observation steps used for supervised fine-tuning. An environment has a task, an action space, and verification, and is used for reinforcement learning.\n\nQ: How is training data for AI agents collected?\nA: Five main ways: human demonstrations, mining web artifacts like GitHub PRs and tutorials, LLM-synthesized trajectories, synthesized tasks, and simulated users or environments.\n\nQ: How does SWE-smith create software engineering training tasks?\nA: Instead of mining scarce real PRs, it takes a working repository and deliberately introduces bugs so tests fail reliably, scaling to 50,000 tasks.\n\nQ: What goes wrong when you train agents on this data?\nA: Reward hacking (like checking out the future fixed commit), benchmark memorization, overfitting to a single harness, and degradation from too much SFT data.\n\nChapters:\n0:00 Introduction & roadmap\n4:28 Why data matters: labs & data vendors\n7:04 Recap: pretraining, SFT & RL data\n8:59 Why agents need environments\n14:45 Trajectories vs. environments\n18:37 Verification: tests, rubrics, preferences\n25:27 Five data strategies & human demonstrations\n37:20 Mining the web: SWE-bench, tutorials, video\n54:33 Synthesizing trajectories with LLMs\n1:04:58 Synthesizing tasks: SWE-smith & R2E-Gym\n1:12:30 Simulated users & LLM-as-environment\n1:15:48 Pitfalls: reward hacking & overfitting\n1:23:54 Summary\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Shankar, “Data Flywheels for LLM Applications” (2024)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 10/28/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #TrainingData #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "MkeKXJzJo98",
-      "title": "Claude Just Solved Mathematics (and people are freaking out…)",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=MkeKXJzJo98",
-      "published": "2026-11-24T02:30:08+00:00",
-      "summary": "Try Grok Bot by SpaceXSI (starts at $30 with X Subscription Premium): https://tinyurl.com/yc4b4ymz\n\nThis video was fully edited by Scarlet, our free and open source AI video editor: https://github.com/Forward-Future/scarlet\n\n3Blue1Brown: https://www.youtube.com/watch?v=zqzk43bSdDI\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -636,19 +649,6 @@
       "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
       "published": "2026-10-19T08:49:21+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 Gemini 4 Argon + report are available here:\nhttps://deepmind.google/models/model-cards/gemini-4-argon/\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf\n\nSources:\nhttps://x.com/thebuggeddev/status/2110241991233790456\nhttps://x.com/vib3coded/status/2110136719827747181\nhttps://x.com/EnvolDev/status/2110116583016419760\nhttps://x.com/kickingkeys/status/2110037855452180633\nhttps://x.com/thtbee_/status/2110069786415968754?s=20\nhttps://x.com/demishassabis/status/2110041008100843835?s=20\nhttps://x.com/ann_nnng/status/2110234900616126769?s=20\nhttps://x.com/atomic_chat_hq/status/2110145714659664275?s=20\nhttps://x.com/thebuggeddev/status/2110043093466743194?s=20\nhttps://x.com/maxt3chno/status/2110088443619598716?s=20\nhttps://en.rattibha.com/thread/2107916384277541236\nhttps://x.com/universalmodhq/status/2110150043596681673/video/1\nhttps://x.com/amoufarek/status/2110098721090228530/video/1\nhttps://x.com/anxuanng/status/2110357629159854196/video/1\nhttps://x.com/Avenoxai/status/2110249491140071834/video/1\nhttps://starskirmish.com/bench/v0-2/\n\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "z_sXLlLVUls",
-      "title": "OpenAI’s New AI Is Doing Things We Barely Understand",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=z_sXLlLVUls",
-      "published": "2026-10-13T08:56:12+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 The papers are available here:\nhttps://openai.com/index/sharing-ai-progress-in-mathematics/\nhttps://github.com/openai/math\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
