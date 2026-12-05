@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T06:09:34.421846+00:00",
+  "generated_at": "2026-12-05T19:54:06.141136+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Stanford Online",
+        "Matthew Berman",
         15
       ],
       [
-        "Matthew Berman",
+        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,32 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "nWHyXioJVzQ",
+      "title": "AI News: One of the Wildest Weeks of the Year",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+      "published": "2026-12-05T18:34:43+00:00",
+      "summary": "Get 1,000 free credits at https://firecrawl.dev/forward-future\nFirecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link.\n\n0:00 This week in AI\n0:19 Qwen4-35B-A3B on a local computer\n2:42 Amazon Ergo: a trillion-parameter open model\n5:26 MiniMax M4: benchmarks and pricing\n7:27 MiniMax demos: the Enigma film and an Unreal Engine shooter\n8:12 How far behind are open-weight models?\n9:17 NVIDIA previews Nemotron 4 Super\n9:53 Firecrawl Alexandria\n11:05 Dario Amodei on slowing frontier AI development\n12:52 Dwarkesh Patel’s 90-day public release proposal\n17:15 Jan Leike’s case for internal testing\n18:18 Developers report problems using Claude for AI research\n20:54 Anthropic responds to developers\n21:35 Cursor becomes Grok Build\n21:59 OpenAI models return to Grok Build\n22:27 The encryption story\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "QLb1KU19C0Y",
+      "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=QLb1KU19C0Y",
+      "published": "2026-12-05T18:00:36+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual connections, and mHC.\n\nQuestions this lecture covers:\n- What is signal propagation in deep neural networks?\n- Why do residual connections make deep networks trainable?\n- What is mHC and how does it change the residual stream?\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- ResNet v2: https://arxiv.org/abs/1603.05027\n- Schoenholz et al. (2016): https://arxiv.org/abs/1611.01232\n- mHC: https://arxiv.org/abs/2512.24880\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 22, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Transformers #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "EIxxGpRHZHQ",
       "title": "Optimization Loss Landscapes Predictions | Stanford CS312 Quiz 2 Review with Tatsunori Hashimoto",
@@ -84,7 +110,7 @@
     },
     {
       "video_id": "yetJtXkN96M",
-      "title": "Everything You Need to Know About the “Emergency” AI Situation",
+      "title": "We Need to Talk About the AI “Emergency”",
       "channel": "Matthew Berman",
       "channel_category": "AI Tools",
       "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=tBEypbfzs8k",
       "published": "2026-11-30T21:54:02+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=Om_E0KNlXrE",
       "published": "2026-11-30T20:00:20+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhy does training keep running at the edge of stability instead of blowing up? In this Stanford CS312: Deep Learning Alchemy lecture, Suhas Kotha covers sharpness, self-stabilization, and flat minima, including the edge of stability phenomenon, central flows, and sharpness-aware minimization (SAM).\n\nQuestions this lecture covers:\n- What is the edge of stability in neural network training?\n- How does gradient descent self-stabilize when sharpness gets too high?\n- Do flat minima generalize better than sharp minima?\n- What is sharpness-aware minimization (SAM)?\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nReadings:\n- Edge of Stability: https://arxiv.org/abs/2103.00065\n- Central Flows: https://arxiv.org/abs/2410.24206\n- SAM: https://arxiv.org/abs/2010.01412\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 15, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -421,19 +447,6 @@
       "analysis": null
     },
     {
-      "video_id": "ZGX2NLLLYkY",
-      "title": "How Tesla Generates Its Third-Person Reality View",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=ZGX2NLLLYkY",
-      "published": "2026-11-27T10:57:41+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "u6UYsl-KEoc",
       "title": "DeepMind’s New AI Just Changed The AI Race",
       "channel": "Two Minute Papers",
@@ -441,19 +454,6 @@
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "published": "2026-11-27T08:42:30+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The security report is available here:\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf\n\nSeparable Subsurface Scattering paper:\nhttps://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scattering-with-activision-blizzard/\n\nSources:\n- https://x.com/PromptLLM/status/2124894800654504419\n- https://x.com/thebuggeddev/status/2123170821250400282\n- https://x.com/ai_for_success/status/2123467103110078747\n- https://x.com/thtbee_/status/2123843882937155607\n- https://x.com/crtvTeknologist/status/2123175626039304496\n- https://x.com/ryu15/status/2123597998097899653\n- https://x.com/abhinavflac/status/2123212198663323848\n- https://x.com/IamEmily2050/status/2123344885298389047\n- https://x.com/noclipepe/status/2123352634677481662\n- https://x.com/aiiii498/status/2123324330172129294\n- https://x.com/kimmonismus/status/2123168299890704735\n- https://x.com/kimmonismus/status/2123168339900203199\n- https://x.com/kimmonismus/status/2123168366949245260\n- https://x.com/kimmonismus/status/2123168409450090814\n- https://x.com/kimmonismus/status/2123168435039613096\n- https://x.com/kimmonismus/status/2123168463518826561\n- https://x.com/kimmonismus/status/2123168497060733300\n- https://x.com/kimmonismus/status/2123168533303763074\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "wdjnAOrS7f8",
-      "title": "Noisy Quadratic Model, Momentum & Weight Decay | Stanford CS312 Lecture 3 with Tatsunori Hashimoto",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=wdjnAOrS7f8",
-      "published": "2026-11-26T20:00:30+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhy does mini-batch SGD, a weak algorithm by convex optimization standards, work so well for deep learning? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto breaks down the anatomy of an optimizer: learning rate, batch size, preconditioning, momentum, and AdamW. He uses the noisy quadratic model to explain critical batch size and when momentum pays off, then turns to norms and weight decay, showing how layer norm makes weight norms grow and why weight decay mainly controls the effective learning rate. He closes with Hyperball, which projects weights onto a fixed-radius sphere.\n\nKey questions answered in this lecture:\nQ: What is the noisy quadratic model in deep learning optimization?\nA: A diagonalized quadratic loss with gradient noise whose covariance is aligned with the curvature, so each coordinate can be analyzed separately and batching divides the noise variance by the batch size. Hashimoto uses it to analyze plain SGD, momentum and preconditioning, trading convergence rate against steady-state loss.\n\nQ: Why does increasing batch size stop speeding up training?\nA: Larger batches reduce noise and allow bigger learning rates, but the learning rate cannot exceed the stability limit of 2 over the largest curvature. Past that point, extra batches give strongly diminishing returns, which is the critical batch size.\n\nQ: Does momentum help SGD at small batch sizes?\nA: The NQM predicts momentum adds little at small batch sizes, where noise forces small learning rates, and helps mainly at large batch sizes. Experiments agree, and SGD at batch size 1 roughly matched the AdamW training curve for GPT-3 style training.\n\nQ: Why do weight norms grow in transformers and why does it matter?\nA: Layer norms make the loss nearly scale invariant, so gradients lie tangent to the sphere and each step pushes the norm outward until weight decay balances it. Bigger norms shrink the effective step size (learning rate over norm squared), so you lose control of your learning rate.\n\nQ: What does weight decay do in LLM pretraining?\nA: In one-pass training, Hashimoto argues weight decay mainly controls the effective learning rate, not model complexity, and tuning it can act like tuning the learning rate. AdamC makes weight decay scale with the learning rate schedule to keep the norm equilibrium constant.\n\nQ: What is the Hyperball optimizer?\nA: Take a base update such as AdamW or Muon, normalize it, step, then project the weights back onto a ball whose radius is the Frobenius norm at initialization, leaving embeddings, norm gains and the output head unprojected. AdamH and MuonH were consistently better at scale and gave easier hyperparameter transfer.\n\nChapters:\n0:00 Why optimization matters in deep learning\n3:09 Anatomy of SGD: LR, batch, preconditioning\n8:06 Momentum: heavy ball and Nesterov\n11:12 AdamW recap and decoupled weight decay\n13:39 Deep learning vs convex optimizers\n22:03 The noisy quadratic model (NQM)\n27:32 Steady-state loss and critical batch size\n30:40 Momentum: overdamped vs underdamped\n41:33 Momentum helps only at large batch sizes\n45:41 Preconditioning tradeoffs in the NQM\n49:43 Limits of the quadratic mental model\n55:00 Why parameter norms grow: layer norm\n59:28 Norm growth and effective learning rate\n1:08:42 Hyperball: projecting weights to a sphere\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Zhang et al. (2019), Which Algorithmic Choices Matter at Which Batch Sizes?: https://arxiv.org/abs/1907.04164\n- Weight decay blog: https://whenwen.github.io/wd_blog/public/weight-decay-part-2.html\n- Hyperball: https://arxiv.org/abs/2606.16899\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 1, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization #MachineLearning",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
