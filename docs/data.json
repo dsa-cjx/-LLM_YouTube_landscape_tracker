@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T15:20:10.568667+00:00",
+  "generated_at": "2026-12-06T23:56:43.391216+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Matthew Berman",
+        "Stanford Online",
         15
       ],
       [
-        "Stanford Online",
+        "Matthew Berman",
         15
       ],
       [
@@ -30,6 +30,32 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "9lrkGaHZbJk",
+      "title": "Time Mixing: LSTMs, Attention & SSMs | Stanford CS312 Lecture 8 with Tatsunori Hashimoto",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=9lrkGaHZbJk",
+      "published": "2026-12-06T18:00:30+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space models (SSMs), including exploding and vanishing gradients, attention sinks, and DeltaNet.\n\nQuestions this lecture covers:\n- Why do RNNs suffer from exploding and vanishing gradients?\n- What are attention sinks in transformers?\n- How do state space models and DeltaNet compare to attention?\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Pascanu et al. (2013): https://arxiv.org/abs/1211.5063\n- Attention sinks: https://arxiv.org/abs/2410.10781\n- DeltaNet explained: https://sustcsonglin.github.io/blog/2024/deltanet-1/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: [https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 27, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Attention #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "9HhUKEDurlc",
+      "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=9HhUKEDurlc",
+      "published": "2026-12-06T17:44:08+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "nWHyXioJVzQ",
       "title": "AI News: One of the Wildest Weeks of the Year",
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=FRlLriqpwuo",
       "published": "2026-12-01T06:25:22+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=aCV-e2n2SZ8",
       "published": "2026-12-01T01:11:56+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -369,19 +395,6 @@
       "analysis": null
     },
     {
-      "video_id": "OvaETEQqxDA",
-      "title": "Gemini 4 Neon is ridiculous...",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=OvaETEQqxDA",
-      "published": "2026-11-28T22:25:59+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "hpkd9OYyrXU",
       "title": "Optimization Hyperparameter Invariants Predictions | Stanford CS312 Quiz Review Tatsunori Hashimoto",
       "channel": "Stanford Online",
@@ -428,19 +441,6 @@
       "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
       "published": "2026-11-27T20:00:06+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhat should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature learning from first principles. He shows why the neural tangent kernel limit is stable but learns no features, derives µP through abc-parameterization so the optimal learning rate transfers across width, and reframes µP as steepest descent in an operator-norm ball. That view leads to Muon, its Newton-Schulz iteration, evidence that it works at scale, and why its benefit may come from boosting small singular values.\n\nKey questions answered in this lecture:\nQ: What is µP (maximal update parameterization) and why does it matter?\nA: Hashimoto frames µP as picking per-layer output multipliers, initialization scales, and learning rates so a network stays both stable and non-trivial (still learning features) as width goes to infinity. The practical payoff is that the optimal learning rate stays put as you scale width.\n\nQ: Why is the neural tangent kernel limit not useful for deep learning?\nA: With an O(1) learning rate and 1/sqrt(m) output scaling, the weights barely move as width grows, so the network reduces to a regression on fixed gradient features with no feature learning. In the word embedding example, it scores basically 0% on word analogies.\n\nQ: What does alignment mean in µP and which alignment should you assume?\nA: Alignment exponents sit between 1/2 (weights and activations behave like independent random objects) and 1 (fully correlated). Everett et al. measure that alignment starts at 0.5 and rises during training before stabilizing below 1, so Hashimoto says the right choice is not clear.\n\nQ: How does the Muon optimizer work?\nA: For each matrix parameter, Muon takes momentum, then replaces the gradient's singular values with ones (UV transpose), which is steepest descent inside an operator-norm ball. It skips the slow SVD by running a quintic Newton-Schulz iteration made of matmuls, and uses AdamW for scalar parameters.\n\nQ: Why does Muon work so well?\nA: Hashimoto notes Muon's tuned quintic does not converge to 1 but oscillates near it, rapidly pushing small singular values up. Follow-up work finds a power of 1/2 beats the sign and randomized singular values still train well, so the key seems to be boosting small, hard-to-update directions rather than exact orthogonalization.\n\nChapters:\n0:00 Optimizers in the infinite-width limit\n3:44 Simplified MLP model from Everett et al.\n6:09 Two goals: stability and non-triviality\n8:21 Neural tangent kernel: stable but no features\n11:29 abc-parameterization: scale, init, learning rate\n16:27 Activation stability at init and Xavier\n23:26 Gradient stability and SGD vs Adam updates\n27:45 Training dynamics and alignment exponents\n43:17 µP and Tensor Programs: learning rate transfer\n49:33 From µP to Muon: operator norm descent\n54:28 Muon in practice: Newton-Schulz iteration\n59:14 Muon at scale: NanoGPT speedrun and Kimi\n1:01:56 Why Muon works: boosting small singular values\n1:07:22 Takeaways for the optimization unit\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Everett et al. (2024), Scaling Exponents Across Parameterizations and Optimizers: https://arxiv.org/abs/2407.05872\n- Tensor Programs V: https://arxiv.org/abs/2203.03466\n- Muon: https://kellerjordan.github.io/posts/muon/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 6, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Muon #Optimization\"",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "aDHf1r6ZZRA",
-      "title": "Andrew Ng on Building AI Agents | Stanford CS329Z Fireside Chat with Andrew Ng & Diyi Yang",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=aDHf1r6ZZRA",
-      "published": "2026-11-27T16:00:26+00:00",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nAndrew Ng, founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford, joins Stanford professor Diyi Yang for a fireside chat in Stanford CS329Z: Engineering AI Agents.\n\nKey questions answered in this fireside chat:\nQ: What separates strong AI agent-building teams from weaker ones, according to Andrew Ng?\nA: A disciplined error analysis and evals-driven development process, plus knowing when to move from quick prototyping to rigorous golden-set and regression testing.\n\nQ: Does Andrew Ng think AI chatbots are good for learning?\nA: Not as currently built. He says chatbots were designed to get work done rather than to help people learn, and that cognitive offloading can hurt learning, citing research showing lower exam scores.\n\nQ: What will humans still do better than AI?\nA: Judgment tasks with no single right answer, such as architecture choices, product priorities, and hiring timing. He says the gap between AI performance on verifiable tasks and on judgment tasks is larger than most people realize.\n\nQ: Does Andrew Ng still write or review code by hand?\nA: Mostly not. He relies on rigorous testing, guardrails, and sandboxing instead. Human review still makes sense for small amounts of high-stakes code, but at scale it becomes a bottleneck.\n\nQ: Will open-weight AI models survive?\nA: He is confident they will, and sees overly restrictive regulation as the biggest risk to them.\n\nQ: Will the AI knowledge gap between early adopters and everyone else last?\nA: He expects technical knowledge to spread quickly. The lasting gap will be in implementing AI inside industries and reorganizing teams to be AI-native, which he expects to take about a decade.\n\nChapters:\n0:00 Introduction\n0:24 Error Analysis, Evals, and Rapid Prototyping\n4:52 Where Agents Fail: Harnesses and Sandboxing\n8:56 Is Building Agents an Elegant Process?\n14:21 Human Advantage: Verifiable vs. Judgment Tasks\n20:28 AI Chatbots, Learning, and Judgment\n28:34 Should Engineers Still Write and Review Code?\n41:29 Concise Code and Token Incentives\n43:36 Academic Research vs. Frontier Lab Resources\n47:29 Audience Q&amp;A: Open-Weight Models and Regulation\n49:40 Audience Q&amp;A: AI Knowledge Gaps in the Workforce\n57:43 Audience Q&amp;A: AI Anxiety and Advice for Scientists\n1:01:16 Audience Q&amp;A: Will Humans Stop Writing Code?\n1:07:47 Audience Q&amp;A: AI in Education\n\nAbout the speakers:\nAndrew Ng is the founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford University.\n\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/9/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AndrewNg #AgenticAI #Stanford",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
