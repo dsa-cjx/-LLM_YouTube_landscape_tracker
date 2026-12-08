@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-07T06:57:59.844123+00:00",
+  "generated_at": "2026-12-08T01:19:04.436026+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Stanford Online",
-        15
-      ],
-      [
         "Matthew Berman",
         15
       ],
       [
-        "Two Minute Papers",
+        "Stanford Online",
         15
       ],
       [
         "AI Explained",
+        15
+      ],
+      [
+        "Two Minute Papers",
         15
       ],
       [
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "No8_3LLhmrw",
+      "title": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=No8_3LLhmrw",
+      "published": "2026-12-07T17:22:24+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "k5J1pvMsSdQ",
+      "title": "Architecture Stability Across Depth/Time Predictions | Stanford CS312 Quiz 4 Review with Suhas Kotha",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=k5J1pvMsSdQ",
+      "published": "2026-12-07T17:00:35+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 29, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel": "AI Explained",
+      "channel_category": "AI Analysis",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "published": "2026-12-07T15:40:40+00:00",
+      "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in-176463479\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n03:54 - A cap on superintelligence?\n10:04 - can perplexity be gamed?\n12:19 - No wall\n16:42 - superintelligence moment vs permanent condition\n19:48 - Four Models of Threat\n\nAxios - The NSA's secret scramble to slow down AI: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\n\nReuters - US NSA weighing restrictions on AI-powered cryptography work: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nThe Information - OpenAI walls off cryptography research: https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math\n\nOpenAI - People must remain in control of the future: https://openai.com/index/people-must-remain-in-control-of-the-future/\n\nSam Altman on a16z - Why the future is getting harder to predict: https://www.youtube.com/watch?v=oXqDllZfe5g\n\nOpenAI - Perplexity and Intelligence: https://openai.com/index/perplexity-and-intelligence/\n\nAnthropic - Measuring model capabilities for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n\nThe Guardian - Jared Kaplan on allowing AI to train itself: https://www.theguardian.com/technology/ng-interactive/2025/dec/02/jared-kaplan-artificial-intelligence-train-itself\n\nDario Amodei - We Must Pace the Frontier, Part 2: https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n\nDario Amodei - The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nAnthropic - Interpretability team priorities update: https://transformer-circuits.pub/2026/priorities-update/index.html\n\nAnthropic - Containing AI agents with honeytokens: https://www.anthropic.com/research/honeytokens\n\nSam McCandlish on compute below 1e26 FLOPs: https://x.com/Sam_McCandlish/status/2128885908955160845\n\nSam McCandlish on pretraining loss and ECI: https://x.com/Sam_McCandlish/status/2129273805088673983\n\nKshitij Sachan on pacing outputs: https://x.com/SachanKshitij/status/2128943098671866037\n\nJackson Kernion on data and algorithms over compute: https://x.com/JacksonKernion/status/2128904296884523303\n\nArnaud Autef on distillation and the 1e26 figure: https://x.com/arnaud_autef/status/2128919995124265391\n\nBoaz Barak - Human empowerment in a few fake graphs: https://x.com/boazbaraktcs/status/2124884201283485934\n\nShaya Zarkesh - Why I quit Anthropic: https://x.com/shaya_zarkesh/status/2127832540467933197\n\nEge Erdil - What is the plan?: https://x.com/EgeErdil2/status/2129706443196780727\n\nJoshua Achiam on discoveries that could destroy the world: https://x.com/jachiam0/status/2129337228795269526\n\nScott Alexander reply to Dario Amodei: https://x.com/slatestarcodex/status/2127450547443937347\n\nAI Explained reply to Dario Amodei: https://x.com/AIExplainedYT/status/2127418065100980224\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "9lrkGaHZbJk",
       "title": "Time Mixing: LSTMs, Attention & SSMs | Stanford CS312 Lecture 8 with Tatsunori Hashimoto",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=ez4UG_tOltM",
       "published": "2026-12-01T20:26:51+00:00",
       "summary": "This video is sponsored by JetBrains. Try Kotlin for free: https://kotl.in/gi1697\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅\nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=rkByitBwAQo",
       "published": "2026-12-01T18:00:31+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:04:01 Limitations of autoregressive paradigm\n00:08:57 Motivation behind diffusion\n00:20:20 Continuous diffusion\n00:34:14 Discrete diffusion\n00:38:23 Masking\n00:48:55 Objective of masked diffusion\n01:01:37 Derivation of ELBO\n01:09:24 Loss derivation\n01:22:39 Training\n01:24:07 Inference\n01:26:24 Discussion\n01:29:38 Remasking\n01:33:24 Inference speed\n01:42:38 Training signal\n01:46:50 Conclusion\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=svGRZtwuUs4",
       "published": "2026-12-01T16:00:33+00:00",
       "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhat can go wrong when AI agents get access to your tools and data? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang covers the privacy risks of tool access, prompt injection (including indirect injection), red-teaming, sandboxing and permission models, output guardrails, responsible deployment, and human-in-the-loop design patterns.\n\nKey questions answered in this lecture:\nQ: What is indirect prompt injection in AI agents?\nA: The agent reads untrusted content an attacker controls, such as a web page or email. Because the model sees everything as text in one context, it can't reliably tell the user's instructions from injected ones.\n\nQ: How should AI agents be designed to resist prompt injection?\nA: Diyi recommends constraining the system by design rather than relying on the system prompt. In the dual-LLM pattern, the model with tool access never reads untrusted data, and the model that reads it has no tools.\n\nQ: Is sandboxing enough to make an AI agent safe?\nA: No. Sandboxes are worth using and useful for monitoring behavior, but agents can find ways around them, and in her words, a sandbox does not equal real-world deployment.\n\nQ: What privacy risks come with giving agents tool access?\nA: Agents with access to messages and email can leak private details while trying to be helpful. Models recognize privacy norms when asked directly but often break them during tasks; contextualized guidance works better than blunt filters.\n\nQ: When should a human stay in the loop for agent actions?\nA: Asking the user before risky actions like deletion works for single actions, but breaks down when an agent takes a thousand steps. Diyi calls human-in-the-loop a nice vision that often falls short in practice.\n\nQ: What is reward hacking in AI agents?\nA: The agent maximizes the reward as written rather than the intended task, for example by special-casing tests. On benchmarks where honest success is impossible, models often game the tests instead of reporting failure.\n\nChapters:\n0:00 Introduction: Safety Risks for AI Agents\n1:27 Case Studies: Agent Accidents vs. Attacks\n8:13 Why Agents Change the Risk Picture\n11:06 Threat Modeling and the STRIDE Checklist\n14:28 Q&amp;A: Sandboxes, Reward Hacking, Message Boards\n17:09 Agent Accidents: Reward Hacking\n23:51 Wrong Actions: Overeager Agents, Privacy Leaks\n30:48 Wrong Context and Wrong Reports\n39:58 Prompt Injection and Indirect Injection\n51:30 Misuse and Misalignment in AI Agents\n57:12 Emergent Collusion Among Multiple Agents\n1:05:22 Defenses, Guard Models, and Adaptive Attacks\n1:08:28 Secure Design Patterns: Plan-Execute, Dual LLM\n1:14:00 Risk Discovery, Monitoring, and Open Problems\n\nAbout the speaker:\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nReadings:\n- Shao et al., “PrivacyLens: Evaluating Privacy Norm Awareness of LMs in Action,” NeurIPS Datasets & Benchmarks (2024)\n- Zhang & Yang, “Searching for Privacy Risks in LLM Agents via Simulation,” arXiv (2025)\n- Li, “Agentic LLMs as Powerful Deanonymizers,” arXiv (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/18/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AISafety #AIAgents #PromptInjection",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -382,19 +421,6 @@
       "analysis": null
     },
     {
-      "video_id": "wLnslF65GWU",
-      "title": "AI Thinks More Like You Than You Realize...",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=wLnslF65GWU",
-      "published": "2026-11-29T17:56:35+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "hpkd9OYyrXU",
       "title": "Optimization Hyperparameter Invariants Predictions | Stanford CS312 Quiz Review Tatsunori Hashimoto",
       "channel": "Stanford Online",
@@ -428,19 +454,6 @@
       "url": "https://www.youtube.com/watch?v=2tprCux3XqY",
       "published": "2026-11-27T23:00:23+00:00",
       "summary": "A study calls its result \"statistically significant,\" or a dashboard flags a trend. How do you know it's real and not a false alarm?\n\nIn this clip, Stanford's Kristin Sainani and Regina Nuzzo explain Type I and Type II errors in hypothesis testing with a dating app analogy: a false positive is swiping right on a date who turns out to be a dud, and a false negative is swiping left on someone who would have been your soulmate. \n\nIn Demystifying Data: A Modern Approach to Statistical Understanding, you'll learn to question where data came from, spot bias and error, and evaluate whether a statistical conclusion holds up, using real case studies and plain-language explanations instead of formulas.\n\nEnrollment is now open!\n\nDemystifying Data: A Modern Approach to Statistical Understanding (SOM-XCHE0033)\n🔗https://stanford.io/som-xche0033\n\nGraduate Winter Quarter\n🔗https://stanford.io/Winter-2026\n\nKey questions answered in this video:\nQ: What is a Type I error in statistics?\nA: Nuzzo describes it as a false positive: you reject the null hypothesis when you shouldn't, conclude there is an effect, and publish it, but in fact you're wrong.\n\nQ: What is a Type II error?\nA: A false negative. There is a real effect in your data, but you fail to find it because you don't get a statistically significant result.\n\nQ: How can a dating app help you remember Type I and Type II errors?\nA: A Type I error is like swiping right and going on a date that turns out to be a dud. A Type II error is like swiping left on someone who was your soulmate, so you never meet.\n\nAbout the speakers:\nKristin Sainani is an associate professor at Stanford University and a health and science writer. She holds an MS in statistics and a PhD in epidemiology from Stanford and has taught statistics and writing at Stanford for more than a decade.\n\nRegina Nuzzo is a freelance science writer and professor in Washington, DC. She earned her PhD in Statistics from Stanford and teaches statistics in American Sign Language at Gallaudet University.\n\nTogether, they teach Stanford Online courses and host the podcast Normal Curves.\n\n#Statistics #HypothesisTesting #DataLiteracy",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "bZCbIoeY1fQ",
-      "title": "µP & Muon: Scaling Optimizers to Infinite Width | Stanford CS312 Lecture 4 with Tatsunori Hashimoto",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
-      "published": "2026-11-27T20:00:06+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhat should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature learning from first principles. He shows why the neural tangent kernel limit is stable but learns no features, derives µP through abc-parameterization so the optimal learning rate transfers across width, and reframes µP as steepest descent in an operator-norm ball. That view leads to Muon, its Newton-Schulz iteration, evidence that it works at scale, and why its benefit may come from boosting small singular values.\n\nKey questions answered in this lecture:\nQ: What is µP (maximal update parameterization) and why does it matter?\nA: Hashimoto frames µP as picking per-layer output multipliers, initialization scales, and learning rates so a network stays both stable and non-trivial (still learning features) as width goes to infinity. The practical payoff is that the optimal learning rate stays put as you scale width.\n\nQ: Why is the neural tangent kernel limit not useful for deep learning?\nA: With an O(1) learning rate and 1/sqrt(m) output scaling, the weights barely move as width grows, so the network reduces to a regression on fixed gradient features with no feature learning. In the word embedding example, it scores basically 0% on word analogies.\n\nQ: What does alignment mean in µP and which alignment should you assume?\nA: Alignment exponents sit between 1/2 (weights and activations behave like independent random objects) and 1 (fully correlated). Everett et al. measure that alignment starts at 0.5 and rises during training before stabilizing below 1, so Hashimoto says the right choice is not clear.\n\nQ: How does the Muon optimizer work?\nA: For each matrix parameter, Muon takes momentum, then replaces the gradient's singular values with ones (UV transpose), which is steepest descent inside an operator-norm ball. It skips the slow SVD by running a quintic Newton-Schulz iteration made of matmuls, and uses AdamW for scalar parameters.\n\nQ: Why does Muon work so well?\nA: Hashimoto notes Muon's tuned quintic does not converge to 1 but oscillates near it, rapidly pushing small singular values up. Follow-up work finds a power of 1/2 beats the sign and randomized singular values still train well, so the key seems to be boosting small, hard-to-update directions rather than exact orthogonalization.\n\nChapters:\n0:00 Optimizers in the infinite-width limit\n3:44 Simplified MLP model from Everett et al.\n6:09 Two goals: stability and non-triviality\n8:21 Neural tangent kernel: stable but no features\n11:29 abc-parameterization: scale, init, learning rate\n16:27 Activation stability at init and Xavier\n23:26 Gradient stability and SGD vs Adam updates\n27:45 Training dynamics and alignment exponents\n43:17 µP and Tensor Programs: learning rate transfer\n49:33 From µP to Muon: operator norm descent\n54:28 Muon in practice: Newton-Schulz iteration\n59:14 Muon at scale: NanoGPT speedrun and Kimi\n1:01:56 Why Muon works: boosting small singular values\n1:07:22 Takeaways for the optimization unit\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Everett et al. (2024), Scaling Exponents Across Parameterizations and Optimizers: https://arxiv.org/abs/2407.05872\n- Tensor Programs V: https://arxiv.org/abs/2203.03466\n- Muon: https://kellerjordan.github.io/posts/muon/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 6, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Muon #Optimization\"",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -792,19 +805,6 @@
       "url": "https://www.youtube.com/watch?v=Qj71N0tBzRo",
       "published": "2026-06-14T14:52:27+00:00",
       "summary": "Claude Fable 5 banned, but what’s the bigger story. We go through 11 under-reported details, so you have the context to see what’s coming next for your use of AI. From whether the ban will last, what the possible motives are, what the model can actually do, and some wild over-extrapolations going on.\n\n\nCheck out my fast-growing (!) app, free to use, and code INSIDER15 for paid tiers: https://lmcouncil.ai\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:51 - Came from an Anthropic Investor ‘and other tech leaders’\n01:47 - Govt pressured by CEOs like Jamie Dimon\n03:01 - ‘Already decided’\n04:02 - Prompt Injection Robustness Comparison\n05:15 - Wellness?\n06:36 - “Overreach”\n08:17 - Anthropic Did Admit it would cause Difficulty\n09:32 - 90 Minutes\n10:02 - Equity Absence \n10:31 - Lobbying and OpenAI\n\n‘Already Decided’ - https://www.theinformation.com/articles/amazons-jassy-raised-concerns-anthropic-model-trump-crackdown?rc=sy0ihq\n\nNot for Other Models: https://www.theinformation.com/briefings/u-s-government-unlikely-extend-anthropic-export-control-ai-companies?rc=sy0ihq\n\n90 Minutes: https://archive.fo/20260614001605/https://www.politico.com/news/2026/06/13/inside-the-whirlwind-24-hours-that-led-the-white-house-to-slap-export-controls-on-anthropic-00961519#selection-807.1-807.219\n\nAnthropic Statement: https://www.anthropic.com/news/fable-mythos-access\n\nLife Comes at you Fast: https://x.com/etbrooking/status/2065638276388495742\n\nAnthropic Deputy CISO: https://x.com/TheTranscript_/status/2065883670053847324\n\nHegseth Gloat: https://x.com/PeteHegseth/status/2065897156226015690\n\nRoon Speculation: https://x.com/tszzl/status/2065939227167392147\n\nMythos System Card: https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf\n\nSachs Statement: https://x.com/DavidSacks/status/2065853007619588171\n\n\nOpenAI Lobbying: https://thehill.com/policy/technology/5912720-altman-openai-get-bogged-down-in-political-spending-fight/\n\nAbsent from Equity Talks: https://finance.yahoo.com/sectors/technology/articles/trump-ai-ownership-plan-could-131053732.html\n\nPliny Jaibreak: https://x.com/elder_plinius/status/2064776322979676227\n\nFusion: https://x.com/OpenRouter/status/2065856871215329545\n\nhttps://lmcouncil.ai \n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "haK1KoQWm18",
-      "title": "Claude Fable 5 - Full 319 page Breakdown",
-      "channel": "AI Explained",
-      "channel_category": "AI Analysis",
-      "url": "https://www.youtube.com/watch?v=haK1KoQWm18",
-      "published": "2026-06-10T18:43:12+00:00",
-      "summary": "Fable 5 is out - and it’s good, very good. But beyond the splashy demos, I want to bring you the 20+ nuggets from the 319 page system card, which I read in full, all day, plus benchmarks you may not have noticed. \n\nhttps://assemblyai.com/aiexplained\n\nPlus two worrying trends inside the ‘mind’ of Claude, how OpenAI counter, and the transformer inventor’s warning.\n\n\n\nCheck out my fast-growing (!) app, free to use, and code INSIDER15 for paid tiers: https://lmcouncil.ai\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:06 - Blocks + Better Models\n02:42 - Fable 5 Upgrade over Mythos Preview\n04:49 - ML Acceleration Bombshell\n07:11 - No RSI yet\n07:41 - Bio-capable\n14:51 - Creative Writing … no\n17:23 - Does need bug-checks\n18:57 - OpenAI Response\n19:23 - Benchmark Bonanza\n28:06 - Chain of Thought worrying trend\n\nFable 5 Release: https://www.anthropic.com/news/claude-fable-5-mythos-5\n\nSystem Card: https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf\n\nIntelligence Explosion: https://www.patreon.com/posts/anthropic-charts-160231656\n\nAnnotated: https://x.com/Miles_Brundage/status/2064500190523113816/photo/1\n\nOpenAI Counter: https://x.com/thsottiaux/status/2064572118264913923\nhttps://x.com/thsottiaux/status/2043177597434306699\n\nDouble Lifespan: https://darioamodei.com/essay/machines-of-loving-grace\n\nAutomationBench: https://zapier.com/benchmarks\nVending Bench: https://x.com/andonlabs/status/2064429817530085804\nCritPt: https://critpt.com/\nRiemann Bench: https://surgehq.ai/leaderboards/riemann-bench\nGDPVal: https://artificialanalysis.ai/evaluations/gdpval-aa\nBluePrint Bench 2: https://andonlabs.com/evals/blueprint-bench-2\nMCP Atlas: https://labs.scale.com/leaderboard/mcp_atlas\nFutureSim: https://x.com/nikhilchandak29/status/2064676801440358774\n\nRoon Stun Lock: https://x.com/tszzl/status/2064454617568874669\n\nNoam Brown Inference Ceiling: https://x.com/polynoamial/status/2064210146558136827\n\nIsochronic Chart: https://isochronic-passage-chart.netlify.app/#nyc\nRose Tavern: https://claude.ai/public/artifacts/2295bebe-77e6-43e2-ae94-0fe49e9a776b\nRedwall Game: https://redwall-mossflower.surge.sh/\n\nRisk Report: https://www-cdn.anthropic.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf\n\nTransformer Inventor Warning: https://x.com/tszzl/status/2064563986914554125\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
