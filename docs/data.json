@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-08T01:19:04.436026+00:00",
+  "generated_at": "2026-12-08T17:41:55.884407+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Matthew Berman",
-        15
-      ],
-      [
         "Stanford Online",
         15
       ],
       [
-        "AI Explained",
+        "Matthew Berman",
         15
       ],
       [
         "Two Minute Papers",
+        15
+      ],
+      [
+        "AI Explained",
         15
       ],
       [
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "TyXdoxxVgYU",
+      "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=TyXdoxxVgYU",
+      "published": "2026-12-08T17:00:28+00:00",
+      "summary": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai\n\nIn a CS153 Frontier Systems lecture, the class follows Google's TPUs from the data center to the people who train on them. Rob Riachi, a research engineer at Google DeepMind, describes how he went from a software engineer with no machine learning background and no PhD to a core contributor on Nano Banana. Along the way, a roommate pushed him to teach himself CUDA. He then built a ray tracing engine that used a GAN for real-time super resolution and did open-source work making Whisper run fast on Apple Silicon.\n\nUsing Nano Banana as a case study, Riachi explains why the team moved away from text-to-image and toward editing built into the language model. The bet was that a model trained on the internet's text could handle media tasks it was never explicitly trained for. He talks frankly about the trade-offs in the first Gemini native image release, which came out a week before OpenAI's Ghibli moment, and about the jumps in quality with Nano Banana and Nano Banana Pro. He then applies those lessons to the course's One-Person Frontier Lab project. Pick a niche eval to own. Inspect your data right before it reaches the model. Review every post-training example by hand. Put the model in front of real users, and turn their complaints into a held-out eval.\n\nIn Q&amp;A, Riachi covers abstract versus pixel-space representations, the growing share of compute going to RL, and why real-time multimodal generation is so hard to serve. He also explains why the simplest architectures tend to scale best and how he relies on safety and policy experts to think through second-order effects. His advice to students is to become AI native, go breadth first, and trust that you can teach yourself anything.\"\n\nFollow along with the course schedule and syllabus. Visit: https://cs153.stanford.edu/\n\nAbout the speaker:\nRobert \"Rob\" Riachi is a research engineer at Google DeepMind. In two and a half years there, he has worked on the Imagen 2 through Imagen 4 models, Veo, Gemini native image generation, Nano Banana and Nano Banana Pro, as well as world simulation and omni-modal work. Over the past year, his focus has been pre-training at the frontier, including Gemini 2.5 and Gemini 3. He recently moved to work on code.\n\nRob joined DeepMind on the applied team, where he distilled and post-trained models for launch. He later moved into research alongside some of the field's leading diffusion researchers. Before DeepMind, he held software and machine learning engineering roles at companies including Bloomberg and Splunk.\n\nRob is largely self-taught in machine learning. He studied computer science and statistics at the University of Waterloo. While working full-time, he taught himself CUDA, built a GPU ray tracing engine with real-time super resolution, and worked on open-source projects to run Whisper on Apple Silicon.\n\nView the full playlist: https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "gv5jE511B9o",
+      "title": "How Scarlet Edited My Video From Spoken Notes",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=gv5jE511B9o",
+      "published": "2026-12-08T16:32:04+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "9cAkSBXcPUk",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "published": "2026-12-08T14:23:44+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witcheer/status/2128798970592030934\nhttps://x.com/analogalok/status/2128823743585902893\nhttps://x.com/loktar00/status/2128699741164777781\nhttps://x.com/loktar00/status/2128695052377756142\nhttps://x.com/talkaboutdesign/status/2129245762525528462\nhttps://x.com/leo114119/status/2130197818841419983/video/1\nhttps://x.com/bing_xxxx/status/2128896549715665198\nhttps://x.com/unbug/status/2129194870418153745/video/1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "No8_3LLhmrw",
       "title": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
       "published": "2026-12-02T09:36:15+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=87tHKfFoLoA",
       "published": "2026-12-02T00:50:11+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=sEYpIkrFAUA",
       "published": "2026-12-01T20:46:17+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -395,19 +434,6 @@
       "analysis": null
     },
     {
-      "video_id": "Q4IuK8u0KBg",
-      "title": "I Tested NVIDIA RTX Spark on the Microsoft Surface Laptop Ultra",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=Q4IuK8u0KBg",
-      "published": "2026-11-30T17:36:26+00:00",
-      "summary": "Explore NVIDIA RTX Spark: https://www.nvidia.com/en-us/products/rtx-spark/?ncid=so-infl-616726\n\nI tested the Microsoft Surface Laptop Ultra with NVIDIA RTX Spark for gaming, video editing, and local AI. I played Gears of War: E-Day, then turned off Wi-Fi and asked a local AI model to write code. The laptop’s NVIDIA Grace CPU and Blackwell RTX GPU share memory, which helps larger AI models fit on the machine. For the video editing test, I scrubbed through my own footage on the same laptop. Sponsored by NVIDIA.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "yYdwC786e1A",
       "title": "Loss Landscapes: Basins, River Valleys & Saddle Points | Stanford CS312 Lecture 5 with Suhas Kotha",
       "channel": "Stanford Online",
@@ -441,19 +467,6 @@
       "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
       "published": "2026-11-28T16:00:24+00:00",
       "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nCan you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases, pairwise vs. pointwise evaluation, and measuring non-determinism with pass@k vs. pass^k.\n\nKey questions answered in this lecture:\nQ: What is LLM-as-a-judge?\nA: A language model stands in for costly human graders, either scoring one solution against a rubric or reference, or comparing two solutions and picking the better one.\n\nQ: What biases do LLM judges have?\nA: John names position bias (favoring the first answer shown), length bias (verbose answers scoring higher until length is controlled), and self-preference (judges favoring their own model's outputs).\n\nQ: Is pairwise or pointwise LLM evaluation better?\nA: John says he hasn't seen clear evidence that one format is better. Both mainly show that preferences can be collected in different forms for downstream training.\n\nQ: What is the difference between pass@k and pass^k?\nA: pass@k counts a task as solved if any of k rollouts succeeds, which suits very hard problems. pass^k requires every rollout to succeed, which suits settings like customer service where reliability matters.\n\nQ: What are the limitations of unit tests for evaluating AI agents?\nA: Unit tests are cheap, fast, and deterministic, but they are static once models pass them, prescriptive about what a solution must look like, and may not cover the whole solution space.\n\nQ: Can an LLM judge whether an agent's trajectory succeeded?\nA: John reports that, out of the box, models are not especially good at telling from a trajectory whether an agent succeeded, so trajectory-based judging needs careful validation.\n\nChapters:\n0:00 Introduction and lecture overview\n4:10 Why verification quality matters\n11:04 Run-to-run variance and choosing a metric\n15:02 Three grader types and unit-test graders\n23:55 Human graders: flexibility vs. cost\n27:49 LLM-as-a-judge: rubric vs. pairwise setups\n30:47 LLM judges replacing BLEU and ROUGE (G-Eval)\n42:06 Learning judges from human preferences\n43:26 Q&amp;A: What counts as \"unnatural\" text?\n45:16 Reward models, RLHF, and InstructGPT\n52:58 MT-Bench, Chatbot Arena, and Prometheus\n1:00:16 Agent-as-a-judge for agent trajectories\n1:10:50 Validating judges: position and length bias\n1:15:39 pass@k vs. pass^k for multiple rollouts\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Grace et al., “Demystifying Evals for AI Agents,” Anthropic (2026)\n- Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” NeurIPS (2023)\n- Ryan et al., “AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators,” ICLR (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/11/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #LLMasJudge #AIEvals",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "2tprCux3XqY",
-      "title": "Swipe Right, Swipe Left: Type I vs. Type II Errors Explained by Kristin Sainani & Regina Nuzzo",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=2tprCux3XqY",
-      "published": "2026-11-27T23:00:23+00:00",
-      "summary": "A study calls its result \"statistically significant,\" or a dashboard flags a trend. How do you know it's real and not a false alarm?\n\nIn this clip, Stanford's Kristin Sainani and Regina Nuzzo explain Type I and Type II errors in hypothesis testing with a dating app analogy: a false positive is swiping right on a date who turns out to be a dud, and a false negative is swiping left on someone who would have been your soulmate. \n\nIn Demystifying Data: A Modern Approach to Statistical Understanding, you'll learn to question where data came from, spot bias and error, and evaluate whether a statistical conclusion holds up, using real case studies and plain-language explanations instead of formulas.\n\nEnrollment is now open!\n\nDemystifying Data: A Modern Approach to Statistical Understanding (SOM-XCHE0033)\n🔗https://stanford.io/som-xche0033\n\nGraduate Winter Quarter\n🔗https://stanford.io/Winter-2026\n\nKey questions answered in this video:\nQ: What is a Type I error in statistics?\nA: Nuzzo describes it as a false positive: you reject the null hypothesis when you shouldn't, conclude there is an effect, and publish it, but in fact you're wrong.\n\nQ: What is a Type II error?\nA: A false negative. There is a real effect in your data, but you fail to find it because you don't get a statistically significant result.\n\nQ: How can a dating app help you remember Type I and Type II errors?\nA: A Type I error is like swiping right and going on a date that turns out to be a dud. A Type II error is like swiping left on someone who was your soulmate, so you never meet.\n\nAbout the speakers:\nKristin Sainani is an associate professor at Stanford University and a health and science writer. She holds an MS in statistics and a PhD in epidemiology from Stanford and has taught statistics and writing at Stanford for more than a decade.\n\nRegina Nuzzo is a freelance science writer and professor in Washington, DC. She earned her PhD in Statistics from Stanford and teaches statistics in American Sign Language at Gallaudet University.\n\nTogether, they teach Stanford Online courses and host the podcast Normal Curves.\n\n#Statistics #HypothesisTesting #DataLiteracy",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -649,19 +662,6 @@
       "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
       "published": "2026-10-28T17:32:40+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 DeepSeek v4.1 Flash 1017 is available here:\nhttps://api-docs.deepseek.com/news/news261017/\n\nSources:\nhttps://x.com/marcthecreatorr/status/2111427716142571554/video/1\nhttps://x.com/olezhavich/status/2112897791022264814/video/1\nhttps://x.com/notjazii/status/2111432925313179689/video/1\nhttps://x.com/izag82161/status/2113126108787089811/video/1\nhttps://x.com/notjazii/status/2111414086349336841/photo/1\nhttps://x.com/EnvolDev/status/2112304943076184535/video/1\nhttps://x.com/loktar00/status/2111468860935127532/video/1\nhttps://x.com/ItsmeAjayKV/status/2114036230354788581/video/1\nhttps://x.com/SPAC89/status/2111413922989224089/video/1\nhttps://x.com/marcthecreatorr/status/2114074078340649183/video/1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "LWxX6vvHfrc",
-      "title": "Gemini 4 Argon Is Not What I Expected",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
-      "published": "2026-10-19T08:49:21+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 Gemini 4 Argon + report are available here:\nhttps://deepmind.google/models/model-cards/gemini-4-argon/\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf\n\nSources:\nhttps://x.com/thebuggeddev/status/2110241991233790456\nhttps://x.com/vib3coded/status/2110136719827747181\nhttps://x.com/EnvolDev/status/2110116583016419760\nhttps://x.com/kickingkeys/status/2110037855452180633\nhttps://x.com/thtbee_/status/2110069786415968754?s=20\nhttps://x.com/demishassabis/status/2110041008100843835?s=20\nhttps://x.com/ann_nnng/status/2110234900616126769?s=20\nhttps://x.com/atomic_chat_hq/status/2110145714659664275?s=20\nhttps://x.com/thebuggeddev/status/2110043093466743194?s=20\nhttps://x.com/maxt3chno/status/2110088443619598716?s=20\nhttps://en.rattibha.com/thread/2107916384277541236\nhttps://x.com/universalmodhq/status/2110150043596681673/video/1\nhttps://x.com/amoufarek/status/2110098721090228530/video/1\nhttps://x.com/anxuanng/status/2110357629159854196/video/1\nhttps://x.com/Avenoxai/status/2110249491140071834/video/1\nhttps://starskirmish.com/bench/v0-2/\n\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
