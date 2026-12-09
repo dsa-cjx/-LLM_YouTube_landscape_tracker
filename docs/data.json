@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:15:35.954973+00:00",
+  "generated_at": "2026-12-09T19:59:48.822831+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -30,6 +30,32 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "RMt6D0oxBDg",
+      "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=RMt6D0oxBDg",
+      "published": "2026-12-09T18:00:18+00:00",
+      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh \n\nIs your use of AI helping you learn, or quietly replacing the learning? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey covers how to use AI for learning in a way that serves your long-term interests. She surveys the roles AI can play, from concept explainer and practice-question generator to grader and accessibility aid, and argues that good AI use should make you work harder and struggle more, like a good personal trainer. She then introduces learning science concepts, including Bloom's Taxonomy, transfer, productive struggle, and expectation failure, and shows how to prompt AI to challenge you. The lecture closes with keeping an AI dependency log, defining your own no-delegation zones, preserving your voice, and the disclosure norms that keep communities honest about AI use.\n\nKey questions answered in this lecture:\nQ: How should you use AI to maximize your learning?\nA: Bailey's guideline is that AI use should make you spend more time on a task, work harder, and struggle more than you would have otherwise. She compares it to physical fitness, where a good personal trainer pushes you to do more, not less.\n\nQ: What is Bloom's Taxonomy and why does it matter when using AI to study?\nA: Bloom's Taxonomy ranks mastery from remember, understand, and apply up to analyze, evaluate, and create. Bailey warns that reading a provided solution is the understand level, not the apply level, so AI-generated practice exams can keep you from the deeper thinking that building your own practice exam requires.\n\nQ: What is productive struggle?\nA: It is time spent wrestling with a concept that feels wasted but is a necessary part of learning. Bailey says to be mindful that AI does not circumvent it, because repeated effort is when connections between neurons form.\n\nQ: What is expectation failure and how can AI help create it?\nA: Expectation failure is the jolt of confidently expecting one answer and finding out you were wrong, which primes the brain to absorb new information. Bailey suggests prompting AI to ask questions you are likely to get wrong, then working out where your reasoning went off track.\n\nQ: What is an AI dependency log?\nA: It is a lightweight record of the tasks you use AI for, reviewed periodically to ask which skills may be atrophying, which new skills are not developing, and which Bloom's levels you are not reaching. Bailey notes that the same AI use carries different risk for a novice than for an expert.\n\nQ: How should you disclose your use of AI?\nA: Bailey recommends being specific, like a nutrition label: name the model and version, describe the nature of the use, note ethical considerations, affirm your responsibility as the author, and state the steps you took to review the work.\n\nAbout the speaker:\nCynthia Bailey is a Senior Lecturer in the Computer Science Department at Stanford University. In 2023-2024, she served as an AI Policy Fellow in the United States Senate through the American Association for the Advancement of Science (AAAS). Her scholarship focuses on computer science education, AI/machine learning, and the social impacts of technology. This work includes creating groundbreaking courses such as Equity and Governance for Artificial Intelligence and Race and Gender in Silicon Valley. Her teaching and research awards include the Lloyd W. Dinkelspiel Award for exceptional contributions to undergraduate education at Stanford, the Lasting Impact Award from the International Computing Education Research conference, a \"Top 10 Papers of All Time\" award at the 50th anniversary of the ACM SIGCSE Technical Symposium, and the Stanford Society of Women Engineers' Professor of the Year. She has consulted for Apple, NASA, law firms, and machine learning startups. She holds a Ph.D. in Computer Science from UC San Diego.\n\nCourse website: https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/\nWatch the full CS193T playlist: https://www.youtube.com/playlist?list=PLDrJO3v_iAZY\n\nRecorded November 17, 2026, in CS193T: Thinking with AI, a Stanford University course taught by Cynthia Bailey.\n\n#AI #Learning #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "FKAAgghZliI",
+      "title": "So AI just BROKE Video Editing... Let's talk about it.",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
+      "published": "2026-12-09T04:33:20+00:00",
+      "summary": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "TyXdoxxVgYU",
       "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
       "published": "2026-12-03T09:52:34+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=BNzSfo-hEck",
       "published": "2026-12-03T01:29:40+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -395,19 +421,6 @@
       "analysis": null
     },
     {
-      "video_id": "tBEypbfzs8k",
-      "title": "Mustafa Suleyman: Recursive Self-Improvement Has Started",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=tBEypbfzs8k",
-      "published": "2026-11-30T21:54:02+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "Om_E0KNlXrE",
       "title": "Sharpness, Edge of Stability & Flat Minima | Stanford CS312 Lecture 6 with Suhas Kotha",
       "channel": "Stanford Online",
@@ -454,19 +467,6 @@
       "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
       "published": "2026-11-28T20:00:31+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow much loss do you lose by mistuning learning rate times weight decay, and when does momentum stop mattering? In this Stanford CS312: Deep Learning Alchemy quiz review, Assistant Professor Tatsunori Hashimoto walks through held-out optimization experiments and shows how many answers can be reasoned out. He covers depth µP vs. CompleteP, cosine decay and a rule of thumb for the learning rate and weight decay tradeoff, momentum at small and large batch sizes, Hyperball learning rate scaling with width, and why scaling weight decay beats scaling learning rate for large batches.\n\nKey questions answered in this lecture:\nQ: Depth µP vs CompleteP: which works better with shared parameter blocks?\nA: CompleteP gave the lowest loss after five steps. Shared blocks are perfectly aligned, so contributions add up linearly and need 1/L scaling, which CompleteP provides, while depth µP corrects for the square root scaling of random weights.\n\nQ: How much loss do you lose by mistuning learning rate times weight decay?\nA: Loss is lowest along the diagonal where LR times WD is constant, and off the diagonal the penalty is roughly quadratic: take the log of how far off the product is, square it, and multiply by about 0.01. Hashimoto was surprised how close this rule of thumb landed.\n\nQ: Does momentum matter at small batch sizes?\nA: At batch size 8, loss is fairly insensitive to momentum, and removing it costs about 0.02, while at batch size 256 there is a sharp cup and removing momentum costs about 0.25, which Hashimoto calls catastrophic.\n\nQ: How does Hyperball's optimal learning rate scale with model width?\nA: Hyperball normalizes updates to the weight's Frobenius norm, which acts like a 1 over square root width step size, between Adam's 1/width scaling and µP's flat scaling. Seeded runs gave exponents around -0.38 to -0.55.\n\nQ: When increasing batch size, should you scale learning rate or weight decay?\nA: Scale weight decay. The optimal peak learning rate bends and stops growing with batch size, as the noisy quadratic model predicts, while the optimal weight decay keeps increasing.\n\nChapters:\n0:00 Optimization quiz review: reasoning it out\n0:28 Q1: Shared blocks, depth µP vs CompleteP\n3:31 Q1b: Alignment and which loss is lowest\n5:04 Q2: Cosine decay and LR times weight decay\n6:08 Q2b: Quadratic penalty rule of thumb\n7:53 Q3: Extrapolating Hyperball scaling trends\n9:00 Q4: Momentum sweep at batch 8 vs 256\n11:15 Q5: Almost µP and learning rate transfer\n14:26 Q6: Hyperball learning rate scaling in width\n17:12 Q7: Large batch: scale weight decay, not LR\n20:01 Tutorials and bonus question logistics\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 8, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "J61-q-mk9y0",
-      "title": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
-      "published": "2026-11-28T16:00:24+00:00",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nCan you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases, pairwise vs. pointwise evaluation, and measuring non-determinism with pass@k vs. pass^k.\n\nKey questions answered in this lecture:\nQ: What is LLM-as-a-judge?\nA: A language model stands in for costly human graders, either scoring one solution against a rubric or reference, or comparing two solutions and picking the better one.\n\nQ: What biases do LLM judges have?\nA: John names position bias (favoring the first answer shown), length bias (verbose answers scoring higher until length is controlled), and self-preference (judges favoring their own model's outputs).\n\nQ: Is pairwise or pointwise LLM evaluation better?\nA: John says he hasn't seen clear evidence that one format is better. Both mainly show that preferences can be collected in different forms for downstream training.\n\nQ: What is the difference between pass@k and pass^k?\nA: pass@k counts a task as solved if any of k rollouts succeeds, which suits very hard problems. pass^k requires every rollout to succeed, which suits settings like customer service where reliability matters.\n\nQ: What are the limitations of unit tests for evaluating AI agents?\nA: Unit tests are cheap, fast, and deterministic, but they are static once models pass them, prescriptive about what a solution must look like, and may not cover the whole solution space.\n\nQ: Can an LLM judge whether an agent's trajectory succeeded?\nA: John reports that, out of the box, models are not especially good at telling from a trajectory whether an agent succeeded, so trajectory-based judging needs careful validation.\n\nChapters:\n0:00 Introduction and lecture overview\n4:10 Why verification quality matters\n11:04 Run-to-run variance and choosing a metric\n15:02 Three grader types and unit-test graders\n23:55 Human graders: flexibility vs. cost\n27:49 LLM-as-a-judge: rubric vs. pairwise setups\n30:47 LLM judges replacing BLEU and ROUGE (G-Eval)\n42:06 Learning judges from human preferences\n43:26 Q&amp;A: What counts as \"unnatural\" text?\n45:16 Reward models, RLHF, and InstructGPT\n52:58 MT-Bench, Chatbot Arena, and Prometheus\n1:00:16 Agent-as-a-judge for agent trajectories\n1:10:50 Validating judges: position and length bias\n1:15:39 pass@k vs. pass^k for multiple rollouts\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Grace et al., “Demystifying Evals for AI Agents,” Anthropic (2026)\n- Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” NeurIPS (2023)\n- Ryan et al., “AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators,” ICLR (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/11/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #LLMasJudge #AIEvals",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
