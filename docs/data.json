@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:59:48.822831+00:00",
+  "generated_at": "2026-12-10T13:07:30.770834+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Stanford Online",
+        "Two Minute Papers",
         15
       ],
       [
@@ -13,7 +13,7 @@
         15
       ],
       [
-        "Two Minute Papers",
+        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "BsfkD3cw1fU",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "published": "2026-12-10T09:22:15+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "wxKtyHbCT1w",
+      "title": "Anthropic NUKED their Agent Instructions (You need to too)",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
+      "published": "2026-12-10T04:09:24+00:00",
+      "summary": "Try Grok Bot here: https://x.ai/bot?utm_source=youtube&amp;utm_medium=integration&amp;utm_campaign=grok-bot&amp;utm_content=matthew-berman\nThis video is sponsored by Grok Bot.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "B2PKxZvy8L8",
+      "title": "Reinforcement Learning: Q-Learning, RLHF & GRPO | Stanford CS230 Lecture 7 with Kian Katanforoosh",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
+      "published": "2026-12-09T21:00:24+00:00",
+      "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nHow does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement learning and its role in modern AI. He builds up from agents, rewards, the Bellman equation, and Q-learning to deep Q networks that play Atari games, then shows how language models can be treated as policies and trained with RLHF and reinforcement learning with verifiable rewards (RLVR). He closes with policy gradients, REINFORCE, baselines and advantage, and GRPO, and how these methods were used to improve LLM reasoning.\n\nKey questions answered in this lecture:\nQ: Why use reinforcement learning instead of supervised learning for a problem like the game of Go?\nA: Katanforoosh says supervised learning is capped by the best human players, cannot cover every board state, and learns immediate moves rather than strategy. Reinforcement learning teaches by experience from delayed rewards, which is why systems like AlphaGo can find moves that humans do not understand.\n\nQ: What is the Bellman equation and how does Q-learning use it?\nA: The Bellman equation says the optimal Q value of an action equals its immediate reward plus the discounted value of the best next action. When a Q table becomes too large, a neural network replaces it, and the Bellman equation supplies the training target in place of a missing label.\n\nQ: What are experience replay and epsilon-greedy exploration?\nA: Experience replay stores past transitions in a memory and trains on random mini-batches, so each costly experience can be reused and training examples are less correlated. Epsilon-greedy exploration takes a random action a small fraction of the time, such as 5%, so the agent does not get stuck repeating a mediocre action.\n\nQ: How can a language model be a policy, and how do supervised fine-tuning and RLHF align it?\nA: The state is the prompt plus the tokens generated so far, the action is the next token, and the policy is the model's probability distribution over tokens. Supervised fine-tuning imitates curated human responses, while RLHF trains a reward model on human preference comparisons and then lets the model practice against it.\n\nQ: What is RLVR and how does it differ from RLHF?\nA: RLVR replaces the learned reward model with a verifier, such as test cases for code or checkable math answers. Katanforoosh notes the risks of incomplete tests and reward hacking, and describes how DeepSeek applied reinforcement learning to verifiable tasks on top of a pre-trained model to improve reasoning.\n\nQ: How do REINFORCE, baselines, and GRPO turn rewards into gradient updates?\nA: REINFORCE samples responses from the current policy and weights each log-probability gradient by its reward. A baseline centers rewards so the model learns from answers that are better or worse than average, and GRPO computes that baseline by normalizing rewards within a group of samples for the same prompt.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. \n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 10, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#ReinforcementLearning #DeepLearning #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "RMt6D0oxBDg",
       "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=2xWJLszSXc0",
       "published": "2026-12-03T19:25:42+00:00",
       "summary": "Gemini is also available for businesses, and it can take on tasks for your team as an AI agent and I had early access. #GoogleCloudPartner\n\nGive it one prompt and it builds its own team of AI agents to get the work done. Decks, spreadsheets, videos, even code.\n\nMy favorite parts:\n• Runs in Google’s cloud, so you can close your laptop and it keeps working.\n• Joins your team as a coworker with its own email, and only sees what you share with it.\n• Picks the best model for each job, including Gemini neon and Claude.\n\nMost personal AI agents are built for one person. This one is built for your whole team.\n\nWhat would you hand it first?\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=kx6314HoVPI",
       "published": "2026-12-03T17:55:23+00:00",
       "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nHow do AI coding agents work? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-agent, walks through coding agents end to end: the SWE-agent, Claude Code, and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple evaluation framework in practice, and the future of software development with agents.\n\nQuestions this lecture covers:\n- How do AI coding agents work?\n- How do SWE-agent, Claude Code, and OpenHands differ?\n- What is an agent-computer interface?\n- How is SWE-bench used to evaluate coding agents?\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Yang et al., “SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,” NeurIPS (2024)\n- Wang et al., “OpenHands: An Open Platform for AI Software Developers,” ICLR (2025)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/30/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#CodingAgents #AIAgents #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=7M8ugrWxm2A",
       "published": "2026-12-03T15:37:37+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -408,19 +447,6 @@
       "analysis": null
     },
     {
-      "video_id": "aCV-e2n2SZ8",
-      "title": "Would Microsoft Give an AI a Retirement Interview?",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=aCV-e2n2SZ8",
-      "published": "2026-12-01T01:11:56+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "Om_E0KNlXrE",
       "title": "Sharpness, Edge of Stability & Flat Minima | Stanford CS312 Lecture 6 with Suhas Kotha",
       "channel": "Stanford Online",
@@ -454,19 +480,6 @@
       "url": "https://www.youtube.com/watch?v=yYdwC786e1A",
       "published": "2026-11-29T20:00:02+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhy can you average fine-tuned models but not two models pre-trained from scratch? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha presents three mental models of the loss landscape, covering loss basins and mode connectivity, from model soups and task arithmetic to when pre-training runs become averageable, then gives a crash course on the Hessian and second-order methods. Kotha explains the river valley picture of why WSD learning rate decay reveals hidden progress, and closes with saddle points and why gradient descent rarely gets stuck in high dimensions.\n\nKey questions answered in this lecture:\nQ: Why can't you average the weights of two separately pre-trained models?\nA: Two d8 runs with seeds 42 and 43 each reach about 2.93 loss, but their weight average is basically nonsensical, near random guessing, so they sit in different basins. Kotha finds the permutation symmetry explanation only partly convincing, since matched averaging still trails ensembling.\n\nQ: What are model soups and why does weight averaging work for fine-tuning?\nA: Fine-tunes of the same pre-trained model land in a shared basin, so averaging their weights moves toward its center. A uniform soup comes close to the best single model and is best out of distribution; a greedy soup dominates every individual model, and gains grow when the models are further apart.\n\nQ: Is ensembling the same as weight averaging?\nA: No. Ensembling averages predictions and almost always helps even for models in different basins, but costs a forward pass per model; weight averaging produces one model and only works when the models share a basin.\n\nQ: What is the river valley loss landscape and how does it explain WSD learning rate schedules?\nA: Training at a high learning rate bounces across sharp valley walls while making hidden progress along a flat river direction; full-batch gradient descent shows successive gradients with cosine similarity near -1. Cooling down the learning rate, or averaging weights, drops the model to the river bottom and reveals that progress, which is why WSD loss falls sharply at the end.\n\nQ: Do neural networks get stuck at saddle points or bad local minima?\nA: Kotha presents the folklore case that they mostly do not: in high dimensions, saddles outnumber minima by a ratio that grows exponentially, any local minima tend to have error close to the global minimum, and gradient descent almost never gets stuck at a saddle. Kotha cautions that this theory was largely a reaction to practitioners not needing to worry about it.\n\nQ: Why don't we train neural networks with Newton's method?\nA: The Hessian is a p by p matrix and can have negative eigenvalues, so practitioners turn to the always-positive Gauss-Newton matrix. One paper shows Gauss-Newton hitting a target loss in around 50 steps versus hundreds or thousands for Adam, but each step costs far more, and Kotha calls the plot suspicious.\n\nChapters:\n0:00 The geometry of the loss landscape\n4:20 Three mental models: basins, rivers, saddles\n7:24 Averaging two pre-trained seeds fails\n8:56 Model soups: weight averaging in fine-tuning\n18:23 Task arithmetic in the fine-tuning landscape\n19:56 Permutation symmetry and weight matching\n22:29 Shared training makes pre-training averageable\n26:14 Hessian crash course: eigenvalues and curvature\n28:32 Newton, Gauss-Newton, and second-order speedups\n38:26 River valley: learning rate decay vs averaging\n40:40 Anticorrelated gradients and WSD hidden progress\n48:12 Case study: one run for many token horizons\n54:18 Saddle points vs local minima in high dimensions\n1:10:27 Summary and preview of sharpness\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nReadings:\n- Mode connectivity: https://arxiv.org/abs/1802.10026\n- River valley: https://arxiv.org/abs/2410.05192\n- Dauphin et al. (2014), Identifying and attacking the saddle point problem: https://arxiv.org/abs/1406.2572\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 13, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #LossLandscape #MachineLearning",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "hpkd9OYyrXU",
-      "title": "Optimization Hyperparameter Invariants Predictions | Stanford CS312 Quiz Review Tatsunori Hashimoto",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
-      "published": "2026-11-28T20:00:31+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow much loss do you lose by mistuning learning rate times weight decay, and when does momentum stop mattering? In this Stanford CS312: Deep Learning Alchemy quiz review, Assistant Professor Tatsunori Hashimoto walks through held-out optimization experiments and shows how many answers can be reasoned out. He covers depth µP vs. CompleteP, cosine decay and a rule of thumb for the learning rate and weight decay tradeoff, momentum at small and large batch sizes, Hyperball learning rate scaling with width, and why scaling weight decay beats scaling learning rate for large batches.\n\nKey questions answered in this lecture:\nQ: Depth µP vs CompleteP: which works better with shared parameter blocks?\nA: CompleteP gave the lowest loss after five steps. Shared blocks are perfectly aligned, so contributions add up linearly and need 1/L scaling, which CompleteP provides, while depth µP corrects for the square root scaling of random weights.\n\nQ: How much loss do you lose by mistuning learning rate times weight decay?\nA: Loss is lowest along the diagonal where LR times WD is constant, and off the diagonal the penalty is roughly quadratic: take the log of how far off the product is, square it, and multiply by about 0.01. Hashimoto was surprised how close this rule of thumb landed.\n\nQ: Does momentum matter at small batch sizes?\nA: At batch size 8, loss is fairly insensitive to momentum, and removing it costs about 0.02, while at batch size 256 there is a sharp cup and removing momentum costs about 0.25, which Hashimoto calls catastrophic.\n\nQ: How does Hyperball's optimal learning rate scale with model width?\nA: Hyperball normalizes updates to the weight's Frobenius norm, which acts like a 1 over square root width step size, between Adam's 1/width scaling and µP's flat scaling. Seeded runs gave exponents around -0.38 to -0.55.\n\nQ: When increasing batch size, should you scale learning rate or weight decay?\nA: Scale weight decay. The optimal peak learning rate bends and stops growing with batch size, as the noisy quadratic model predicts, while the optimal weight decay keeps increasing.\n\nChapters:\n0:00 Optimization quiz review: reasoning it out\n0:28 Q1: Shared blocks, depth µP vs CompleteP\n3:31 Q1b: Alignment and which loss is lowest\n5:04 Q2: Cosine decay and LR times weight decay\n6:08 Q2b: Quadratic penalty rule of thumb\n7:53 Q3: Extrapolating Hyperball scaling trends\n9:00 Q4: Momentum sweep at batch 8 vs 256\n11:15 Q5: Almost µP and learning rate transfer\n14:26 Q6: Hyperball learning rate scaling in width\n17:12 Q7: Large batch: scale weight decay, not LR\n20:01 Tutorials and bonus question logistics\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 8, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization #Stanford",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -649,19 +662,6 @@
       "url": "https://www.youtube.com/watch?v=CWdTBLsbaQs",
       "published": "2026-10-30T15:57:16+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 OpenAI's paper is available here:\nhttps://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf\n\nOur paper with the cherry splash ray tracing simulation at 0:17 https://users.cg.tuwien.ac.at/zsolnai/gfx/adaptive_metropolis/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "pryCaGv8wuo",
-      "title": "DeepSeek's New AI Is An Absolute Monster",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
-      "published": "2026-10-28T17:32:40+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 DeepSeek v4.1 Flash 1017 is available here:\nhttps://api-docs.deepseek.com/news/news261017/\n\nSources:\nhttps://x.com/marcthecreatorr/status/2111427716142571554/video/1\nhttps://x.com/olezhavich/status/2112897791022264814/video/1\nhttps://x.com/notjazii/status/2111432925313179689/video/1\nhttps://x.com/izag82161/status/2113126108787089811/video/1\nhttps://x.com/notjazii/status/2111414086349336841/photo/1\nhttps://x.com/EnvolDev/status/2112304943076184535/video/1\nhttps://x.com/loktar00/status/2111468860935127532/video/1\nhttps://x.com/ItsmeAjayKV/status/2114036230354788581/video/1\nhttps://x.com/SPAC89/status/2111413922989224089/video/1\nhttps://x.com/marcthecreatorr/status/2114074078340649183/video/1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
