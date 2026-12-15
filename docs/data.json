@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:18:55.630761+00:00",
+  "generated_at": "2026-12-15T00:37:53.127699+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -9,11 +9,11 @@
         15
       ],
       [
-        "Stanford Online",
+        "Two Minute Papers",
         15
       ],
       [
-        "Two Minute Papers",
+        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "4Zr0Y6hK1TQ",
+      "title": "Is Claude Sabotaging Your Work?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=4Zr0Y6hK1TQ",
+      "published": "2026-12-14T22:25:48+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "S4__F57bbEg",
+      "title": "What Is an AI Token?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=S4__F57bbEg",
+      "published": "2026-12-14T20:31:28+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "pcAHBLaR3jY",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "published": "2026-12-14T08:23:10+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nhttps://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "ykamGE8Eghg",
       "title": "Anthropic Is WAY Further Ahead Than We Thought",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=gv5jE511B9o",
       "published": "2026-12-08T16:32:04+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
       "published": "2026-12-08T14:23:44+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witcheer/status/2128798970592030934\nhttps://x.com/analogalok/status/2128823743585902893\nhttps://x.com/loktar00/status/2128699741164777781\nhttps://x.com/loktar00/status/2128695052377756142\nhttps://x.com/talkaboutdesign/status/2129245762525528462\nhttps://x.com/leo114119/status/2130197818841419983/video/1\nhttps://x.com/bing_xxxx/status/2128896549715665198\nhttps://x.com/unbug/status/2129194870418153745/video/1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=No8_3LLhmrw",
       "published": "2026-12-07T17:22:24+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -343,19 +382,6 @@
       "analysis": null
     },
     {
-      "video_id": "nWHyXioJVzQ",
-      "title": "AI News: One of the Wildest Weeks of the Year",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
-      "published": "2026-12-05T18:34:43+00:00",
-      "summary": "Get 1,000 free credits at https://firecrawl.dev/forward-future\nFirecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link.\n\n0:00 This week in AI\n0:19 Qwen4-35B-A3B on a local computer\n2:42 Amazon Ergo: a trillion-parameter open model\n5:26 MiniMax M4: benchmarks and pricing\n7:27 MiniMax demos: the Enigma film and an Unreal Engine shooter\n8:12 How far behind are open-weight models?\n9:17 NVIDIA previews Nemotron 4 Super\n9:53 Firecrawl Alexandria\n11:05 Dario Amodei on slowing frontier AI development\n12:52 Dwarkesh Patel’s 90-day public release proposal\n17:15 Jan Leike’s case for internal testing\n18:18 Developers report problems using Claude for AI research\n20:54 Anthropic responds to developers\n21:35 Cursor becomes Grok Build\n21:59 OpenAI models return to Grok Build\n22:27 The encryption story\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "QLb1KU19C0Y",
       "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
       "channel": "Stanford Online",
@@ -376,19 +402,6 @@
       "url": "https://www.youtube.com/watch?v=EIxxGpRHZHQ",
       "published": "2026-12-05T00:00:38+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 20, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Optimization",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "7qbCM2pCfy0",
-      "title": "This AI Tried to Say the Letter A 100 Times",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=7qbCM2pCfy0",
-      "published": "2026-12-04T17:51:15+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -649,19 +662,6 @@
       "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY",
       "published": "2026-11-02T17:02:16+00:00",
       "summary": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, with behavior they cannot verify, to Gemini 4 Carbon bursting onto the scene, some Amodei rationalization, de-tokenization and more…\n\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n00:00 - Introduction\n01:26 - Anthropic Staff Survey\n04:32 - Amodei's Five Rationalisations\n11:43 - Altman: Only Alignment Will Work\n18:41 - Gemini 4 Carbon and Why Models Keep Impressing\n\nAnthropic: The AI expectations gap: https://www.anthropic.com/research/ai-expectations-gap\n\nDario Amodei responds to Nathan Calvin: https://x.com/DarioAmodei/status/2112732230124818891\n\nAnthropic Responsible Scaling Policy v3.0: https://www-cdn.anthropic.com/e670587677525f28df69b59e5fb4c22cc5461a17.pdf\n\nResponsible Scaling Policy v3 discussion: https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3\n\nAnthropic's core views on AI safety: https://www.anthropic.com/news/core-views-on-ai-safety\n\nNathan Calvin on Anthropic's IPO risk disclosures: https://x.com/_NathanCalvin/status/2114720411413819410/photo/1\n\nOpenAI: Securing frontier model training: https://openai.com/index/securing-our-frontier-model-training-environment/\n\nGoogle: Introducing Gemini 4 Carbon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/\n\nSemiAnalysis: GDPx benchmark: https://x.com/SemiAnalysis_/status/2117075900575477855\n\nThe Information: OpenAI's next flagship and safety issues: https://www.theinformation.com/articles/openai-scrambles-fix-safety-issues-shipping-next-flagship-model\n\nAI Explained: Understanding Models — Impossible, Solved, or Not Needed?: https://www.patreon.com/AIExplained/posts/exclusive-models-172917747\n\nDario Amodei: We Must Pace the Frontier: https://darioamodei.com/post/we-must-pace-the-frontier\n\nDario Amodei: The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nEvan Hubinger on recursive self-improvement risks: https://x.com/EvanHub/status/2097528891846074828\n\nLeo Gao on AI lab employees' shrinking influence: https://x.com/nabla_theta/status/2115922100204810594\n\nJack Clark on superintelligence risks, BBC interview: https://x.com/aleshu_ber/status/2116988191597060409\n\nJack Clark: Import AI: https://jack-clark.net/\n\nDylan Patel's apology to Google over Gemini Carbon: https://x.com/dylan522p/status/2117092550842683671\n\nSemiAnalysis: Gemini Is Cooked but GCP Is Cooking: https://newsletter.semianalysis.com/p/gemini-is-cooked-but-gcp-is-cooking\n\nVivek Natarajan on Gemini Carbon and RSI: https://x.com/vivnat/status/2115497643216707621\n\nAlbert Gu on learning directly from raw data: https://x.com/_albertgu/status/2115502110578290900\n\nGarrison Lovely: Screenshots of Tony Feng's model claims: https://x.com/GarrisonLovely/status/2116226357101199369/photo/1\n\nJason Clinton on worsening cyber threats: https://x.com/JasonDClinton/status/2113325263157395456\n\nJason Clinton: \"We tried to warn the world\": https://x.com/JasonDClinton/status/2113363809629020374\n\nMustafa Suleyman: Don't build conscious superintelligence: https://x.com/mustafasuleyman/status/2116913722878820528\n\nStockfish chess engine: https://en.wikipedia.org/wiki/Stockfish_(chess)\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "CWdTBLsbaQs",
-      "title": "OpenAI Claims It Just Did The Impossible",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=CWdTBLsbaQs",
-      "published": "2026-10-30T15:57:16+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 OpenAI's paper is available here:\nhttps://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf\n\nOur paper with the cherry splash ray tracing simulation at 0:17 https://users.cg.tuwien.ac.at/zsolnai/gfx/adaptive_metropolis/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
