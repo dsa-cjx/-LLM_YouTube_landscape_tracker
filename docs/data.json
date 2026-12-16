@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:55:47.189848+00:00",
+  "generated_at": "2026-12-16T16:43:35.140536+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -30,6 +30,58 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "RsK_2eLVZH8",
+      "title": "Open Source AI Just Got Scary Good",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
+      "published": "2026-12-16T15:46:13+00:00",
+      "summary": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchmarks, and show you what it costs to run. I’ll also show you where to download the model and how to pick a version that fits your hardware.\n\nDeepSeek V4.1 Flash 1214 and benchmarks\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nUncensored community version from OpenUncensored\nhttps://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored\n\nSmaller GGUF downloads from Unsloth\nhttps://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF\n\nDownload LM Studio\nhttps://lmstudio.ai/download\n\nWatch next - Anthropic Is WAY Further Ahead Than We Thought\nhttps://www.youtube.com/watch?v=ykamGE8Eghg\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V\n\nChapters\n00:00 Meet DeepSeek V4.1 Flash\n00:23 What changed in the 1214 release?\n00:51 DeepSeek controls Blender, Photoshop and a browser\n01:51 A pelican on a bike and a robot hand\n02:16 Can DeepSeek improve itself?\n03:45 DeepSeek’s internal benchmarks\n04:33 The uncensored community release\n05:33 Automating workflows with Zapier (sponsor)\n06:43 Coding and computer use benchmarks\n08:31 How much does DeepSeek cost?\n09:29 Why Huawei’s Ascend chips matter\n11:20 Running DeepSeek locally\n12:04 Smaller downloads and LM Studio\n\nA few details from DeepSeek’s release notes\nThe OSWorld scores at 7:46 cover 82 offline tasks. The 15¢ price at 8:56 is the off-peak rate per million uncached input tokens. Output is billed separately.\nhttps://api-docs.deepseek.com/quick_start/pricing/\n\nCorrection at 9:42 - DeepSeek says it trained this release on both NVIDIA GPUs and Huawei Ascend 950DT accelerators.\nhttps://api-docs.deepseek.com/updates/",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "VSCq90fHqTw",
+      "title": "Why the Flamingo Disappears When You Pause This Video",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=VSCq90fHqTw",
+      "published": "2026-12-16T12:06:53+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "WsdgTvE8N4A",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "published": "2026-12-16T10:26:22+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "3RYwYFE9U_I",
+      "title": "How Baku Lets AI Agents Use Blender Without a Screen",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=3RYwYFE9U_I",
+      "published": "2026-12-16T03:05:52+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "vyXBWkpPApE",
       "title": "How xQc Uses Rage Prompting to Build a Game With AI",
@@ -213,19 +265,6 @@
       "analysis": null
     },
     {
-      "video_id": "xl86mSx2A5c",
-      "title": "AI just made the worst app of all time",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=xl86mSx2A5c",
-      "published": "2026-12-11T17:46:37+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "gx4J9WvG1cY",
       "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics",
       "channel": "Stanford Online",
@@ -233,19 +272,6 @@
       "url": "https://www.youtube.com/watch?v=gx4J9WvG1cY",
       "published": "2026-12-11T00:00:21+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:00:59 Transformers\n00:05:38 Large Language Models\n00:13:18 LLM training\n00:17:01 Reinforcement learning with LLMs\n00:20:54 LLM systems\n00:26:29 AI Agents\n00:29:17 LLM evaluation\n00:33:12 Diffusion LLMs\n00:37:35 Multimodality\n00:54:03 Jev and decision models\n01:06:08 Looped Transformers\n01:07:54 Other research directions\n01:09:31 Closing thoughts\n01:44:12 Thank you!\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "TGgGQ3T8jiI",
-      "title": "These AI vision models run on your phone",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=TGgGQ3T8jiI",
-      "published": "2026-12-10T21:40:19+00:00",
-      "summary": "Get both VisionPsy2 models on Hugging Face: https://tinyurl.com/5hyt9pjn\nSponsored by QVAC.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": "error",
       "transcript_language": null,
       "analysis_status": null,
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=QCv-HMzsJ9U",
       "published": "2026-12-10T18:00:09+00:00",
       "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh\n\nWhose work is behind every AI model, and what do we owe the people who made it possible? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey reflects on the legacy of human effort behind AI, from the algorithmic contributions of mathematician David Harold Blackwell to the copyrighted creative works that AI ingests during pretraining. She explains how copyright, fair use, and right of publicity apply to AI training data, AI-generated content, journalism, and deepfakes, and what creators are asking for. She then examines exponential growth in AI capability and why it is so hard to plan for, and closes with an overview of Stanford coursework for continuing to learn about AI.\n\nKey questions answered in this lecture:\nQ: Who was David Harold Blackwell and why does he matter to AI?\nA: Blackwell was a mathematician and statistician whose work on Markov chains, Bayesian methods, and dynamic programming remains central to modern AI. Bailey recounts how a faculty offer he earned was rescinded in 1942 because of racial discrimination, and asks viewers to consider how AI can preserve and amplify discrimination through its training data.\n\nQ: Why does copyright matter for training AI models?\nA: Pretraining requires mountains of data, and that includes many copyrighted works. Bailey notes about 150 pending and decided lawsuits, with at least one federal court finding training to be fair use and other cases going the other way. She adds that fair use is specific to United States copyright law.\n\nQ: What does copyright protect in the United States, and can AI-generated work be copyrighted?\nA: Copyright covers nearly anything fixed in a medium, even a text message, with exceptions such as very short texts and works created by the government itself. Bailey says the Copyright Office has announced that works created by generative AI are not copyrightable, with some gray areas depending on how much human work is involved.\n\nQ: What do creators want when their work is used to train AI?\nA: Drawing on the more than 10,000 public comments sent to the Copyright Office, Bailey summarizes a common request as the three Cs: consent, credit, and compensation. She cautions that creators do not share one view, and that journalism is a case study in how AI can undermine the funding of work society relies on.\n\nQ: What is right of publicity and how does it relate to deepfakes?\nA: Right of publicity is a person's legal right to control the commercial use of their name, image, likeness, and voice. Bailey explains that it exists only in some states and does not cover non-commercial harms such as non-consensual intimate imagery, which is why legislation like the Defiance Act and the NO FAKES Act is under consideration.\n\nQ: What is exponential growth and why does it matter for planning around AI?\nA: Exponential growth means the rate of growth is itself growing. Bailey says AI capability appears to double about every five to six months, faster than the pace of Moore's Law for hardware, and that policy and public education can take longer to adapt than the issue they address stays relevant.\n\nAbout the speaker:\nCynthia Bailey is a Senior Lecturer in the Computer Science Department at Stanford University. In 2023-2024, she served as an AI Policy Fellow in the United States Senate through the American Association for the Advancement of Science (AAAS). Her scholarship focuses on computer science education, AI/machine learning, and the social impacts of technology. This work includes creating groundbreaking courses such as Equity and Governance for Artificial Intelligence and Race and Gender in Silicon Valley. Her teaching and research awards include the Lloyd W. Dinkelspiel Award for exceptional contributions to undergraduate education at Stanford, the Lasting Impact Award from the International Computing Education Research conference, a \"Top 10 Papers of All Time\" award at the 50th anniversary of the ACM SIGCSE Technical Symposium, and the Stanford Society of Women Engineers' Professor of the Year. She has consulted for Apple, NASA, law firms, and machine learning startups. She holds a Ph.D. in Computer Science from UC San Diego.\n\nCourse website: https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/\nWatch the full CS193T playlist: https://www.youtube.com/playlist?list=PLDrJO3v_iAZY\n\nRecorded December 1, 2026, in CS193T: Thinking with AI, a Stanford University course taught by Cynthia Bailey.\n\n#AICopyright #AIPolicy #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,19 +311,6 @@
       "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
       "published": "2026-12-10T09:22:15+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "wxKtyHbCT1w",
-      "title": "Anthropic NUKED their Agent Instructions (You need to too)",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
-      "published": "2026-12-10T04:09:24+00:00",
-      "summary": "Try Grok Bot here: https://x.ai/bot?utm_source=youtube&amp;utm_medium=integration&amp;utm_campaign=grok-bot&amp;utm_content=matthew-berman\nThis video is sponsored by Grok Bot.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -636,19 +649,6 @@
       "url": "https://www.youtube.com/watch?v=vug73goPJaM",
       "published": "2026-11-10T10:15:57+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The papers and sources are available here:\nMirrorCode: https://arxiv.org/abs/2606.30182\nREMEND: https://huggingface.co/udiboy1209/REMEND\nWebUI-95: https://tommasocalo.github.io/papers/26-webui95-chiea.pdf\nPhotocraft: https://github.com/storytold/photocraft\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi\n\n0:00 AI reverse engineering\n1:01 Legal landscape\n1:22 Scientific research\n2:11 Visual reconstruction\n3:05 How AI learns software\n3:55 The problem with restrictions\n4:26 The future of software",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "GJ6PMUm5oTA",
-      "title": "OpenAI's Astra Just Opened The Black Box Of AI",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=GJ6PMUm5oTA",
-      "published": "2026-11-07T16:24:47+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The Weight Space Programming work is available here:\nhttps://rikiyat.github.io/blog/weight-space-programming/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
