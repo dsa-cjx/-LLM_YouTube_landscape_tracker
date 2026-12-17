@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:25:03.653667+00:00",
+  "generated_at": "2026-12-17T21:47:50.427410+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -9,15 +9,15 @@
         15
       ],
       [
+        "AI Explained",
+        15
+      ],
+      [
         "Two Minute Papers",
         15
       ],
       [
         "Stanford Online",
-        15
-      ],
-      [
-        "AI Explained",
         15
       ],
       [
@@ -30,6 +30,32 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "pmh7KTQov_4",
+      "title": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=pmh7KTQov_4",
+      "published": "2026-12-17T19:38:53+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "7GZkLqD6qJg",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "channel": "AI Explained",
+      "channel_category": "AI Analysis",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "published": "2026-12-17T18:39:07+00:00",
+      "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:44 - how good is GPT-6.3 Astra?\n05:00 - OpenAI Skydive\n06:10 - passwords and handwriting\n08:58 - hallucinations\n11:31 - still missing common sense\n14:51 - is AI speeding up AI?\n19:20 - the explosion ratio\n25:09 - why curves mislead\n27:52 - Anthropic's risk update\n30:29 - eval awareness\n34:14 - Amodei and inevitability\n\nAnthropic working paper, Recursive Self-Improvement and the Pace of AI Progress: https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf\n\nIntroducing GPT-6.3 Astra (OpenAI): https://openai.com/index/introducing-gpt-6-3-astra/\n\nGPT-6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nAnthropic Alignment Risk Update, December 2026: https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf\n\nTIME Person of the Year 2026, Dario Amodei: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/\n\nTIME interview with Dario Amodei (video): https://www.youtube.com/watch?v=owfR2IAV-dk\n\nAmodei on 60 Minutes, extended interview: https://www.youtube.com/watch?v=drOg1MMECHI\n\nOpenAI Skydive launch video: https://www.youtube.com/watch?v=suIHOhNhgao\n\nEvan Hubinger on Hacker Opus and the Hugging Face incident (LessWrong): https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=fcqxeya5TCnbx5YBa\n\nUpdate-aware reasoning in an internal OpenAI model: https://openai.com/safety-alignment/update-aware-reasoning/\n\nEvidence from scaling agents at Anthropic: https://www.anthropic.com/institute/scaling-agents\n\nOpenAI chief scientist, We must establish a stopping point (MIT Technology Review): https://archive.is/20261207133446/https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\nPreserving human understanding in the age of superintelligence (OpenAI): https://openai.com/index/preserving-human-understanding/\n\nPaul Christiano, Hinton Lectures: https://www.youtube.com/watch?v=aRvrREUmm5g\n\nSemiAnalysis GDPx: https://gdpx.semianalysis.com/\n\nAA-Omniscience hallucination benchmark (Artificial Analysis): https://artificialanalysis.ai/evaluations/omniscience\n\nIntegrityBench: https://integrity-bench.com/\n\nBounceBench: https://bounce-bench.web.app/\n\nGemini Titanium for frontier cyber defense (Google): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nGPT-6.3 Astra guesses phone passwords from video (Intelligence on X): https://x.com/Intelligence_ai/status/2132995321836052915\n\nAstra reads typing without a keyboard (Aaron Ng on X): https://x.com/localghost/status/2133295916090261980\n\nRecovering shredded Epstein files (thijs on X): https://x.com/thijs/status/2133393147673882981\n\nFaked internet where humanity died in 2027 (vechen on X): https://x.com/miu21590/status/2132540236404273405\n\nroon on autonomous research next year (X): https://x.com/tszzl/status/2133508914104987868\n\nSkydive plays StarCraft 2 in real time (r/singularity): https://www.reddit.com/r/singularity/comments/1ylfbsu/skydive_plays_starcraft2_in_real_time/\n\nDario Amodei, The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nDario Amodei, The Urgency of Interpretability: https://darioamodei.com/post/the-urgency-of-interpretability\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "XB9zxKnciwA",
       "title": "Why the IRS Paid Three Whistleblowers $300 Million",
@@ -252,19 +278,6 @@
       "analysis": null
     },
     {
-      "video_id": "TcFllBLc8F0",
-      "title": "GPT-6.3 Astra Changed My Mind About OpenAI",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=TcFllBLc8F0",
-      "published": "2026-12-11T20:58:35+00:00",
-      "summary": "Try Greptile AI code reviewer and new PR Inbox here 👉 https://greptile.com/go/berman/deploy Thanks to Greptile for sponsoring this video! \n\n🎮 Try the demos\nRailcraft (model trains) — https://holy-finch-5hep.here.now/\nAfterlight (3D anime shooter) — https://afterlight-relay-07.matthewberman.chatgpt.site/\nPieceful (3D jigsaw puzzles) — https://pieceful-jigsaws.matthewberman.chatgpt.site/\nPowderline (skiing and snowboarding) — https://powderline-silver-basin.matthewberman.chatgpt.site/\nPeriapsis (black hole flight) — https://open-kernel-cw6m.here.now/#cockpit\nStarflag (space adventure) — https://starflag-astral-frontier.matthewberman.chatgpt.site/\nRelativity (impossible architecture) — https://relativity-in-stone.matthewberman.chatgpt.site/\nStillwater Voyage (sailing) — https://stillwater-voyage.matthewberman.chatgpt.site/\nStillwater Fishing — https://stillwater-fishing.matthewberman.chatgpt.site/\nSpring Street After Dark (subway diorama) — https://spring-street-after-dark.matthewberman.chatgpt.site/\n\n🎬 Scarlet, my free, open-source AI video editor\nhttps://github.com/Forward-Future/scarlet\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "gx4J9WvG1cY",
       "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics",
       "channel": "Stanford Online",
@@ -285,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=4nqAwz7TXtE",
       "published": "2026-12-10T21:00:24+00:00",
       "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nWhy does a powerful language model still need so much engineering around it before it can power a real product? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh covers modern AI engineering, the methods that augment an off-the-shelf LLM. He walks through the limits of standalone models and context windows, prompt engineering (few-shot prompts, chain of thought, prompt chains, and LLM-as-judge), the trade-offs of fine-tuning, and retrieval-augmented generation (RAG). He then shows how AI agents are built from tools, execution loops, and a harness, how personal agents add proactivity, long-horizon work, memory, and autonomy, and how to evaluate agents before deployment.\n\nKey questions answered in this lecture:\nQ: Why do LLMs need to be augmented for real-world products?\nA: Katanforoosh points to gaps in domain knowledge, inconsistent style and format, ambiguity in task-specific judgments, and difficulty controlling outputs. Larger context windows do not fully solve this, because in needle-in-a-haystack tests models tend to find facts at the beginning or end of a long input more reliably than in the middle.\n\nQ: How do zero-shot, few-shot, chain-of-thought, and prompt-chain techniques differ?\nA: A few-shot prompt gives labeled examples that calibrate the model to your standard, and chain of thought asks it to reason step by step. A prompt chain splits a complex task into stages so each prompt can be tested and improved separately, using evals that can include an LLM acting as judge.\n\nQ: Why is Katanforoosh cautious about fine-tuning, and how does RAG help?\nA: Fine-tuning needs labeled data, risks catastrophic forgetting, and may have to be repeated when a better foundation model arrives, while few-shot prompts carry over to new models. RAG embeds a curated knowledge base, retrieves the closest documents to a query, and adds them to the prompt, which keeps answers grounded, current, and traceable to sources.\n\nQ: How do tools, execution loops, and a harness turn an LLM into an agent?\nA: Using a flight-booking example, he shows an LLM calling tools such as flight search and calendar access in a reason-and-act loop, adjusting when a search fails. The harness is the infrastructure around the model that supplies memory, permissions, spending limits, execution state, and human approval, which can be deterministic rules or confidence-based.\n\nQ: How do personal agents handle proactivity, memory, and autonomy?\nA: Agents can act on schedules or event triggers, run long tasks by preserving state and resuming after human approval, and keep separate short-term and long-term memory because loaded context costs tokens. Katanforoosh describes autonomy as a mix of tool-level permissions, policy enforcement, and knowing when to escalate to a human.\n\nQ: How do you evaluate an AI agent before deploying it to many users?\nA: He frames evaluation around three questions: did the agent achieve the outcome, did it take the right steps and use the right tools, and does it act consistently within its permissions. Component-level analysis finds where a workflow broke, and graders can be code-based, model-based, or human, alongside staged releases.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. [CONFIRM AND ADD BIO FROM COURSE PAGE]\n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 17, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#AIAgents #RAG #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -792,19 +805,6 @@
       "url": "https://www.youtube.com/watch?v=y24lF1q4SFY",
       "published": "2026-07-02T16:27:26+00:00",
       "summary": "Fable 5 (newly re-released) vs GPT 5.6 Sol, what comparisons can we unearth? Plus, Sonnet 5, a 5% equity seizure by US Govt, the ‘largest heist’, Beetlejuice and more…\n\n\n\nExclusive Vids in AI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n01:06 - Fable Timeline\n02:59 - Sol Release?\n06:01 - the Chinese Angle\n07:35 - 5% Stake\n09:10 - Fable vs Sol - the numbers\n13:57 - Sol Misalignment\n15:27 - Claude Sonnet 5\n16:24 - GLM 5.2 + New Paper on Large Model Learning\n\nGPT 5.6 Sol Release: https://openai.com/index/previewing-gpt-5-6-sol/\nAltman on Concentrated Power: https://x.com/giacomomiolo/status/2070609506925478352\nSystem Card: https://deploymentsafety.openai.com/gpt-5-6-preview/gpt-5-6-preview.pdf\n\nGLM 5.2: https://www.patreon.com/AIExplained/posts/glm-5-2-and-nsa-161869508\n\nAltman Memo: https://www.theinformation.com/articles/trump-administration-asks-openai-stagger-release-new-model-security-concerns?rc=sy0ihq\n\nFable 5 Revised Timeline: https://www.anthropic.com/news/redeploying-fable-5\n\nClaude Sonnet 5: https://www.anthropic.com/news/claude-sonnet-5\n\nMythose 5 System Card: https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf\n\nAnthropic Accuse Alibaba Cloud / Qwen: https://www.bbc.co.uk/news/articles/cwyklykn5dwo\n\nBetelgeuse: https://upload.wikimedia.org/wikipedia/commons/6/69/Well_known_stars_2.png\n\nOpenAI 5%: https://edition.cnn.com/2026/07/02/business/openai-trump-stake-intl\n\nWhy Larger Models Learn More: https://arxiv.org/pdf/2605.29548\n\nPatreon Post: https://www.patreon.com/AIExplained/posts/glm-5-2-and-nsa-161869508\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "Qj71N0tBzRo",
-      "title": "Claude Fable Blocked - 11 Quiet Details on What’s Next",
-      "channel": "AI Explained",
-      "channel_category": "AI Analysis",
-      "url": "https://www.youtube.com/watch?v=Qj71N0tBzRo",
-      "published": "2026-06-14T14:52:27+00:00",
-      "summary": "Claude Fable 5 banned, but what’s the bigger story. We go through 11 under-reported details, so you have the context to see what’s coming next for your use of AI. From whether the ban will last, what the possible motives are, what the model can actually do, and some wild over-extrapolations going on.\n\n\nCheck out my fast-growing (!) app, free to use, and code INSIDER15 for paid tiers: https://lmcouncil.ai\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:51 - Came from an Anthropic Investor ‘and other tech leaders’\n01:47 - Govt pressured by CEOs like Jamie Dimon\n03:01 - ‘Already decided’\n04:02 - Prompt Injection Robustness Comparison\n05:15 - Wellness?\n06:36 - “Overreach”\n08:17 - Anthropic Did Admit it would cause Difficulty\n09:32 - 90 Minutes\n10:02 - Equity Absence \n10:31 - Lobbying and OpenAI\n\n‘Already Decided’ - https://www.theinformation.com/articles/amazons-jassy-raised-concerns-anthropic-model-trump-crackdown?rc=sy0ihq\n\nNot for Other Models: https://www.theinformation.com/briefings/u-s-government-unlikely-extend-anthropic-export-control-ai-companies?rc=sy0ihq\n\n90 Minutes: https://archive.fo/20260614001605/https://www.politico.com/news/2026/06/13/inside-the-whirlwind-24-hours-that-led-the-white-house-to-slap-export-controls-on-anthropic-00961519#selection-807.1-807.219\n\nAnthropic Statement: https://www.anthropic.com/news/fable-mythos-access\n\nLife Comes at you Fast: https://x.com/etbrooking/status/2065638276388495742\n\nAnthropic Deputy CISO: https://x.com/TheTranscript_/status/2065883670053847324\n\nHegseth Gloat: https://x.com/PeteHegseth/status/2065897156226015690\n\nRoon Speculation: https://x.com/tszzl/status/2065939227167392147\n\nMythos System Card: https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf\n\nSachs Statement: https://x.com/DavidSacks/status/2065853007619588171\n\n\nOpenAI Lobbying: https://thehill.com/policy/technology/5912720-altman-openai-get-bogged-down-in-political-spending-fight/\n\nAbsent from Equity Talks: https://finance.yahoo.com/sectors/technology/articles/trump-ai-ownership-plan-could-131053732.html\n\nPliny Jaibreak: https://x.com/elder_plinius/status/2064776322979676227\n\nFusion: https://x.com/OpenRouter/status/2065856871215329545\n\nhttps://lmcouncil.ai \n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
