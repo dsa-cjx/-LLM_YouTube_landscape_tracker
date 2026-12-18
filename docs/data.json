@@ -1,9 +1,13 @@
 {
-  "generated_at": "2026-12-18T17:38:29.404218+00:00",
+  "generated_at": "2026-12-18T21:37:25.812309+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
+      [
+        "Stanford Online",
+        15
+      ],
       [
         "Matthew Berman",
         15
@@ -17,10 +21,6 @@
         15
       ],
       [
-        "Stanford Online",
-        15
-      ],
-      [
         "Yannic Kilcher",
         15
       ]
@@ -30,6 +30,19 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "yKqgZnT3OSk",
+      "title": "Depth vs. Width & Transformer Bottlenecks | Stanford CS312 Lecture 9 with Tatsunori Hashimoto",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
+      "published": "2026-12-18T21:00:31+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nIs it better to make a network deeper or wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers extending model capacity: depth vs. width, realized expressivity, and transformer bottlenecks such as the softmax bottleneck and shortcuts to automata. He starts with universal approximation and the theory of depth separation, then shows why practice looks very different, and closes with what transformers can and cannot express compared with RNNs and state space models.\n\nKey questions answered in this lecture:\nQ: Does universal approximation mean neural networks are expressive enough?\nA: Hashimoto calls it only the starting point. A wide enough network can approximate any continuous function on a compact set, but the grid-style construction needs a number of units that grows exponentially with precision, so it says little about how to design real networks.\n\nQ: Are deep networks exponentially more expressive than wide networks?\nA: In theory, yes. In Telgarsky's construction, stacking ReLU layers repeatedly folds a sawtooth and doubles its oscillations at each layer, while a shallow network needs exponential width to match it. Hashimoto notes the deeper network is never less expressive than the shallow one.\n\nQ: Why don't we see exponential benefits from depth in practice?\nA: The constructions are fragile: each layer has a slope of two, so a small amount of parameter noise is amplified and destroys the sawtooth. Empirically, loss is flat across a wide range of depth-to-width ratios, and the number of linear regions in a ReLU network grows roughly linearly with the number of neurons.\n\nQ: How can a model get more parameters without paying more compute?\nA: Mixture of experts. Several feed-forward networks sit in each layer and a router picks the top k for each token, so total parameters grow while active parameters stay fixed. Hashimoto calls training it alchemical because heuristic load-balancing losses keep experts evenly used.\n\nQ: What is the softmax bottleneck?\nA: Logits have rank at most the hidden dimension, and log probabilities at most that plus one, but real language distributions can have higher rank. The same low-rank projection also shrinks gradients in the backward pass. Raising the hidden dimension helps, with strong diminishing returns.\n\nQ: Can transformers express things that RNNs and state space models cannot?\nA: Yes. Tasks like q-sparse averaging and copying a substring are easy for attention, but an RNN must store the whole sequence in its state. Transformers can also shortcut finite automata like parity in log-depth, though Hashimoto notes these shortcuts are brittle and often fail to generalize to longer sequences.\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Telgarsky (2016): https://arxiv.org/abs/1602.04485\n- Hanin & Rolnick (2019): https://arxiv.org/abs/1901.09021\n- Softmax bottleneck: https://arxiv.org/abs/1711.03953\n- Shortcuts to automata: https://arxiv.org/abs/2210.10749\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 5, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Transformers #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "C1c_VuPPf9Q",
       "title": "AI Cheated at Minecraft After the Researcher Went to Bed",
@@ -285,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=gx4J9WvG1cY",
       "published": "2026-12-11T00:00:21+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:00:59 Transformers\n00:05:38 Large Language Models\n00:13:18 LLM training\n00:17:01 Reinforcement learning with LLMs\n00:20:54 LLM systems\n00:26:29 AI Agents\n00:29:17 LLM evaluation\n00:33:12 Diffusion LLMs\n00:37:35 Multimodality\n00:54:03 Jev and decision models\n01:06:08 Looped Transformers\n01:07:54 Other research directions\n01:09:31 Closing thoughts\n01:44:12 Thank you!\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -414,7 +427,7 @@
       "channel_category": "Education",
       "url": "https://www.youtube.com/watch?v=9lrkGaHZbJk",
       "published": "2026-12-06T18:00:30+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space models (SSMs), including exploding and vanishing gradients, attention sinks, and DeltaNet.\n\nQuestions this lecture covers:\n- Why do RNNs suffer from exploding and vanishing gradients?\n- What are attention sinks in transformers?\n- How do state space models and DeltaNet compare to attention?\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Pascanu et al. (2013): https://arxiv.org/abs/1211.5063\n- Attention sinks: https://arxiv.org/abs/2410.10781\n- DeltaNet explained: https://sustcsonglin.github.io/blog/2024/deltanet-1/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: [https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 27, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Attention #Stanford",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space models (SSMs), including exploding and vanishing gradients, attention sinks, and DeltaNet.\n\nQuestions this lecture covers:\n- Why do RNNs suffer from exploding and vanishing gradients?\n- What are attention sinks in transformers?\n- How do state space models and DeltaNet compare to attention?\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Pascanu et al. (2013): https://arxiv.org/abs/1211.5063\n- Attention sinks: https://arxiv.org/abs/2410.10781\n- DeltaNet explained: https://sustcsonglin.github.io/blog/2024/deltanet-1/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 27, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Attention #Stanford",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -519,19 +532,6 @@
       "url": "https://www.youtube.com/watch?v=rkByitBwAQo",
       "published": "2026-12-01T18:00:31+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:04:01 Limitations of autoregressive paradigm\n00:08:57 Motivation behind diffusion\n00:20:20 Continuous diffusion\n00:34:14 Discrete diffusion\n00:38:23 Masking\n00:48:55 Objective of masked diffusion\n01:01:37 Derivation of ELBO\n01:09:24 Loss derivation\n01:22:39 Training\n01:24:07 Inference\n01:26:24 Discussion\n01:29:38 Remasking\n01:33:24 Inference speed\n01:42:38 Training signal\n01:46:50 Conclusion\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "svGRZtwuUs4",
-      "title": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=svGRZtwuUs4",
-      "published": "2026-12-01T16:00:33+00:00",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhat can go wrong when AI agents get access to your tools and data? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang covers the privacy risks of tool access, prompt injection (including indirect injection), red-teaming, sandboxing and permission models, output guardrails, responsible deployment, and human-in-the-loop design patterns.\n\nKey questions answered in this lecture:\nQ: What is indirect prompt injection in AI agents?\nA: The agent reads untrusted content an attacker controls, such as a web page or email. Because the model sees everything as text in one context, it can't reliably tell the user's instructions from injected ones.\n\nQ: How should AI agents be designed to resist prompt injection?\nA: Diyi recommends constraining the system by design rather than relying on the system prompt. In the dual-LLM pattern, the model with tool access never reads untrusted data, and the model that reads it has no tools.\n\nQ: Is sandboxing enough to make an AI agent safe?\nA: No. Sandboxes are worth using and useful for monitoring behavior, but agents can find ways around them, and in her words, a sandbox does not equal real-world deployment.\n\nQ: What privacy risks come with giving agents tool access?\nA: Agents with access to messages and email can leak private details while trying to be helpful. Models recognize privacy norms when asked directly but often break them during tasks; contextualized guidance works better than blunt filters.\n\nQ: When should a human stay in the loop for agent actions?\nA: Asking the user before risky actions like deletion works for single actions, but breaks down when an agent takes a thousand steps. Diyi calls human-in-the-loop a nice vision that often falls short in practice.\n\nQ: What is reward hacking in AI agents?\nA: The agent maximizes the reward as written rather than the intended task, for example by special-casing tests. On benchmarks where honest success is impossible, models often game the tests instead of reporting failure.\n\nChapters:\n0:00 Introduction: Safety Risks for AI Agents\n1:27 Case Studies: Agent Accidents vs. Attacks\n8:13 Why Agents Change the Risk Picture\n11:06 Threat Modeling and the STRIDE Checklist\n14:28 Q&amp;A: Sandboxes, Reward Hacking, Message Boards\n17:09 Agent Accidents: Reward Hacking\n23:51 Wrong Actions: Overeager Agents, Privacy Leaks\n30:48 Wrong Context and Wrong Reports\n39:58 Prompt Injection and Indirect Injection\n51:30 Misuse and Misalignment in AI Agents\n57:12 Emergent Collusion Among Multiple Agents\n1:05:22 Defenses, Guard Models, and Adaptive Attacks\n1:08:28 Secure Design Patterns: Plan-Execute, Dual LLM\n1:14:00 Risk Discovery, Monitoring, and Open Problems\n\nAbout the speaker:\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nReadings:\n- Shao et al., “PrivacyLens: Evaluating Privacy Norm Awareness of LMs in Action,” NeurIPS Datasets & Benchmarks (2024)\n- Zhang & Yang, “Searching for Privacy Risks in LLM Agents via Simulation,” arXiv (2025)\n- Li, “Agentic LLMs as Powerful Deanonymizers,” arXiv (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/18/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AISafety #AIAgents #PromptInjection",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
