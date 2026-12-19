@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:33:21.632124+00:00",
+  "generated_at": "2026-12-19T20:54:05.682403+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -30,6 +30,19 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "EtQ5aZvzEew",
+      "title": "Depth vs. Width, Looped Transformers & MoE Routing | Stanford CS312 Quiz 5 Review with Suhas Kotha",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=EtQ5aZvzEew",
+      "published": "2026-12-19T18:00:08+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speakers:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 10, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "yKqgZnT3OSk",
       "title": "Depth vs. Width & Transformer Bottlenecks | Stanford CS312 Lecture 9 with Tatsunori Hashimoto",
@@ -285,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=l0fjieerBMM",
       "published": "2026-12-13T18:36:32+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -519,19 +532,6 @@
       "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
       "published": "2026-12-02T09:36:15+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "rkByitBwAQo",
-      "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 8 - Diffusion LLMs",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=rkByitBwAQo",
-      "published": "2026-12-01T18:00:31+00:00",
-      "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:04:01 Limitations of autoregressive paradigm\n00:08:57 Motivation behind diffusion\n00:20:20 Continuous diffusion\n00:34:14 Discrete diffusion\n00:38:23 Masking\n00:48:55 Objective of masked diffusion\n01:01:37 Derivation of ELBO\n01:09:24 Loss derivation\n01:22:39 Training\n01:24:07 Inference\n01:26:24 Discussion\n01:29:38 Remasking\n01:33:24 Inference speed\n01:42:38 Training signal\n01:46:50 Conclusion\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
