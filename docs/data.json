@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:54:05.682403+00:00",
+  "generated_at": "2026-12-20T03:45:29.329409+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -30,6 +30,32 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "ge6OXZL09Ck",
+      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | The Psychology of Engagement-Maximizing Technologies",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=ge6OXZL09Ck",
+      "published": "2026-12-19T21:00:36+00:00",
+      "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education\n\nNovember 6, 2026\nThis lecture covers:\n\n•  What drives engagement with social media, including how out-group animosity and other negative, high-arousal content boost it\n•  Findings from a year-long field experiment on the causal effects of reducing exposure to that content\n•  Early results from a 25-country field experiment on cross-cultural differences in social media's effects\n•  Why AI chatbot sycophancy (excessive agreeableness and flattery) increases enjoyment and continued use, based on seven experiments\n•  How sycophantic chatbots entrench attitudes and fuel overconfidence, and how to design technology that better supports psychological well-being\n\nAbout the speaker: \nSteve Rathje is an Assistant Professor of Human-Computer Interaction in the School of Computer Science at Carnegie Mellon University, with a courtesy appointment in the Department of Social and Decision Sciences. \n\nFollow the seminar schedule here: https://hci.stanford.edu/courses/\n\nAccess the CS547 playlist here: https://www.youtube.com/playlist?list=PLoROMvodv4rMP76_zoOzbTqL69c938yo2\n\n#HumanCenteredAI #ResponsibleAI",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "tHN9PTdXl9Y",
+      "title": "OpenAI Is SO Back",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=tHN9PTdXl9Y",
+      "published": "2026-12-19T20:45:26+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "EtQ5aZvzEew",
       "title": "Depth vs. Width, Looped Transformers & MoE Routing | Stanford CS312 Quiz 5 Review with Suhas Kotha",
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
       "published": "2026-12-14T08:23:10+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nhttps://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,19 +311,6 @@
       "url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
       "published": "2026-12-13T20:26:40+00:00",
       "summary": "Dario Amodei on 60 Minutes\nhttps://www.youtube.com/watch?v=V91ZRr9XsZ4\n\nDwarkesh Patel — Anthropic & OpenAI should release their secret internal models\nhttps://www.dwarkesh.com/p/no-internal-external-gap\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "l0fjieerBMM",
-      "title": "You're overcomplicating your prompts",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=l0fjieerBMM",
-      "published": "2026-12-13T18:36:32+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -493,19 +506,6 @@
       "url": "https://www.youtube.com/watch?v=QBcx9Zemeek",
       "published": "2026-12-04T15:00:34+00:00",
       "summary": "Explore Stanford Online's Agentic AI course: https://stanford.io/4zZCtmG\n\nWhat turns an AI agent from a tool that repeats its mistakes into one that improves itself? In this Stanford Online Q&amp;A, Aakanksha Chowdhery, Adjunct Professor of Computer Science at Stanford and an instructor in the Agentic AI course, answers questions from our community about how AI agents are built, what limits recursive self-improvement, and whether multi-agent systems are here to stay. She also covers how to evaluate agents and oversee AI-generated code, whether safety slows capability, what AI means for research careers and jobs, and what to expect in the next 6 months and the next 3 to 5 years.\n\nKey questions answered in this video:\nQ: What is an AI agent?\nA: A goal-seeking, multi-step process. Given a goal, an agent calls a large language model and tools, uses feedback from its environment, and works toward the goal in one or many steps.\n\nQ: What makes an AI agent self-improving?\nA: Adding verification at the end of an agentic workflow tells you whether the goal was met. Feeding that result back so the agent does better in the next round closes the loop, much like revising an essay draft after feedback.\n\nQ: What is the biggest bottleneck to recursive self-improvement?\nA: Hypothesis generation. Models still lack strong research taste and judgment, especially in subjective domains where progress is hard to measure.\n\nQ: Should you build an agent with a framework or directly with a model API?\nA: Either can work. What matters most is the verification and evaluations you build as the domain expert, because they give you an objective signal of improvement.\n\nQ: Is multi-agent orchestration here to stay?\nA: She expects systems to keep calling multiple models that excel at different capabilities, though the orchestration itself will likely be automated over time.\n\nQ: Is a PhD or AI research career still worth it?\nA: Yes. AI should raise the bar toward harder, moonshot problems, and judgment, research intuition and human connection remain skills agents lack.\n\nChapters:\n0:00 Introduction\n0:55 What is an AI agent?\n1:46 What makes an agent self-improving\n3:28 Bottlenecks to recursive self-improvement\n6:06 Does self-improvement need huge GPU budgets?\n7:28 Frameworks vs. model APIs for building agents\n10:01 Are multi-agent systems here to stay?\n12:53 How to evaluate AI agents\n16:47 Human oversight of AI-generated code\n18:40 Can safety and capability improve together?\n19:47 Is an AI PhD still worth it?\n22:20 Skills to invest in today\n24:50 Oversight of self-improving systems\n27:35 AI, jobs and staying empowered\n28:56 The next 6 months and next 3 to 5 years\n31:46 How she uses AI agents day to day\n34:10 Final takeaway\n\nAbout the speaker:\nDr. Aakanksha Chowdhery is an Adjunct Professor of Computer Science at Stanford University, pushing the frontier of agentic LLMs with a focus on recursive self-improvement and long-horizon agents that learn and deploy in the real world. She is one of the few researchers globally who has led frontier model training end-to-end, across both dense and mixture-of-experts (MoE) architectures. At Google, she led the 540B PaLM model, the largest densely trained language model in the world at the time. She then drove pre-training and scaling of Gemini's MoE models across multiple generations, and contributed key components to PaLM-E, Med-PaLM and the Pathways infrastructure underpinning Google's large-model efforts. She went on to build and lead pretraining teams for open intelligence efforts at Reflection and Meta. Earlier, she held research roles at Microsoft Research and Princeton. At Stanford, where she earned her PhD, she teaches CS329A (Self-Improving AI Agents) and serves as Program Chair for MLSys 2026.\n\n#AIAgents #AgenticAI #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "kx6314HoVPI",
-      "title": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=kx6314HoVPI",
-      "published": "2026-12-03T17:55:23+00:00",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nHow do AI coding agents work? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-agent, walks through coding agents end to end: the SWE-agent, Claude Code, and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple evaluation framework in practice, and the future of software development with agents.\n\nQuestions this lecture covers:\n- How do AI coding agents work?\n- How do SWE-agent, Claude Code, and OpenHands differ?\n- What is an agent-computer interface?\n- How is SWE-bench used to evaluate coding agents?\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Yang et al., “SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,” NeurIPS (2024)\n- Wang et al., “OpenHands: An Open Platform for AI Software Developers,” ICLR (2025)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&amp;si=3Z4OYphngcmQ0GIy\n\nRecorded 11/30/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#CodingAgents #AIAgents #Stanford",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
