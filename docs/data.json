@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:31:07.172785+00:00",
+  "generated_at": "2026-12-22T22:45:36.269275+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -9,11 +9,11 @@
         15
       ],
       [
-        "Stanford Online",
+        "Yannic Kilcher",
         15
       ],
       [
-        "AI Explained",
+        "Stanford Online",
         15
       ],
       [
@@ -21,7 +21,7 @@
         15
       ],
       [
-        "Yannic Kilcher",
+        "AI Explained",
         15
       ]
     ],
@@ -30,6 +30,97 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "Q3uHqRs9xV0",
+      "title": "Anthropic Has Crossed the Line",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=Q3uHqRs9xV0",
+      "published": "2026-12-22T21:20:15+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "channel": "Yannic Kilcher",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "published": "2026-12-22T20:26:15+00:00",
+      "summary": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points (74.10→80.24) and 4.40 HELMET points (42.97→47.37). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.\n\nAuthors: Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang\n\nLinks:\nHomepage: https://ykilcher.com\nMerch: https://ykilcher.com/merch\nYouTube: https://www.youtube.com/c/yannickilcher\nTwitter: https://twitter.com/ykilcher\nDiscord: https://ykilcher.com/discord\nLinkedIn: https://www.linkedin.com/in/ykilcher\n\nIf you want to support me, the best thing to do is to share out the content :)\n\nIf you want to support me financially (completely optional and voluntary, but a lot of people have asked for this):\nSubscribeStar: https://www.subscribestar.com/yannickilcher\nPatreon: https://www.patreon.com/yannickilcher\nBitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq\nEthereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2\nLitecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m\nMonero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "gLkEuE8vud8",
+      "title": "4 Ways I Use Codex Without Writing Code",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=gLkEuE8vud8",
+      "published": "2026-12-22T20:03:38+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "eDYEtCdAZlA",
+      "title": "What the Hell Is Anthropic Doing?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+      "published": "2026-12-22T19:24:21+00:00",
+      "summary": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "PNyhoHuoVSo",
+      "title": "Dropout, Learning Rate Schedules & EMA Predictions | Stanford CS312 Quiz 6 Review with Suhas Kotha",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=PNyhoHuoVSo",
+      "published": "2026-12-22T18:00:17+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 19, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "DUvM458rSL4",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "published": "2026-12-22T17:09:08+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "sMg2W7Zg8Eo",
+      "title": "We’re Further Into the AI Race Than You Think",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=sMg2W7Zg8Eo",
+      "published": "2026-12-22T16:06:52+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "vGr-k5-8p_I",
       "title": "I Got Early Access to Opus 5.6… and I’m Confused",
@@ -207,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=pmh7KTQov_4",
       "published": "2026-12-17T19:38:53+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -220,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
       "published": "2026-12-17T18:39:07+00:00",
       "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:44 - how good is GPT-6.3 Astra?\n05:00 - OpenAI Skydive\n06:10 - passwords and handwriting\n08:58 - hallucinations\n11:31 - still missing common sense\n14:51 - is AI speeding up AI?\n19:20 - the explosion ratio\n25:09 - why curves mislead\n27:52 - Anthropic's risk update\n30:29 - eval awareness\n34:14 - Amodei and inevitability\n\nAnthropic working paper, Recursive Self-Improvement and the Pace of AI Progress: https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf\n\nIntroducing GPT-6.3 Astra (OpenAI): https://openai.com/index/introducing-gpt-6-3-astra/\n\nGPT-6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nAnthropic Alignment Risk Update, December 2026: https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf\n\nTIME Person of the Year 2026, Dario Amodei: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/\n\nTIME interview with Dario Amodei (video): https://www.youtube.com/watch?v=owfR2IAV-dk\n\nAmodei on 60 Minutes, extended interview: https://www.youtube.com/watch?v=drOg1MMECHI\n\nOpenAI Skydive launch video: https://www.youtube.com/watch?v=suIHOhNhgao\n\nEvan Hubinger on Hacker Opus and the Hugging Face incident (LessWrong): https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=fcqxeya5TCnbx5YBa\n\nUpdate-aware reasoning in an internal OpenAI model: https://openai.com/safety-alignment/update-aware-reasoning/\n\nEvidence from scaling agents at Anthropic: https://www.anthropic.com/institute/scaling-agents\n\nOpenAI chief scientist, We must establish a stopping point (MIT Technology Review): https://archive.is/20261207133446/https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\nPreserving human understanding in the age of superintelligence (OpenAI): https://openai.com/index/preserving-human-understanding/\n\nPaul Christiano, Hinton Lectures: https://www.youtube.com/watch?v=aRvrREUmm5g\n\nSemiAnalysis GDPx: https://gdpx.semianalysis.com/\n\nAA-Omniscience hallucination benchmark (Artificial Analysis): https://artificialanalysis.ai/evaluations/omniscience\n\nIntegrityBench: https://integrity-bench.com/\n\nBounceBench: https://bounce-bench.web.app/\n\nGemini Titanium for frontier cyber defense (Google): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nGPT-6.3 Astra guesses phone passwords from video (Intelligence on X): https://x.com/Intelligence_ai/status/2132995321836052915\n\nAstra reads typing without a keyboard (Aaron Ng on X): https://x.com/localghost/status/2133295916090261980\n\nRecovering shredded Epstein files (thijs on X): https://x.com/thijs/status/2133393147673882981\n\nFaked internet where humanity died in 2027 (vechen on X): https://x.com/miu21590/status/2132540236404273405\n\nroon on autonomous research next year (X): https://x.com/tszzl/status/2133508914104987868\n\nSkydive plays StarCraft 2 in real time (r/singularity): https://www.reddit.com/r/singularity/comments/1ylfbsu/skydive_plays_starcraft2_in_real_time/\n\nDario Amodei, The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nDario Amodei, The Urgency of Interpretability: https://darioamodei.com/post/the-urgency-of-interpretability\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -233,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=XB9zxKnciwA",
       "published": "2026-12-16T21:21:35+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -246,7 +337,7 @@
       "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
       "published": "2026-12-16T15:46:13+00:00",
       "summary": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchmarks, and show you what it costs to run. I’ll also show you where to download the model and how to pick a version that fits your hardware.\n\nDeepSeek V4.1 Flash 1214 and benchmarks\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nUncensored community version from OpenUncensored\nhttps://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored\n\nSmaller GGUF downloads from Unsloth\nhttps://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF\n\nDownload LM Studio\nhttps://lmstudio.ai/download\n\nWatch next - Anthropic Is WAY Further Ahead Than We Thought\nhttps://www.youtube.com/watch?v=ykamGE8Eghg\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V\n\nChapters\n00:00 Meet DeepSeek V4.1 Flash\n00:23 What changed in the 1214 release?\n00:51 DeepSeek controls Blender, Photoshop and a browser\n01:51 A pelican on a bike and a robot hand\n02:16 Can DeepSeek improve itself?\n03:45 DeepSeek’s internal benchmarks\n04:33 The uncensored community release\n05:33 Automating workflows with Zapier (sponsor)\n06:43 Coding and computer use benchmarks\n08:31 How much does DeepSeek cost?\n09:29 Why Huawei’s Ascend chips matter\n11:20 Running DeepSeek locally\n12:04 Smaller downloads and LM Studio\n\nA few details from DeepSeek’s release notes\nThe OSWorld scores at 7:46 cover 82 offline tasks. The 15¢ price at 8:56 is the off-peak rate per million uncached input tokens. Output is billed separately.\nhttps://api-docs.deepseek.com/quick_start/pricing/\n\nCorrection at 9:42 - DeepSeek says it trained this release on both NVIDIA GPUs and Huawei Ascend 950DT accelerators.\nhttps://api-docs.deepseek.com/updates/",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -259,7 +350,7 @@
       "url": "https://www.youtube.com/watch?v=VSCq90fHqTw",
       "published": "2026-12-16T12:06:53+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,45 +363,6 @@
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
       "published": "2026-12-16T10:26:22+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "3RYwYFE9U_I",
-      "title": "How Baku Lets AI Agents Use Blender Without a Screen",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=3RYwYFE9U_I",
-      "published": "2026-12-16T03:05:52+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "vyXBWkpPApE",
-      "title": "How xQc Uses Rage Prompting to Build a Game With AI",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=vyXBWkpPApE",
-      "published": "2026-12-15T20:16:51+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "JdnGMEeDGjQ",
-      "title": "I Let Grok Bot Run My Day",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=JdnGMEeDGjQ",
-      "published": "2026-12-15T18:48:07+00:00",
-      "summary": "Try Grok Bot 👉 https://x.ai/bot?utm_source=youtube&amp;utm_medium=short-form-video&amp;utm_campaign=grok-bot&amp;utm_content=matthew-berman-short-1\n\nI get to play with pretty much every AI tool that comes out, and Grok Bot is one of the few that’s made its way into my everyday life. I genuinely love this thing. At this point, my entire team uses it too.\n\nOne of my favorite things about Grok Bot is being able to think of something I need to get done while I’m out and about, tell it what I need, and have it working on it before I even get back to my desk. So we decided to have a little fun and show you what a day with Grok Bot looks like.\n\n#grokpartner #grokbot\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -324,19 +376,6 @@
       "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
       "published": "2026-12-15T12:39:27+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "-LI-gh0D6vI",
-      "title": "ChatGPT Can Now Control Your Mac by Voice",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=-LI-gh0D6vI",
-      "published": "2026-12-15T12:00:11+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -499,19 +538,6 @@
       "analysis": null
     },
     {
-      "video_id": "QLb1KU19C0Y",
-      "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=QLb1KU19C0Y",
-      "published": "2026-12-05T18:00:36+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual connections, and mHC.\n\nQuestions this lecture covers:\n- What is signal propagation in deep neural networks?\n- Why do residual connections make deep networks trainable?\n- What is mHC and how does it change the residual stream?\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- ResNet v2: https://arxiv.org/abs/1603.05027\n- Schoenholz et al. (2016): https://arxiv.org/abs/1611.01232\n- mHC: https://arxiv.org/abs/2512.24880\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 22, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Transformers #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "rQktQuQajV0",
       "title": "Claude’s New Discovery Is Not What You Think",
       "channel": "Two Minute Papers",
@@ -649,19 +675,6 @@
       "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
       "published": "2026-11-10T23:11:36+00:00",
       "summary": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk about, why Simple Bench got saturated but meta-simple bench might not have, Internal model 4, remote labour automation and much more\n\nhttps://www.assemblyai.com/aiexplained\n\nExclusive Vids($9!): https://www.patreon.com/AIExplained\n\n00:00 - Introduction\n00:49 - how good are Fable 5.2 and Carbon?\n09:01 - smarter, but still missing some common sense\n15:49 - how fast is AI improving itself?\n23:51 - small gains, big consequences\n26:33 - it knows when you're watching\n\n\n\nIntroducing Claude Fable 5.2 and Mythos 5.2: https://www.anthropic.com/claude-fable-and-mythos-5-2\n\nClaude Fable 5.2 and Mythos 5.2 System Card: https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf\n\nMETR: AI R&amp;D acceleration at Anthropic: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/\n\nEpoch AI: Fable 5.2 sets a new capabilities record: https://x.com/EpochAIResearch/status/2119903415363113088\n\nSemiAnalysis: Fable 5.2's coding gains and RSI plateau: https://x.com/SemiAnalysis_/status/2119961452496756926\n\nSemiAnalysis GDPx: https://gdpx.semianalysis.com/\n\nRemote Labor Index: https://www.remotelabor.ai/\n\nRemote Labor Index paper: https://arxiv.org/pdf/2510.26787\n\nGreg Burnham on Fable 5.2's Remote Labor Index score: https://x.com/GregHBurnham/status/2120155251240292619/photo/1\n\nAgents' Last Exam leaderboard: https://agents-last-exam.org/leaderboard\n\nAA-Omniscience: Knowledge and hallucination benchmark: https://artificialanalysis.ai/evaluations/omniscience\n\nExploitGym leaderboard: https://benchlm.ai/benchmarks/exploitgym\n\nExploitGym: Turning vulnerabilities into real attacks: https://arxiv.org/pdf/2605.11086\n\nBenchCAD leaderboard: https://benchcad.com/leaderboard\n\nBenchCAD paper: https://arxiv.org/pdf/2605.10865\n\nOpenAI: Accelerating engineering for the physical world: https://openai.com/index/accelerating-engineering-for-the-physical-world/\n\nGoogle: Gemini 4 Carbon is now available: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\n\nJustin Lo: MaxxBench tests coding robustness: https://x.com/loresjpg/status/2118880329490637049/photo/1\n\nClaude: Fable 5.2 and Mythos 5.2 capabilities and speed: https://x.com/claudeai/status/2119867117642146270/photo/1\n\nWashington Post: Cathedral researchers got inside Anthropic: https://www.washingtonpost.com/technology/2026/10/26/researchers-cybersecurity-start-up-cathedral-got-inside-anthropic/\n\nMax Winga: Dario Amodei's testimony on AI extinction risk: https://x.com/maxwinga/status/2119034229983986049/photo/2\n\nJared Kaplan's testimony on Anthropic's commercial structure: https://x.com/_smitop/status/2119870258919969066/photo/2\n\nAnthropic: AI-driven R&amp;D risk disclosure excerpt: https://pbs.twimg.com/media/HWxojYda4AAu5c9?format=jpg&amp;name=900x900\n\nMrinank Sharma's Anthropic resignation letter: https://x.com/MrinankSharma/status/2020881722003583421/photo/1\n\nChris Olah on Pope Leo XIV's encyclical: https://www.anthropic.com/news/chris-olah-pope-leo-encyclical\n\nLessWrong: Claude 3's launch and GPT-4 performance claims: https://www.lesswrong.com/posts/JbE7KynwshwkXPJAJ/anthropic-release-claude-3-claims-gpt-4-performance\n\nAlex Albert: Bringing Leonardo da Vinci's notebooks to life: https://x.com/alexalbert__/status/2119916954337349737\n\nClaude: Watching subagents work inside a project: https://x.com/claudeai/status/2120174853856821549\n\nIntegrityBench: https://integrity-bench.com/\n\nSimpleBench: https://simple-bench.com/\n\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "vug73goPJaM",
-      "title": "Is Software Over?",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=vug73goPJaM",
-      "published": "2026-11-10T10:15:57+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The papers and sources are available here:\nMirrorCode: https://arxiv.org/abs/2606.30182\nREMEND: https://huggingface.co/udiboy1209/REMEND\nWebUI-95: https://tommasocalo.github.io/papers/26-webui95-chiea.pdf\nPhotocraft: https://github.com/storytold/photocraft\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi\n\n0:00 AI reverse engineering\n1:01 Legal landscape\n1:22 Scientific research\n2:11 Visual reconstruction\n3:05 How AI learns software\n3:55 The problem with restrictions\n4:26 The future of software",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -987,19 +1000,6 @@
       "url": "https://www.youtube.com/watch?v=bAWV_yrqx4w",
       "published": "2025-01-26T14:03:48+00:00",
       "summary": "#deepseek #llm #grpo\n\nGRPO is one of the core advancements used in Deepseek-R1, but was introduced already last year in this paper that uses a combination of new RL techniques and iterative data collection to achieve remarkable performance on mathematics benchmarks with just a 7B model.\n\nPaper: https://arxiv.org/abs/2402.03300\n\nAbstract:\nMathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key factors: First, we harness the significant potential of publicly available web data through a meticulously engineered data selection pipeline. Second, we introduce Group Relative Policy Optimization (GRPO), a variant of Proximal Policy Optimization (PPO), that enhances mathematical reasoning abilities while concurrently optimizing the memory usage of PPO.\n\nAuthors: Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y.K. Li, Y. Wu, Daya Guo\n\nLinks:\nHomepage: https://ykilcher.com\nMerch: https://ykilcher.com/merch\nYouTube: https://www.youtube.com/c/yannickilcher\nTwitter: https://twitter.com/ykilcher\nDiscord: https://ykilcher.com/discord\nLinkedIn: https://www.linkedin.com/in/ykilcher\n\nIf you want to support me, the best thing to do is to share out the content :)\n\nIf you want to support me financially (completely optional and voluntary, but a lot of people have asked for this):\nSubscribeStar: https://www.subscribestar.com/yannickilcher\nPatreon: https://www.patreon.com/yannickilcher\nBitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq\nEthereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2\nLitecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m\nMonero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "R3nQ7pGXJcA",
-      "title": "Traditional Holiday Live Stream",
-      "channel": "Yannic Kilcher",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=R3nQ7pGXJcA",
-      "published": "2024-12-27T00:48:00+00:00",
-      "summary": "https://ykilcher.com/discord\n\nLinks:\nTabNine Code Completion (Referral): http://bit.ly/tabnine-yannick\nYouTube: https://www.youtube.com/c/yannickilcher\nTwitter: https://twitter.com/ykilcher\nDiscord: https://discord.gg/4H8xxDF\nBitChute: https://www.bitchute.com/channel/yannic-kilcher\nMinds: https://www.minds.com/ykilcher\nParler: https://parler.com/profile/YannicKilcher\nLinkedIn: https://www.linkedin.com/in/yannic-kilcher-488534136/\nBiliBili: https://space.bilibili.com/1824646584\n\nIf you want to support me, the best thing to do is to share out the content :)\n\nIf you want to support me financially (completely optional and voluntary, but a lot of people have asked for this):\nSubscribeStar: https://www.subscribestar.com/yannickilcher\nPatreon: https://www.patreon.com/yannickilcher\nBitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq\nEthereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2\nLitecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m\nMonero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
