@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:45:36.269275+00:00",
+  "generated_at": "2026-12-23T04:53:06.535093+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -30,6 +30,19 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "SVLbVKZwFkc",
+      "title": "OpenAI Gave Its New AI a Piano Lesson",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=SVLbVKZwFkc",
+      "published": "2026-12-22T23:08:38+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "Q3uHqRs9xV0",
       "title": "Anthropic Has Crossed the Line",
@@ -285,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
       "published": "2026-12-18T08:56:11+00:00",
       "summary": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -337,19 +350,6 @@
       "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
       "published": "2026-12-16T15:46:13+00:00",
       "summary": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchmarks, and show you what it costs to run. I’ll also show you where to download the model and how to pick a version that fits your hardware.\n\nDeepSeek V4.1 Flash 1214 and benchmarks\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nUncensored community version from OpenUncensored\nhttps://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored\n\nSmaller GGUF downloads from Unsloth\nhttps://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF\n\nDownload LM Studio\nhttps://lmstudio.ai/download\n\nWatch next - Anthropic Is WAY Further Ahead Than We Thought\nhttps://www.youtube.com/watch?v=ykamGE8Eghg\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V\n\nChapters\n00:00 Meet DeepSeek V4.1 Flash\n00:23 What changed in the 1214 release?\n00:51 DeepSeek controls Blender, Photoshop and a browser\n01:51 A pelican on a bike and a robot hand\n02:16 Can DeepSeek improve itself?\n03:45 DeepSeek’s internal benchmarks\n04:33 The uncensored community release\n05:33 Automating workflows with Zapier (sponsor)\n06:43 Coding and computer use benchmarks\n08:31 How much does DeepSeek cost?\n09:29 Why Huawei’s Ascend chips matter\n11:20 Running DeepSeek locally\n12:04 Smaller downloads and LM Studio\n\nA few details from DeepSeek’s release notes\nThe OSWorld scores at 7:46 cover 82 offline tasks. The 15¢ price at 8:56 is the off-peak rate per million uncached input tokens. Output is billed separately.\nhttps://api-docs.deepseek.com/quick_start/pricing/\n\nCorrection at 9:42 - DeepSeek says it trained this release on both NVIDIA GPUs and Huawei Ascend 950DT accelerators.\nhttps://api-docs.deepseek.com/updates/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "VSCq90fHqTw",
-      "title": "Why the Flamingo Disappears When You Pause This Video",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=VSCq90fHqTw",
-      "published": "2026-12-16T12:06:53+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
