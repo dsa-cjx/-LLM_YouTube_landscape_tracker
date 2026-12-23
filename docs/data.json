@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T13:08:35.339803+00:00",
+  "generated_at": "2026-12-23T22:35:46.317029+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
+      [
+        "Stanford Online",
+        15
+      ],
       [
         "Matthew Berman",
         15
       ],
       [
         "Yannic Kilcher",
-        15
-      ],
-      [
-        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,58 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "zWkOAev1W7w",
+      "title": "Stanford Robotics Seminar ENGR319 | Autumn 2026 | The Problem and the Path to Robotic Dexterity",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=zWkOAev1W7w",
+      "published": "2026-12-23T21:00:35+00:00",
+      "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-engr319-1009\n\nNovember 6, 2026\nThis seminar covers: \n\n• Why contact makes robotic manipulation hard: hybrid, nonsmooth dynamics, contact mode transitions, and uncertainty in geometry and friction\n• Four perspectives on turning contact into an advantage: using contact structure to guide dexterous manipulation, building compliance for more adaptable and robust behavior, achieving dexterity with simpler mechanisms and environment contacts, and using contact to actively reduce uncertainty\n• How better reasoning and control of contact can improve generalization, make robot interaction safer and more robust, and expand what dexterous manipulation can do\n\nFollow along with the seminar schedule: https://stanfordasl.github.io/robotics_seminar/archive/\n\nAbout the speaker: \nXianyi Cheng is an Assistant Professor at Duke Robotics.",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "uXYT736x1ZA",
+      "title": "Can AI Guess Your Passcode Without Seeing Your Screen?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=uXYT736x1ZA",
+      "published": "2026-12-23T20:06:55+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "k-8TGrhPOWY",
+      "title": "Reinforcement Learning: Deep Policy Gradients | Stanford CS312 Lecture 12 with Suhas Kotha",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=k-8TGrhPOWY",
+      "published": "2026-12-23T18:00:11+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do you train a model when all you get is a reward instead of the right answer? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers reinforcement learning with deep policy gradients: how RL differs from supervised learning, the policy gradient derivation, variance reduction with baselines, value functions, and generalized advantage estimation, off-policy corrections like importance sampling and clipping, exploration, and reward hacking.\n\nKey questions answered in this lecture:\nQ: How is reinforcement learning different from supervised pre-training?\nA: The policy samples its own outputs, so the data it learns from depends on the policy, and it learns from a reward rather than a ground-truth target. Kotha notes this makes gradients much higher variance, lets a mismatch between sampler and learner collapse a run, and means the train reward can differ from the reward you care about.\n\nQ: How is the policy gradient derived?\nA: Because the reward function is not differentiable, you rewrite the gradient of a policy as the policy times the gradient of its log probability, which turns the sum back into an expectation. The result raises the log probability of actions in proportion to the reward that remains after them.\n\nQ: How can you reduce the variance of the policy gradient?\nA: Subtracting a baseline that does not depend on the action leaves the expected gradient unchanged, and the best choice is close to the expected reward. Leave-one-out uses the other rollouts as the baseline, which Kotha says is usually sufficient for language model RL, and GRPO adds standard deviation and length normalization. Bootstrapping and generalized advantage estimation trade some bias for lower variance.\n\nQ: What do you do when the sampling model differs from the learner?\nA: Mismatches come from multiple updates per batch, stale weights, and different precision or inference libraries. Importance sampling corrects the expectation but has very high variance, so PPO-style clipping bounds the weights. Kotha also describes score centering, which accepts some bias in exchange for baseline invariance and no importance weights.\n\nQ: Why does exploration matter and how can it be encouraged?\nA: RL tends to minimize reverse KL divergence, which pushes a policy to exploit one mode. Count-based bonuses, intrinsic motivation, and diversity objectives encourage exploration, but the noisy TV problem shows how they can be fooled. Kotha argues that better pre-training is one of the most effective forms of exploration.\n\nQ: What is reward hacking and can it be prevented?\nA: Policies can exploit flaws in proxy rewards, learned reward models, or evaluators, such as the length bias found in reward models trained on human feedback. In a synthetic gold reward setup, proxy and true rewards eventually diverge, and KL regularization only changes how far the policy drifts. Kotha points to adversarial reward functions as one of the more promising directions.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded December 1, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#ReinforcementLearning #DeepLearning #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "dQf18Kd9RhM",
+      "title": "Did AI Really Predict Where the Roulette Ball Would Land?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=dQf18Kd9RhM",
+      "published": "2026-12-23T16:11:11+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "SVLbVKZwFkc",
       "title": "OpenAI Gave Its New AI a Piano Lesson",
@@ -110,7 +162,7 @@
     },
     {
       "video_id": "DUvM458rSL4",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "channel": "Two Minute Papers",
       "channel_category": "AI Research",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
@@ -246,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=tHN9PTdXl9Y",
       "published": "2026-12-19T20:45:26+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -259,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=EtQ5aZvzEew",
       "published": "2026-12-19T18:00:08+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speakers:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 10, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
       "published": "2026-12-18T21:00:31+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nIs it better to make a network deeper or wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers extending model capacity: depth vs. width, realized expressivity, and transformer bottlenecks such as the softmax bottleneck and shortcuts to automata. He starts with universal approximation and the theory of depth separation, then shows why practice looks very different, and closes with what transformers can and cannot express compared with RNNs and state space models.\n\nKey questions answered in this lecture:\nQ: Does universal approximation mean neural networks are expressive enough?\nA: Hashimoto calls it only the starting point. A wide enough network can approximate any continuous function on a compact set, but the grid-style construction needs a number of units that grows exponentially with precision, so it says little about how to design real networks.\n\nQ: Are deep networks exponentially more expressive than wide networks?\nA: In theory, yes. In Telgarsky's construction, stacking ReLU layers repeatedly folds a sawtooth and doubles its oscillations at each layer, while a shallow network needs exponential width to match it. Hashimoto notes the deeper network is never less expressive than the shallow one.\n\nQ: Why don't we see exponential benefits from depth in practice?\nA: The constructions are fragile: each layer has a slope of two, so a small amount of parameter noise is amplified and destroys the sawtooth. Empirically, loss is flat across a wide range of depth-to-width ratios, and the number of linear regions in a ReLU network grows roughly linearly with the number of neurons.\n\nQ: How can a model get more parameters without paying more compute?\nA: Mixture of experts. Several feed-forward networks sit in each layer and a router picks the top k for each token, so total parameters grow while active parameters stay fixed. Hashimoto calls training it alchemical because heuristic load-balancing losses keep experts evenly used.\n\nQ: What is the softmax bottleneck?\nA: Logits have rank at most the hidden dimension, and log probabilities at most that plus one, but real language distributions can have higher rank. The same low-rank projection also shrinks gradients in the backward pass. Raising the hidden dimension helps, with strong diminishing returns.\n\nQ: Can transformers express things that RNNs and state space models cannot?\nA: Yes. Tasks like q-sparse averaging and copying a substring are easy for attention, but an RNN must store the whole sequence in its state. Transformers can also shortcut finite automata like parity in log-depth, though Hashimoto notes these shortcuts are brittle and often fail to generalize to longer sequences.\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Telgarsky (2016): https://arxiv.org/abs/1602.04485\n- Hanin & Rolnick (2019): https://arxiv.org/abs/1901.09021\n- Softmax bottleneck: https://arxiv.org/abs/1711.03953\n- Shortcuts to automata: https://arxiv.org/abs/2210.10749\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 5, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Transformers #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +337,7 @@
       "url": "https://www.youtube.com/watch?v=C1c_VuPPf9Q",
       "published": "2026-12-18T17:06:27+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -324,32 +376,6 @@
       "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
       "published": "2026-12-17T18:39:07+00:00",
       "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:44 - how good is GPT-6.3 Astra?\n05:00 - OpenAI Skydive\n06:10 - passwords and handwriting\n08:58 - hallucinations\n11:31 - still missing common sense\n14:51 - is AI speeding up AI?\n19:20 - the explosion ratio\n25:09 - why curves mislead\n27:52 - Anthropic's risk update\n30:29 - eval awareness\n34:14 - Amodei and inevitability\n\nAnthropic working paper, Recursive Self-Improvement and the Pace of AI Progress: https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf\n\nIntroducing GPT-6.3 Astra (OpenAI): https://openai.com/index/introducing-gpt-6-3-astra/\n\nGPT-6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nAnthropic Alignment Risk Update, December 2026: https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf\n\nTIME Person of the Year 2026, Dario Amodei: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/\n\nTIME interview with Dario Amodei (video): https://www.youtube.com/watch?v=owfR2IAV-dk\n\nAmodei on 60 Minutes, extended interview: https://www.youtube.com/watch?v=drOg1MMECHI\n\nOpenAI Skydive launch video: https://www.youtube.com/watch?v=suIHOhNhgao\n\nEvan Hubinger on Hacker Opus and the Hugging Face incident (LessWrong): https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=fcqxeya5TCnbx5YBa\n\nUpdate-aware reasoning in an internal OpenAI model: https://openai.com/safety-alignment/update-aware-reasoning/\n\nEvidence from scaling agents at Anthropic: https://www.anthropic.com/institute/scaling-agents\n\nOpenAI chief scientist, We must establish a stopping point (MIT Technology Review): https://archive.is/20261207133446/https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\nPreserving human understanding in the age of superintelligence (OpenAI): https://openai.com/index/preserving-human-understanding/\n\nPaul Christiano, Hinton Lectures: https://www.youtube.com/watch?v=aRvrREUmm5g\n\nSemiAnalysis GDPx: https://gdpx.semianalysis.com/\n\nAA-Omniscience hallucination benchmark (Artificial Analysis): https://artificialanalysis.ai/evaluations/omniscience\n\nIntegrityBench: https://integrity-bench.com/\n\nBounceBench: https://bounce-bench.web.app/\n\nGemini Titanium for frontier cyber defense (Google): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nGPT-6.3 Astra guesses phone passwords from video (Intelligence on X): https://x.com/Intelligence_ai/status/2132995321836052915\n\nAstra reads typing without a keyboard (Aaron Ng on X): https://x.com/localghost/status/2133295916090261980\n\nRecovering shredded Epstein files (thijs on X): https://x.com/thijs/status/2133393147673882981\n\nFaked internet where humanity died in 2027 (vechen on X): https://x.com/miu21590/status/2132540236404273405\n\nroon on autonomous research next year (X): https://x.com/tszzl/status/2133508914104987868\n\nSkydive plays StarCraft 2 in real time (r/singularity): https://www.reddit.com/r/singularity/comments/1ylfbsu/skydive_plays_starcraft2_in_real_time/\n\nDario Amodei, The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nDario Amodei, The Urgency of Interpretability: https://darioamodei.com/post/the-urgency-of-interpretability\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "XB9zxKnciwA",
-      "title": "Why the IRS Paid Three Whistleblowers $300 Million",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=XB9zxKnciwA",
-      "published": "2026-12-16T21:21:35+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "RsK_2eLVZH8",
-      "title": "Open Source AI Just Got Scary Good",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-      "published": "2026-12-16T15:46:13+00:00",
-      "summary": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchmarks, and show you what it costs to run. I’ll also show you where to download the model and how to pick a version that fits your hardware.\n\nDeepSeek V4.1 Flash 1214 and benchmarks\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nUncensored community version from OpenUncensored\nhttps://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored\n\nSmaller GGUF downloads from Unsloth\nhttps://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF\n\nDownload LM Studio\nhttps://lmstudio.ai/download\n\nWatch next - Anthropic Is WAY Further Ahead Than We Thought\nhttps://www.youtube.com/watch?v=ykamGE8Eghg\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V\n\nChapters\n00:00 Meet DeepSeek V4.1 Flash\n00:23 What changed in the 1214 release?\n00:51 DeepSeek controls Blender, Photoshop and a browser\n01:51 A pelican on a bike and a robot hand\n02:16 Can DeepSeek improve itself?\n03:45 DeepSeek’s internal benchmarks\n04:33 The uncensored community release\n05:33 Automating workflows with Zapier (sponsor)\n06:43 Coding and computer use benchmarks\n08:31 How much does DeepSeek cost?\n09:29 Why Huawei’s Ascend chips matter\n11:20 Running DeepSeek locally\n12:04 Smaller downloads and LM Studio\n\nA few details from DeepSeek’s release notes\nThe OSWorld scores at 7:46 cover 82 offline tasks. The 15¢ price at 8:56 is the off-peak rate per million uncached input tokens. Output is billed separately.\nhttps://api-docs.deepseek.com/quick_start/pricing/\n\nCorrection at 9:42 - DeepSeek says it trained this release on both NVIDIA GPUs and Huawei Ascend 950DT accelerators.\nhttps://api-docs.deepseek.com/updates/",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -499,19 +525,6 @@
       "analysis": null
     },
     {
-      "video_id": "k5J1pvMsSdQ",
-      "title": "Architecture Stability Across Depth/Time Predictions | Stanford CS312 Quiz 4 Review with Suhas Kotha",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=k5J1pvMsSdQ",
-      "published": "2026-12-07T17:00:35+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 29, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "S402tNrNeg4",
       "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
       "channel": "AI Explained",
@@ -519,19 +532,6 @@
       "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
       "published": "2026-12-07T15:40:40+00:00",
       "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in-176463479\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n03:54 - A cap on superintelligence?\n10:04 - can perplexity be gamed?\n12:19 - No wall\n16:42 - superintelligence moment vs permanent condition\n19:48 - Four Models of Threat\n\nAxios - The NSA's secret scramble to slow down AI: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\n\nReuters - US NSA weighing restrictions on AI-powered cryptography work: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nThe Information - OpenAI walls off cryptography research: https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math\n\nOpenAI - People must remain in control of the future: https://openai.com/index/people-must-remain-in-control-of-the-future/\n\nSam Altman on a16z - Why the future is getting harder to predict: https://www.youtube.com/watch?v=oXqDllZfe5g\n\nOpenAI - Perplexity and Intelligence: https://openai.com/index/perplexity-and-intelligence/\n\nAnthropic - Measuring model capabilities for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n\nThe Guardian - Jared Kaplan on allowing AI to train itself: https://www.theguardian.com/technology/ng-interactive/2025/dec/02/jared-kaplan-artificial-intelligence-train-itself\n\nDario Amodei - We Must Pace the Frontier, Part 2: https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n\nDario Amodei - The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nAnthropic - Interpretability team priorities update: https://transformer-circuits.pub/2026/priorities-update/index.html\n\nAnthropic - Containing AI agents with honeytokens: https://www.anthropic.com/research/honeytokens\n\nSam McCandlish on compute below 1e26 FLOPs: https://x.com/Sam_McCandlish/status/2128885908955160845\n\nSam McCandlish on pretraining loss and ECI: https://x.com/Sam_McCandlish/status/2129273805088673983\n\nKshitij Sachan on pacing outputs: https://x.com/SachanKshitij/status/2128943098671866037\n\nJackson Kernion on data and algorithms over compute: https://x.com/JacksonKernion/status/2128904296884523303\n\nArnaud Autef on distillation and the 1e26 figure: https://x.com/arnaud_autef/status/2128919995124265391\n\nBoaz Barak - Human empowerment in a few fake graphs: https://x.com/boazbaraktcs/status/2124884201283485934\n\nShaya Zarkesh - Why I quit Anthropic: https://x.com/shaya_zarkesh/status/2127832540467933197\n\nEge Erdil - What is the plan?: https://x.com/EgeErdil2/status/2129706443196780727\n\nJoshua Achiam on discoveries that could destroy the world: https://x.com/jachiam0/status/2129337228795269526\n\nScott Alexander reply to Dario Amodei: https://x.com/slatestarcodex/status/2127450547443937347\n\nAI Explained reply to Dario Amodei: https://x.com/AIExplainedYT/status/2127418065100980224\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "9lrkGaHZbJk",
-      "title": "Time Mixing: LSTMs, Attention & SSMs | Stanford CS312 Lecture 8 with Tatsunori Hashimoto",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=9lrkGaHZbJk",
-      "published": "2026-12-06T18:00:30+00:00",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space models (SSMs), including exploding and vanishing gradients, attention sinks, and DeltaNet.\n\nQuestions this lecture covers:\n- Why do RNNs suffer from exploding and vanishing gradients?\n- What are attention sinks in transformers?\n- How do state space models and DeltaNet compare to attention?\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Pascanu et al. (2013): https://arxiv.org/abs/1211.5063\n- Attention sinks: https://arxiv.org/abs/2410.10781\n- DeltaNet explained: https://sustcsonglin.github.io/blog/2024/deltanet-1/\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 27, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Attention #Stanford",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
