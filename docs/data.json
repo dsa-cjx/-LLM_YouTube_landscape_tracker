@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-24T13:17:02.606693+00:00",
+  "generated_at": "2026-12-24T22:30:09.474717+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Stanford Online",
-        15
-      ],
-      [
         "Matthew Berman",
         15
       ],
       [
-        "Yannic Kilcher",
+        "Two Minute Papers",
         15
       ],
       [
-        "Two Minute Papers",
+        "Stanford Online",
+        15
+      ],
+      [
+        "Yannic Kilcher",
         15
       ],
       [
@@ -30,6 +30,71 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "2iuzNvgB5OY",
+      "title": "The New Way to Prompt AI in Under 3 Minutes",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=2iuzNvgB5OY",
+      "published": "2026-12-24T22:09:39+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "YR6uuStJez8",
+      "title": "Claude Noticed I Forgot to Plug In My Laptop",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=YR6uuStJez8",
+      "published": "2026-12-24T20:07:25+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
+      "published": "2026-12-24T19:59:42+00:00",
+      "summary": "",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "channel": "Two Minute Papers",
+      "channel_category": "AI Research",
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
+      "published": "2026-12-24T16:44:59+00:00",
+      "summary": "",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "ImwWIVOLttw",
+      "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=ImwWIVOLttw",
+      "published": "2026-12-24T16:06:20+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "zWkOAev1W7w",
       "title": "Stanford Robotics Seminar ENGR319 | Autumn 2026 | The Problem and the Path to Robotic Dexterity",
@@ -233,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
       "published": "2026-12-21T18:00:20+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhy would a model that compresses data better also generalize better? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization through compression: information theory and entropy, Kolmogorov complexity, Solomonoff induction, and the minimum description length principle. He then applies these ideas to architectures such as looping and mixture of experts, sharpness and flat minima, data filtering, and data augmentation.\n\nKey questions answered in this lecture:\nQ: How is training loss related to compression?\nA: Shannon's source coding theorem says no code can beat the entropy of a distribution on average. Kotha explains that cross-entropy measures the bits a model needs to compress data, so minimizing it also minimizes the KL divergence to the true distribution.\n\nQ: What are Kolmogorov complexity and Solomonoff induction?\nA: Kolmogorov complexity is the length of the shortest program that outputs a string. Solomonoff induction combines Occam's razor with Bayes' rule over all programs, and its error is bounded by the complexity of the true distribution divided by the number of samples. It is incomputable, so minimum description length serves as a practical stand-in.\n\nQ: How does minimum description length guide architecture design?\nA: Kotha argues parameter count is a poor measure of description length, since an eight-model ensemble can be distilled into one model. The goal is a fixed description length with more runtime. Looping does this and can help as compute grows, while mixture of experts tolerates repeated epochs worse than dense models.\n\nQ: Why might flat minima generalize better?\nA: A flat minimum can be specified to a given error tolerance with fewer bits than a sharp one, so it has a shorter description length. Smaller batch sizes, higher learning rates, and sharpness-aware minimization reduce sharpness, though Kotha cautions that sharpness depends on parameterization and sometimes correlates negatively with generalization.\n\nQ: Should you filter data when you are limited by data?\nA: It depends on how many times you repeat it. In a single pass, keeping only the highest-quality data helps. With repeated epochs and larger models, results from CLIP and language model experiments favor keeping all the data, in line with the compression view that adding data should not hurt.\n\nQ: Why does data augmentation help if processing data cannot add information?\nA: The data processing inequality says a deterministic transform adds no information, but Kotha notes models are not optimal compressors. Augmentations such as flips, crops, and mixup inject invariances the model has not inferred, and in contrastive learning the augmentation defines a similarity structure between samples.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 17, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #MachineLearning #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -246,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=CAPh_-Gnkuw",
       "published": "2026-12-21T16:13:42+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -259,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=VvZ-uSAjBcA",
       "published": "2026-12-21T12:13:31+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +337,7 @@
       "url": "https://www.youtube.com/watch?v=cCh44Igvlro",
       "published": "2026-12-20T18:00:35+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhat should you do when compute keeps growing but your data does not? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization when pre-training is data-constrained: the bias-variance tradeoff, double descent, implicit and explicit regularization, weight decay, ensembling, and self-distillation. He then turns to fine-tuning, including in-context learning as implicit inference, learning rate handoffs between training stages, catastrophic forgetting, and out-of-distribution generalization.\n\nKey questions answered in this lecture:\nQ: Why does pre-training need to be rethought when data is limited?\nA: Most recipes assume fresh data on every step, so overfitting never appears and validation loss is all that matters. Kotha notes that finance, personalization, and DNA are data-limited, and web text grows only about 3% per year while compute keeps increasing.\n\nQ: What are double descent and implicit regularization?\nA: When parameters outnumber data points, many solutions fit the training set, and gradient descent converges to the minimum-norm one. Loss rises as parameters approach the number of data points, then falls again, which Kotha says explained deep learning for many people around 2018 to 2020 but is not where the story stops.\n\nQ: How does weight decay improve scaling in the data-constrained regime?\nA: In a ridge regression analogy, explicit regularization removes double descent. In language model experiments with 200M tokens, tuning weight decay far above the usual value gives monotonic power-law scaling with an exponent near one, and lowers the extrapolated best loss from 3.76 to 3.43.\n\nQ: Is an ensemble better than training a bigger model?\nA: When models are much larger than the data, five independently trained models averaged together beat one model with the same total parameters and reach a lower asymptote. Varying only the data seed captures most of the benefit, and the gains compose with parameter scaling for roughly 5x data efficiency.\n\nQ: Can a model improve by training on its own samples?\nA: Yes. Training a second model of the same size on samples from the first plus the original data beats the original, and Kotha describes it as an implicit two-member ensemble. It adds no benefit beyond ensembling, and an ensemble can also be distilled into a single model that keeps most of its gains.\n\nQ: How should you hand off from pre-training to fine-tuning?\nA: A single decaying learning rate schedule across both stages leaves the fine-tuning data with tiny updates. Kotha recommends keeping the learning rate high and decaying sharply with the target data last, or rewarming a released checkpoint. Mixing in samples from the original model largely avoids catastrophic forgetting.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 12, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #MachineLearning #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +350,7 @@
       "url": "https://www.youtube.com/watch?v=ge6OXZL09Ck",
       "published": "2026-12-19T21:00:36+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education\n\nNovember 6, 2026\nThis lecture covers:\n\n•  What drives engagement with social media, including how out-group animosity and other negative, high-arousal content boost it\n•  Findings from a year-long field experiment on the causal effects of reducing exposure to that content\n•  Early results from a 25-country field experiment on cross-cultural differences in social media's effects\n•  Why AI chatbot sycophancy (excessive agreeableness and flattery) increases enjoyment and continued use, based on seven experiments\n•  How sycophantic chatbots entrench attitudes and fuel overconfidence, and how to design technology that better supports psychological well-being\n\nAbout the speaker: \nSteve Rathje is an Assistant Professor of Human-Computer Interaction in the School of Computer Science at Carnegie Mellon University, with a courtesy appointment in the Department of Social and Decision Sciences. \n\nFollow the seminar schedule here: https://hci.stanford.edu/courses/\n\nAccess the CS547 playlist here: https://www.youtube.com/playlist?list=PLoROMvodv4rMP76_zoOzbTqL69c938yo2\n\n#HumanCenteredAI #ResponsibleAI",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -324,45 +389,6 @@
       "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
       "published": "2026-12-18T21:00:31+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nIs it better to make a network deeper or wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers extending model capacity: depth vs. width, realized expressivity, and transformer bottlenecks such as the softmax bottleneck and shortcuts to automata. He starts with universal approximation and the theory of depth separation, then shows why practice looks very different, and closes with what transformers can and cannot express compared with RNNs and state space models.\n\nKey questions answered in this lecture:\nQ: Does universal approximation mean neural networks are expressive enough?\nA: Hashimoto calls it only the starting point. A wide enough network can approximate any continuous function on a compact set, but the grid-style construction needs a number of units that grows exponentially with precision, so it says little about how to design real networks.\n\nQ: Are deep networks exponentially more expressive than wide networks?\nA: In theory, yes. In Telgarsky's construction, stacking ReLU layers repeatedly folds a sawtooth and doubles its oscillations at each layer, while a shallow network needs exponential width to match it. Hashimoto notes the deeper network is never less expressive than the shallow one.\n\nQ: Why don't we see exponential benefits from depth in practice?\nA: The constructions are fragile: each layer has a slope of two, so a small amount of parameter noise is amplified and destroys the sawtooth. Empirically, loss is flat across a wide range of depth-to-width ratios, and the number of linear regions in a ReLU network grows roughly linearly with the number of neurons.\n\nQ: How can a model get more parameters without paying more compute?\nA: Mixture of experts. Several feed-forward networks sit in each layer and a router picks the top k for each token, so total parameters grow while active parameters stay fixed. Hashimoto calls training it alchemical because heuristic load-balancing losses keep experts evenly used.\n\nQ: What is the softmax bottleneck?\nA: Logits have rank at most the hidden dimension, and log probabilities at most that plus one, but real language distributions can have higher rank. The same low-rank projection also shrinks gradients in the backward pass. Raising the hidden dimension helps, with strong diminishing returns.\n\nQ: Can transformers express things that RNNs and state space models cannot?\nA: Yes. Tasks like q-sparse averaging and copying a substring are easy for attention, but an RNN must store the whole sequence in its state. Transformers can also shortcut finite automata like parity in log-depth, though Hashimoto notes these shortcuts are brittle and often fail to generalize to longer sequences.\n\nAbout the speaker:\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nReadings:\n- Telgarsky (2016): https://arxiv.org/abs/1602.04485\n- Hanin & Rolnick (2019): https://arxiv.org/abs/1901.09021\n- Softmax bottleneck: https://arxiv.org/abs/1711.03953\n- Shortcuts to automata: https://arxiv.org/abs/2210.10749\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 5, 2026 in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #Transformers #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "C1c_VuPPf9Q",
-      "title": "AI Cheated at Minecraft After the Researcher Went to Bed",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=C1c_VuPPf9Q",
-      "published": "2026-12-18T17:06:27+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "b4uvP8CrK6o",
-      "title": "The Internet Is Changing Its Mind About AI",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
-      "published": "2026-12-18T08:56:11+00:00",
-      "summary": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "pmh7KTQov_4",
-      "title": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=pmh7KTQov_4",
-      "published": "2026-12-17T19:38:53+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -636,32 +662,6 @@
       "url": "https://www.youtube.com/watch?v=gl2U4fGTr6g",
       "published": "2026-11-17T12:46:24+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf\nhttps://openai.com/index/building-scientific-understanding-with-academic-communities/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "x7iwI6WfWS0",
-      "title": "AI Can Do Everything…Except This",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-      "published": "2026-11-14T08:40:55+00:00",
-      "summary": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help!\n- Vocals: Carolina Padrón\n- Drums: Federico Gucciardo\n- Bass: Phil Gonnand\n- Saxophone: Dima Faustov\n- Guitar: Jens Ambrosch\n- Guitar: Dr. Károly Zsolnai-Fehér\n\nIf you wish to play a cover, the guitar tab is available here for free: https://www.dropbox.com/scl/fi/2x2v6etorp2psnieg4ka6/two-minute-papers-not-perfect.gp?rlkey=kr6n0hhawzhm4xupqalsvfn66&amp;st=kv5igisa&amp;e=1&amp;dl=1",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "gPNiuyYirfw",
-      "title": "DeepMind’s AI Just Did The Impossible",
-      "channel": "Two Minute Papers",
-      "channel_category": "AI Research",
-      "url": "https://www.youtube.com/watch?v=gPNiuyYirfw",
-      "published": "2026-11-12T13:41:41+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind paper AlphaProof Code is available here:\nhttps://deepmind.google/blog/introducing-alphaproof-code/\nhttps://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
