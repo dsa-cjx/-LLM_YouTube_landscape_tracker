@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:05:55.487273+00:00",
+  "generated_at": "2026-12-25T22:29:36.956575+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "0rGFaMgK-5w",
+      "title": "Can AI Replace My Video Editors?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=0rGFaMgK-5w",
+      "published": "2026-12-25T22:03:13+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "sjfjJHDqlNU",
+      "title": "You’re Probably Overpaying for AI",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=sjfjJHDqlNU",
+      "published": "2026-12-25T20:05:42+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "aX4Ci62hHLI",
+      "title": "Who Is Local AI Really For?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=aX4Ci62hHLI",
+      "published": "2026-12-25T16:08:46+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "2iuzNvgB5OY",
       "title": "The New Way to Prompt AI in Under 3 Minutes",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=vGr-k5-8p_I",
       "published": "2026-12-21T20:59:48+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=2h8Fy23XQv0",
       "published": "2026-12-21T20:00:14+00:00",
       "summary": "Browse Stanford's online computational and mathematical engineering graduate courses: https://stanford.io/grad-cme\n\nWhat should you study when AI is moving so quickly? In this video, Stanford Adjunct Professors Afshine and Shervine Amidi share three skills that stay valuable: communication, problem solving, and a strong math foundation. They explain how linear algebra underlies large language models and how differential equations show up in vision models. They also encourage learners to follow their passions, since today's AI tools make it possible to build and explore ideas more autonomously than before.\n\nAbout the speakers:\nAfshine Amidi and Shervine Amidi are twin brothers and Adjunct Professors at Stanford University. They teach CME295: Transformers & Large Language Models and CME296: Diffusion & Large Vision Models.\n\n#AI #MachineLearning #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
       "published": "2026-12-21T19:56:42+00:00",
       "summary": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6\nThanks to JetBrains for sponsoring this video.\n\nClaude Opus 5.6 built a 3-on-3 arena game in three prompts. Then I put it to work on Scarlet, my AI video editor, and had to keep double-checking its answers. I’ll show you what went wrong, why I gave Claude a 5 p.m. deadline, and which model I’d use today.\n\n🏀 Play Rimlight, my 3v3 basketball game 👉 https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o\n🌙 Play Moonslam, my 3v3 strategy game 👉 https://hazy-urchin-75d5.here.now/\n\nTry Scarlet, my AI video editor 👉 https://forwardfuture.com/scarlet\nWatch my GPT-6.3 Astra review 👉 https://www.youtube.com/watch?v=TcFllBLc8F0\n\nChapters\n0:00 My first impression of Claude Opus 5.6\n0:49 Rimlight, a street basketball game\n3:00 Moonslam in three prompts\n4:46 JetBrains Junie Eco Mode\n5:46 Why Claude keeps asking for permission\n6:55 What went wrong with Scarlet\n8:27 Claude vs. Astra and Neon\n9:51 How Claude gets sidetracked\n10:58 Speed and the 5 p.m. deadline\n12:20 How Claude saved an overnight run\n13:30 Brian’s benchmark breakdown\n14:42 Pricing and fast mode\n15:28 Planet in 64 KB\n15:59 Ironfield\n16:35 Pale Hour\n17:14 Endless Fall\n17:59 My verdict\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -298,32 +337,6 @@
       "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
       "published": "2026-12-21T18:00:20+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhy would a model that compresses data better also generalize better? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization through compression: information theory and entropy, Kolmogorov complexity, Solomonoff induction, and the minimum description length principle. He then applies these ideas to architectures such as looping and mixture of experts, sharpness and flat minima, data filtering, and data augmentation.\n\nKey questions answered in this lecture:\nQ: How is training loss related to compression?\nA: Shannon's source coding theorem says no code can beat the entropy of a distribution on average. Kotha explains that cross-entropy measures the bits a model needs to compress data, so minimizing it also minimizes the KL divergence to the true distribution.\n\nQ: What are Kolmogorov complexity and Solomonoff induction?\nA: Kolmogorov complexity is the length of the shortest program that outputs a string. Solomonoff induction combines Occam's razor with Bayes' rule over all programs, and its error is bounded by the complexity of the true distribution divided by the number of samples. It is incomputable, so minimum description length serves as a practical stand-in.\n\nQ: How does minimum description length guide architecture design?\nA: Kotha argues parameter count is a poor measure of description length, since an eight-model ensemble can be distilled into one model. The goal is a fixed description length with more runtime. Looping does this and can help as compute grows, while mixture of experts tolerates repeated epochs worse than dense models.\n\nQ: Why might flat minima generalize better?\nA: A flat minimum can be specified to a given error tolerance with fewer bits than a sharp one, so it has a shorter description length. Smaller batch sizes, higher learning rates, and sharpness-aware minimization reduce sharpness, though Kotha cautions that sharpness depends on parameterization and sometimes correlates negatively with generalization.\n\nQ: Should you filter data when you are limited by data?\nA: It depends on how many times you repeat it. In a single pass, keeping only the highest-quality data helps. With repeated epochs and larger models, results from CLIP and language model experiments favor keeping all the data, in line with the compression view that adding data should not hurt.\n\nQ: Why does data augmentation help if processing data cannot add information?\nA: The data processing inequality says a deterministic transform adds no information, but Kotha notes models are not optimal compressors. Augmentations such as flips, crops, and mixup inject invariances the model has not inferred, and in contrastive learning the augmentation defines a similarity structure between samples.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 17, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #MachineLearning #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "CAPh_-Gnkuw",
-      "title": "I Wasn’t Ready for the New DeepSeek",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=CAPh_-Gnkuw",
-      "published": "2026-12-21T16:13:42+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "VvZ-uSAjBcA",
-      "title": "He Invented Rageprompting",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=VvZ-uSAjBcA",
-      "published": "2026-12-21T12:13:31+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -350,19 +363,6 @@
       "url": "https://www.youtube.com/watch?v=ge6OXZL09Ck",
       "published": "2026-12-19T21:00:36+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education\n\nNovember 6, 2026\nThis lecture covers:\n\n•  What drives engagement with social media, including how out-group animosity and other negative, high-arousal content boost it\n•  Findings from a year-long field experiment on the causal effects of reducing exposure to that content\n•  Early results from a 25-country field experiment on cross-cultural differences in social media's effects\n•  Why AI chatbot sycophancy (excessive agreeableness and flattery) increases enjoyment and continued use, based on seven experiments\n•  How sycophantic chatbots entrench attitudes and fuel overconfidence, and how to design technology that better supports psychological well-being\n\nAbout the speaker: \nSteve Rathje is an Assistant Professor of Human-Computer Interaction in the School of Computer Science at Carnegie Mellon University, with a courtesy appointment in the Department of Social and Decision Sciences. \n\nFollow the seminar schedule here: https://hci.stanford.edu/courses/\n\nAccess the CS547 playlist here: https://www.youtube.com/playlist?list=PLoROMvodv4rMP76_zoOzbTqL69c938yo2\n\n#HumanCenteredAI #ResponsibleAI",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "tHN9PTdXl9Y",
-      "title": "OpenAI Is SO Back",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=tHN9PTdXl9Y",
-      "published": "2026-12-19T20:45:26+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
