@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T12:28:49.125264+00:00",
+  "generated_at": "2026-12-26T21:24:52.041000+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Two Minute Papers",
+        "Matthew Berman",
         15
       ],
       [
-        "Matthew Berman",
+        "Two Minute Papers",
         15
       ],
       [
@@ -31,8 +31,34 @@
   },
   "items": [
     {
+      "video_id": "vEPrVAuMlJY",
+      "title": "Why a Researcher Called Claude a $200 Paperweight",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=vEPrVAuMlJY",
+      "published": "2026-12-26T20:04:30+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "7bwB0kyoPFU",
+      "title": "Claude Can Say No",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=7bwB0kyoPFU",
+      "published": "2026-12-26T16:06:48+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
       "video_id": "i7cGwjQCk64",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "title": "This is what AI should be doing",
       "channel": "Two Minute Papers",
       "channel_category": "AI Research",
       "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
@@ -272,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
       "published": "2026-12-22T19:24:21+00:00",
       "summary": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=PNyhoHuoVSo",
       "published": "2026-12-22T18:00:17+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 19, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -317,19 +343,6 @@
       "analysis": null
     },
     {
-      "video_id": "vGr-k5-8p_I",
-      "title": "I Got Early Access to Opus 5.6… and I’m Confused",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=vGr-k5-8p_I",
-      "published": "2026-12-21T20:59:48+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "2h8Fy23XQv0",
       "title": "What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford",
       "channel": "Stanford Online",
@@ -337,19 +350,6 @@
       "url": "https://www.youtube.com/watch?v=2h8Fy23XQv0",
       "published": "2026-12-21T20:00:14+00:00",
       "summary": "Browse Stanford's online computational and mathematical engineering graduate courses: https://stanford.io/grad-cme\n\nWhat should you study when AI is moving so quickly? In this video, Stanford Adjunct Professors Afshine and Shervine Amidi share three skills that stay valuable: communication, problem solving, and a strong math foundation. They explain how linear algebra underlies large language models and how differential equations show up in vision models. They also encourage learners to follow their passions, since today's AI tools make it possible to build and explore ideas more autonomously than before.\n\nAbout the speakers:\nAfshine Amidi and Shervine Amidi are twin brothers and Adjunct Professors at Stanford University. They teach CME295: Transformers & Large Language Models and CME296: Diffusion & Large Vision Models.\n\n#AI #MachineLearning #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "8uLH3ik23T0",
-      "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-      "published": "2026-12-21T19:56:42+00:00",
-      "summary": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6\nThanks to JetBrains for sponsoring this video.\n\nClaude Opus 5.6 built a 3-on-3 arena game in three prompts. Then I put it to work on Scarlet, my AI video editor, and had to keep double-checking its answers. I’ll show you what went wrong, why I gave Claude a 5 p.m. deadline, and which model I’d use today.\n\n🏀 Play Rimlight, my 3v3 basketball game 👉 https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o\n🌙 Play Moonslam, my 3v3 strategy game 👉 https://hazy-urchin-75d5.here.now/\n\nTry Scarlet, my AI video editor 👉 https://forwardfuture.com/scarlet\nWatch my GPT-6.3 Astra review 👉 https://www.youtube.com/watch?v=TcFllBLc8F0\n\nChapters\n0:00 My first impression of Claude Opus 5.6\n0:49 Rimlight, a street basketball game\n3:00 Moonslam in three prompts\n4:46 JetBrains Junie Eco Mode\n5:46 Why Claude keeps asking for permission\n6:55 What went wrong with Scarlet\n8:27 Claude vs. Astra and Neon\n9:51 How Claude gets sidetracked\n10:58 Speed and the 5 p.m. deadline\n12:20 How Claude saved an overnight run\n13:30 Brian’s benchmark breakdown\n14:42 Pricing and fast mode\n15:28 Planet in 64 KB\n15:59 Ironfield\n16:35 Pale Hour\n17:14 Endless Fall\n17:59 My verdict\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
