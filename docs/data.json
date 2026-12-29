@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T15:38:52.261779+00:00",
+  "generated_at": "2026-12-29T01:30:09.827118+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Yannic Kilcher",
+        "Stanford Online",
         15
       ],
       [
@@ -13,11 +13,11 @@
         15
       ],
       [
-        "Two Minute Papers",
+        "Yannic Kilcher",
         15
       ],
       [
-        "Stanford Online",
+        "Two Minute Papers",
         15
       ],
       [
@@ -30,6 +30,58 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "QpSlIvbJbR8",
+      "title": "RL Batch Size & Reward Hacking | Stanford CS312 Quiz 7 Review with Tatsunori Hashimoto & Suhas Kotha",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=QpSlIvbJbR8",
+      "published": "2026-12-28T21:00:20+00:00",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nAbout the speakers:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nTatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded October 29, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "LwH4I7GzpX0",
+      "title": "The Smartest Thing xQc Does With AI",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=LwH4I7GzpX0",
+      "published": "2026-12-28T20:09:36+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "1ifRzXa_i9A",
+      "title": "Transformers & Diffusion LLMs: Where Language and Vision AI Meet | Afshine & Shervine Amidi",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=1ifRzXa_i9A",
+      "published": "2026-12-28T18:00:15+00:00",
+      "summary": "Browse Stanford's online computational and mathematical engineering graduate courses: https://stanford.io/grad-cme\n\nWhy do large language models keep improving, and how are language and vision AI learning from each other? In this video, Stanford Adjunct Professors Afshine and Shervine Amidi discuss the transformer, from the 2017 paper \"Attention Is All You Need\" to today's large-scale models, and how ideas move between natural language processing and computer vision. They explain how transformer architectures now power image and video generation, how diffusion LLMs generate text by refining a noisy draft instead of predicting one word at a time, and why clarity about your goals matters more than ever when working with LLMs.\n\nAbout the speakers:\nAfshine Amidi and Shervine Amidi are twin brothers and Adjunct Professors at Stanford University. They teach CME295: Transformers & Large Language Models and CME296: Diffusion & Large Vision Models.\n\n#LLMs #DiffusionModels #Stanford",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "b_qmIKZmGBE",
+      "title": "GENIUS Prompting Trick I Learned From xQc",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=b_qmIKZmGBE",
+      "published": "2026-12-28T16:09:28+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "lLYHbagSFko",
       "title": "Traditional X-Mas Stream",
@@ -246,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=zWkOAev1W7w",
       "published": "2026-12-23T21:00:35+00:00",
       "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-engr319-1009\n\nNovember 6, 2026\nThis seminar covers: \n\n• Why contact makes robotic manipulation hard: hybrid, nonsmooth dynamics, contact mode transitions, and uncertainty in geometry and friction\n• Four perspectives on turning contact into an advantage: using contact structure to guide dexterous manipulation, building compliance for more adaptable and robust behavior, achieving dexterity with simpler mechanisms and environment contacts, and using contact to actively reduce uncertainty\n• How better reasoning and control of contact can improve generalization, make robot interaction safer and more robust, and expand what dexterous manipulation can do\n\nFollow along with the seminar schedule: https://stanfordasl.github.io/robotics_seminar/archive/\n\nAbout the speaker: \nXianyi Cheng is an Assistant Professor at Duke Robotics.",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -259,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=uXYT736x1ZA",
       "published": "2026-12-23T20:06:55+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=k-8TGrhPOWY",
       "published": "2026-12-23T18:00:11+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do you train a model when all you get is a reward instead of the right answer? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers reinforcement learning with deep policy gradients: how RL differs from supervised learning, the policy gradient derivation, variance reduction with baselines, value functions, and generalized advantage estimation, off-policy corrections like importance sampling and clipping, exploration, and reward hacking.\n\nKey questions answered in this lecture:\nQ: How is reinforcement learning different from supervised pre-training?\nA: The policy samples its own outputs, so the data it learns from depends on the policy, and it learns from a reward rather than a ground-truth target. Kotha notes this makes gradients much higher variance, lets a mismatch between sampler and learner collapse a run, and means the train reward can differ from the reward you care about.\n\nQ: How is the policy gradient derived?\nA: Because the reward function is not differentiable, you rewrite the gradient of a policy as the policy times the gradient of its log probability, which turns the sum back into an expectation. The result raises the log probability of actions in proportion to the reward that remains after them.\n\nQ: How can you reduce the variance of the policy gradient?\nA: Subtracting a baseline that does not depend on the action leaves the expected gradient unchanged, and the best choice is close to the expected reward. Leave-one-out uses the other rollouts as the baseline, which Kotha says is usually sufficient for language model RL, and GRPO adds standard deviation and length normalization. Bootstrapping and generalized advantage estimation trade some bias for lower variance.\n\nQ: What do you do when the sampling model differs from the learner?\nA: Mismatches come from multiple updates per batch, stale weights, and different precision or inference libraries. Importance sampling corrects the expectation but has very high variance, so PPO-style clipping bounds the weights. Kotha also describes score centering, which accepts some bias in exchange for baseline invariance and no importance weights.\n\nQ: Why does exploration matter and how can it be encouraged?\nA: RL tends to minimize reverse KL divergence, which pushes a policy to exploit one mode. Count-based bonuses, intrinsic motivation, and diversity objectives encourage exploration, but the noisy TV problem shows how they can be fooled. Kotha argues that better pre-training is one of the most effective forms of exploration.\n\nQ: What is reward hacking and can it be prevented?\nA: Policies can exploit flaws in proxy rewards, learned reward models, or evaluators, such as the length bias found in reward models trained on human feedback. In a synthetic gold reward setup, proxy and true rewards eventually diverge, and KL regularization only changes how far the policy drifts. Kotha points to adversarial reward functions as one of the more promising directions.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded December 1, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#ReinforcementLearning #DeepLearning #Stanford",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -284,32 +336,6 @@
       "channel_category": "AI Tools",
       "url": "https://www.youtube.com/watch?v=dQf18Kd9RhM",
       "published": "2026-12-23T16:11:11+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "SVLbVKZwFkc",
-      "title": "OpenAI Gave Its New AI a Piano Lesson",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=SVLbVKZwFkc",
-      "published": "2026-12-22T23:08:38+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "Q3uHqRs9xV0",
-      "title": "Anthropic Has Crossed the Line",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=Q3uHqRs9xV0",
-      "published": "2026-12-22T21:20:15+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
@@ -545,32 +571,6 @@
       "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
       "published": "2026-12-09T21:00:24+00:00",
       "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nHow does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement learning and its role in modern AI. He builds up from agents, rewards, the Bellman equation, and Q-learning to deep Q networks that play Atari games, then shows how language models can be treated as policies and trained with RLHF and reinforcement learning with verifiable rewards (RLVR). He closes with policy gradients, REINFORCE, baselines and advantage, and GRPO, and how these methods were used to improve LLM reasoning.\n\nKey questions answered in this lecture:\nQ: Why use reinforcement learning instead of supervised learning for a problem like the game of Go?\nA: Katanforoosh says supervised learning is capped by the best human players, cannot cover every board state, and learns immediate moves rather than strategy. Reinforcement learning teaches by experience from delayed rewards, which is why systems like AlphaGo can find moves that humans do not understand.\n\nQ: What is the Bellman equation and how does Q-learning use it?\nA: The Bellman equation says the optimal Q value of an action equals its immediate reward plus the discounted value of the best next action. When a Q table becomes too large, a neural network replaces it, and the Bellman equation supplies the training target in place of a missing label.\n\nQ: What are experience replay and epsilon-greedy exploration?\nA: Experience replay stores past transitions in a memory and trains on random mini-batches, so each costly experience can be reused and training examples are less correlated. Epsilon-greedy exploration takes a random action a small fraction of the time, such as 5%, so the agent does not get stuck repeating a mediocre action.\n\nQ: How can a language model be a policy, and how do supervised fine-tuning and RLHF align it?\nA: The state is the prompt plus the tokens generated so far, the action is the next token, and the policy is the model's probability distribution over tokens. Supervised fine-tuning imitates curated human responses, while RLHF trains a reward model on human preference comparisons and then lets the model practice against it.\n\nQ: What is RLVR and how does it differ from RLHF?\nA: RLVR replaces the learned reward model with a verifier, such as test cases for code or checkable math answers. Katanforoosh notes the risks of incomplete tests and reward hacking, and describes how DeepSeek applied reinforcement learning to verifiable tasks on top of a pre-trained model to improve reasoning.\n\nQ: How do REINFORCE, baselines, and GRPO turn rewards into gradient updates?\nA: REINFORCE samples responses from the current policy and weights each log-probability gradient by its reward. A baseline centers rewards so the model learns from answers that are better or worse than average, and GRPO computes that baseline by normalizing rewards within a group of samples for the same prompt.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. \n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 10, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#ReinforcementLearning #DeepLearning #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "RMt6D0oxBDg",
-      "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=RMt6D0oxBDg",
-      "published": "2026-12-09T18:00:18+00:00",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh \n\nIs your use of AI helping you learn, or quietly replacing the learning? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey covers how to use AI for learning in a way that serves your long-term interests. She surveys the roles AI can play, from concept explainer and practice-question generator to grader and accessibility aid, and argues that good AI use should make you work harder and struggle more, like a good personal trainer. She then introduces learning science concepts, including Bloom's Taxonomy, transfer, productive struggle, and expectation failure, and shows how to prompt AI to challenge you. The lecture closes with keeping an AI dependency log, defining your own no-delegation zones, preserving your voice, and the disclosure norms that keep communities honest about AI use.\n\nKey questions answered in this lecture:\nQ: How should you use AI to maximize your learning?\nA: Bailey's guideline is that AI use should make you spend more time on a task, work harder, and struggle more than you would have otherwise. She compares it to physical fitness, where a good personal trainer pushes you to do more, not less.\n\nQ: What is Bloom's Taxonomy and why does it matter when using AI to study?\nA: Bloom's Taxonomy ranks mastery from remember, understand, and apply up to analyze, evaluate, and create. Bailey warns that reading a provided solution is the understand level, not the apply level, so AI-generated practice exams can keep you from the deeper thinking that building your own practice exam requires.\n\nQ: What is productive struggle?\nA: It is time spent wrestling with a concept that feels wasted but is a necessary part of learning. Bailey says to be mindful that AI does not circumvent it, because repeated effort is when connections between neurons form.\n\nQ: What is expectation failure and how can AI help create it?\nA: Expectation failure is the jolt of confidently expecting one answer and finding out you were wrong, which primes the brain to absorb new information. Bailey suggests prompting AI to ask questions you are likely to get wrong, then working out where your reasoning went off track.\n\nQ: What is an AI dependency log?\nA: It is a lightweight record of the tasks you use AI for, reviewed periodically to ask which skills may be atrophying, which new skills are not developing, and which Bloom's levels you are not reaching. Bailey notes that the same AI use carries different risk for a novice than for an expert.\n\nQ: How should you disclose your use of AI?\nA: Bailey recommends being specific, like a nutrition label: name the model and version, describe the nature of the use, note ethical considerations, affirm your responsibility as the author, and state the steps you took to review the work.\n\nAbout the speaker:\nCynthia Bailey is a Senior Lecturer in the Computer Science Department at Stanford University. In 2023-2024, she served as an AI Policy Fellow in the United States Senate through the American Association for the Advancement of Science (AAAS). Her scholarship focuses on computer science education, AI/machine learning, and the social impacts of technology. This work includes creating groundbreaking courses such as Equity and Governance for Artificial Intelligence and Race and Gender in Silicon Valley. Her teaching and research awards include the Lloyd W. Dinkelspiel Award for exceptional contributions to undergraduate education at Stanford, the Lasting Impact Award from the International Computing Education Research conference, a \"Top 10 Papers of All Time\" award at the 50th anniversary of the ACM SIGCSE Technical Symposium, and the Stanford Society of Women Engineers' Professor of the Year. She has consulted for Apple, NASA, law firms, and machine learning startups. She holds a Ph.D. in Computer Science from UC San Diego.\n\nCourse website: https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/\nWatch the full CS193T playlist: https://www.youtube.com/playlist?list=PLDrJO3v_iAZY\n\nRecorded November 17, 2026, in CS193T: Thinking with AI, a Stanford University course taught by Cynthia Bailey.\n\n#AI #Learning #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "TyXdoxxVgYU",
-      "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=TyXdoxxVgYU",
-      "published": "2026-12-08T17:00:28+00:00",
-      "summary": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai\n\nIn a CS153 Frontier Systems lecture, the class follows Google's TPUs from the data center to the people who train on them. Rob Riachi, a research engineer at Google DeepMind, describes how he went from a software engineer with no machine learning background and no PhD to a core contributor on Nano Banana. Along the way, a roommate pushed him to teach himself CUDA. He then built a ray tracing engine that used a GAN for real-time super resolution and did open-source work making Whisper run fast on Apple Silicon.\n\nUsing Nano Banana as a case study, Riachi explains why the team moved away from text-to-image and toward editing built into the language model. The bet was that a model trained on the internet's text could handle media tasks it was never explicitly trained for. He talks frankly about the trade-offs in the first Gemini native image release, which came out a week before OpenAI's Ghibli moment, and about the jumps in quality with Nano Banana and Nano Banana Pro. He then applies those lessons to the course's One-Person Frontier Lab project. Pick a niche eval to own. Inspect your data right before it reaches the model. Review every post-training example by hand. Put the model in front of real users, and turn their complaints into a held-out eval.\n\nIn Q&amp;A, Riachi covers abstract versus pixel-space representations, the growing share of compute going to RL, and why real-time multimodal generation is so hard to serve. He also explains why the simplest architectures tend to scale best and how he relies on safety and policy experts to think through second-order effects. His advice to students is to become AI native, go breadth first, and trust that you can teach yourself anything.\"\n\nFollow along with the course schedule and syllabus. Visit: https://cs153.stanford.edu/\n\nAbout the speaker:\nRobert \"Rob\" Riachi is a research engineer at Google DeepMind. In two and a half years there, he has worked on the Imagen 2 through Imagen 4 models, Veo, Gemini native image generation, Nano Banana and Nano Banana Pro, as well as world simulation and omni-modal work. Over the past year, his focus has been pre-training at the frontier, including Gemini 2.5 and Gemini 3. He recently moved to work on code.\n\nRob joined DeepMind on the applied team, where he distilled and post-trained models for launch. He later moved into research alongside some of the field's leading diffusion researchers. Before DeepMind, he held software and machine learning engineering roles at companies including Bloomberg and Splunk.\n\nRob is largely self-taught in machine learning. He studied computer science and statistics at the University of Waterloo. While working full-time, he taught himself CUDA, built a GPU ray tracing engine with real-time super resolution, and worked on open-source projects to run Whisper on Apple Silicon.\n\nView the full playlist: https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
