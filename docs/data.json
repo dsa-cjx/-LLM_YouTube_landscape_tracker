@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T14:35:51.884492+00:00",
+  "generated_at": "2026-12-29T23:07:04.056383+00:00",
   "stats": {
     "total_videos": 75,
     "analyzed_videos": 0,
     "channels": [
       [
-        "Stanford Online",
+        "Matthew Berman",
         15
       ],
       [
-        "Matthew Berman",
+        "Stanford Online",
         15
       ],
       [
@@ -30,6 +30,45 @@
     "importance": []
   },
   "items": [
+    {
+      "video_id": "Oz-04OhYsw0",
+      "title": "Why Was Claude Counting Keystrokes?",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=Oz-04OhYsw0",
+      "published": "2026-12-29T18:45:00+00:00",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "t_v_KPj00EY",
+      "title": "Stanford EE292R AI and Data for Science | Autumn 2026 | Decoding Regulatory DNA with DL Models",
+      "channel": "Stanford Online",
+      "channel_category": "Education",
+      "url": "https://www.youtube.com/watch?v=t_v_KPj00EY",
+      "published": "2026-12-29T18:00:03+00:00",
+      "summary": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-precision-med\n\nThis lecture is from Stanford EE292R AI and Data for Science, and it covers how lightweight deep learning models can decode the regulatory code of the human genome, including the DNA \"words,\" syntax, and grammar that control gene activity in a cell-type-specific way. The talk presents models trained on diverse molecular profiles, paired with interpretation frameworks that can:\n\n• Uncover causal sequence syntax and its context-specificity across molecular and cellular contexts\n• Detect and correct experimental biases and infer fundamental biophysical parameters\n• Prioritize functional regulatory variants underlying common and rare diseases\n• Edit and design regulatory DNA for potential therapeutic applications\n\nThe speaker also shows how these models match or surpass large supervised foundation models and self-supervised DNA language models, and how interpreting about 5,000 models across fetal and adult contexts reveals the complexity of the regulatory sequence lexicon encoded in the human genome.\n\nFollow the course schedule: https://aida4sci.stanford.edu/schedule.html#fall-2026\n\nSpeaker: \nAnshul Kundaje is an Associate Professor of Genetics and Computer Science at Stanford University. The Kundaje lab develops machine learning models of gene regulation to decipher the genetic and molecular basis of disease.",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
+    {
+      "video_id": "X0w_iz7OM_o",
+      "title": "What Anthropic Hid Inside Claude Desktop",
+      "channel": "Matthew Berman",
+      "channel_category": "AI Tools",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "published": "2026-12-29T16:13:51+00:00",
+      "summary": "Try Hark Pro with my link https://hark.link/mattberman\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "transcript_status": "error",
+      "transcript_language": null,
+      "analysis_status": null,
+      "analysis": null
+    },
     {
       "video_id": "QpSlIvbJbR8",
       "title": "RL Batch Size & Reward Hacking | Stanford CS312 Quiz 7 Review with Tatsunori Hashimoto & Suhas Kotha",
@@ -259,7 +298,7 @@
       "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
       "published": "2026-12-24T19:59:42+00:00",
       "summary": "",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -272,7 +311,7 @@
       "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
       "published": "2026-12-24T16:44:59+00:00",
       "summary": "",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -285,7 +324,7 @@
       "url": "https://www.youtube.com/watch?v=ImwWIVOLttw",
       "published": "2026-12-24T16:06:20+00:00",
       "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": "error",
+      "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
       "analysis": null
@@ -304,19 +343,6 @@
       "analysis": null
     },
     {
-      "video_id": "uXYT736x1ZA",
-      "title": "Can AI Guess Your Passcode Without Seeing Your Screen?",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=uXYT736x1ZA",
-      "published": "2026-12-23T20:06:55+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
       "video_id": "k-8TGrhPOWY",
       "title": "Reinforcement Learning: Deep Policy Gradients | Stanford CS312 Lecture 12 with Suhas Kotha",
       "channel": "Stanford Online",
@@ -324,19 +350,6 @@
       "url": "https://www.youtube.com/watch?v=k-8TGrhPOWY",
       "published": "2026-12-23T18:00:11+00:00",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nHow do you train a model when all you get is a reward instead of the right answer? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers reinforcement learning with deep policy gradients: how RL differs from supervised learning, the policy gradient derivation, variance reduction with baselines, value functions, and generalized advantage estimation, off-policy corrections like importance sampling and clipping, exploration, and reward hacking.\n\nKey questions answered in this lecture:\nQ: How is reinforcement learning different from supervised pre-training?\nA: The policy samples its own outputs, so the data it learns from depends on the policy, and it learns from a reward rather than a ground-truth target. Kotha notes this makes gradients much higher variance, lets a mismatch between sampler and learner collapse a run, and means the train reward can differ from the reward you care about.\n\nQ: How is the policy gradient derived?\nA: Because the reward function is not differentiable, you rewrite the gradient of a policy as the policy times the gradient of its log probability, which turns the sum back into an expectation. The result raises the log probability of actions in proportion to the reward that remains after them.\n\nQ: How can you reduce the variance of the policy gradient?\nA: Subtracting a baseline that does not depend on the action leaves the expected gradient unchanged, and the best choice is close to the expected reward. Leave-one-out uses the other rollouts as the baseline, which Kotha says is usually sufficient for language model RL, and GRPO adds standard deviation and length normalization. Bootstrapping and generalized advantage estimation trade some bias for lower variance.\n\nQ: What do you do when the sampling model differs from the learner?\nA: Mismatches come from multiple updates per batch, stale weights, and different precision or inference libraries. Importance sampling corrects the expectation but has very high variance, so PPO-style clipping bounds the weights. Kotha also describes score centering, which accepts some bias in exchange for baseline invariance and no importance weights.\n\nQ: Why does exploration matter and how can it be encouraged?\nA: RL tends to minimize reverse KL divergence, which pushes a policy to exploit one mode. Count-based bonuses, intrinsic motivation, and diversity objectives encourage exploration, but the noisy TV problem shows how they can be fooled. Kotha argues that better pre-training is one of the most effective forms of exploration.\n\nQ: What is reward hacking and can it be prevented?\nA: Policies can exploit flaws in proxy rewards, learned reward models, or evaluators, such as the length bias found in reward models trained on human feedback. In a synthetic gold reward setup, proxy and true rewards eventually diverge, and KL regularization only changes how far the policy drifts. Kotha points to adversarial reward functions as one of the more promising directions.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded December 1, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#ReinforcementLearning #DeepLearning #Stanford",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "dQf18Kd9RhM",
-      "title": "Did AI Really Predict Where the Roulette Ball Would Land?",
-      "channel": "Matthew Berman",
-      "channel_category": "AI Tools",
-      "url": "https://www.youtube.com/watch?v=dQf18Kd9RhM",
-      "published": "2026-12-23T16:11:11+00:00",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
@@ -558,19 +571,6 @@
       "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
       "published": "2026-12-10T09:22:15+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "transcript_status": null,
-      "transcript_language": null,
-      "analysis_status": null,
-      "analysis": null
-    },
-    {
-      "video_id": "B2PKxZvy8L8",
-      "title": "Reinforcement Learning: Q-Learning, RLHF & GRPO | Stanford CS230 Lecture 7 with Kian Katanforoosh",
-      "channel": "Stanford Online",
-      "channel_category": "Education",
-      "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
-      "published": "2026-12-09T21:00:24+00:00",
-      "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nHow does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement learning and its role in modern AI. He builds up from agents, rewards, the Bellman equation, and Q-learning to deep Q networks that play Atari games, then shows how language models can be treated as policies and trained with RLHF and reinforcement learning with verifiable rewards (RLVR). He closes with policy gradients, REINFORCE, baselines and advantage, and GRPO, and how these methods were used to improve LLM reasoning.\n\nKey questions answered in this lecture:\nQ: Why use reinforcement learning instead of supervised learning for a problem like the game of Go?\nA: Katanforoosh says supervised learning is capped by the best human players, cannot cover every board state, and learns immediate moves rather than strategy. Reinforcement learning teaches by experience from delayed rewards, which is why systems like AlphaGo can find moves that humans do not understand.\n\nQ: What is the Bellman equation and how does Q-learning use it?\nA: The Bellman equation says the optimal Q value of an action equals its immediate reward plus the discounted value of the best next action. When a Q table becomes too large, a neural network replaces it, and the Bellman equation supplies the training target in place of a missing label.\n\nQ: What are experience replay and epsilon-greedy exploration?\nA: Experience replay stores past transitions in a memory and trains on random mini-batches, so each costly experience can be reused and training examples are less correlated. Epsilon-greedy exploration takes a random action a small fraction of the time, such as 5%, so the agent does not get stuck repeating a mediocre action.\n\nQ: How can a language model be a policy, and how do supervised fine-tuning and RLHF align it?\nA: The state is the prompt plus the tokens generated so far, the action is the next token, and the policy is the model's probability distribution over tokens. Supervised fine-tuning imitates curated human responses, while RLHF trains a reward model on human preference comparisons and then lets the model practice against it.\n\nQ: What is RLVR and how does it differ from RLHF?\nA: RLVR replaces the learned reward model with a verifier, such as test cases for code or checkable math answers. Katanforoosh notes the risks of incomplete tests and reward hacking, and describes how DeepSeek applied reinforcement learning to verifiable tasks on top of a pre-trained model to improve reasoning.\n\nQ: How do REINFORCE, baselines, and GRPO turn rewards into gradient updates?\nA: REINFORCE samples responses from the current policy and weights each log-probability gradient by its reward. A baseline centers rewards so the model learns from answers that are better or worse than average, and GRPO computes that baseline by normalizing rewards within a group of samples for the same prompt.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. \n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 10, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#ReinforcementLearning #DeepLearning #Stanford",
       "transcript_status": null,
       "transcript_language": null,
       "analysis_status": null,
